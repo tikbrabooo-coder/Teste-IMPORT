@@ -227,8 +227,8 @@ function Pricing({onUpgrade}:{onUpgrade:()=>void}){
       </ul>
       <div className="mt-8 border-t border-slate-100 pt-6 text-center">
         <p className="pricing-price-original">{complete?'R$ 67,00':'R$ 37,00'}</p>
-        <p className={'pricing-price-current ' + (complete?'pricing-price-premium':'pricing-price-essential')}>{complete?'R$ 27,00':'R$ 10,00'}</p>
-        {complete&&<div className="premium-value-note-wrap"><p className="premium-value-note">Com apenas <span>R$ 17 a mais</span>, destrave o acervo completo de mapas + 7 materiais práticos para desenvolver sua clareza mental e autoavaliação.</p></div>}
+        <p className={'pricing-price-current ' + (complete?'pricing-price-premium':'pricing-price-essential')}>{complete?'R$ 27,00':'R$ 14,90'}</p>
+        {complete&&<div className="premium-value-note-wrap"><p className="premium-value-note">Com apenas <span>R$ 12,10 a mais</span>, destrave o acervo completo de mapas + 7 materiais práticos para desenvolver sua clareza mental e autoavaliação.</p></div>}
         <p className="mt-1 text-xs font-semibold text-slate-500 sm:text-sm">Pagamento único. Sem mensalidade.</p>
         <div className="mt-6">{complete?<Button href={checkoutHref(CHECKOUTS.COMPLETO)}>QUERO COMPRAR</Button>:<><Button muted onClick={onUpgrade}>QUERO O PLANO ESSENCIAL</Button><div className="pricing-promo-nudge mt-3 flex items-center justify-center gap-1.5 text-xs font-black sm:text-sm">CONFIRA ABAIXO👇</div></>}</div>
         {complete&&<p className="mt-3 text-center text-xs font-semibold text-slate-500">Compra única • Acesso imediato • Garantia de 30 dias</p>}
@@ -281,10 +281,10 @@ function UpgradeModal({open,onClose}:{open:boolean;onClose:()=>void}){
     <div id="upgrade-modal-card" className="relative w-full max-w-[330px] rounded-2xl bg-white p-4 shadow-2xl sm:max-w-[350px] sm:p-5">
       <button id="upgrade-modal-close" type="button" onClick={onClose} aria-label="Fechar oferta" className="absolute right-2 top-2 flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200"><X className="h-4 w-4"/></button>
       <p className="upgrade-modal-label">Oferta especial</p>
-      <h2 className="upgrade-modal-title">Leve o Plano Completo por <span>R$ 17,90</span></h2>
-      <p className="upgrade-modal-description">Tenha os +150 mapas mentais e mais 7 materiais práticos por apenas <strong>R$ 9,10 a menos</strong> que o preço normal de R$ 27,00.</p>
+      <h2 className="upgrade-modal-title">Leve o Plano Completo por <span>R$ 19,90</span></h2>
+      <p className="upgrade-modal-description">Tenha os +150 mapas mentais e mais 7 materiais práticos por apenas <strong>R$ 7,10 a menos</strong> que o preço normal de R$ 27,00.</p>
       <a id="upgrade-modal-primary" href={completeUrl} className="upgrade-modal-primary go-to-checkout"><span className="go-to-checkout" style={{pointerEvents:'none'}}>Quero o Plano Completo</span></a>
-      <a id="upgrade-modal-secondary" href={essentialUrl} className="upgrade-modal-secondary go-to-checkout"><span className="go-to-checkout" style={{pointerEvents:'none'}}>Não, prefiro o Essencial por R$ 10,00</span></a>
+      <a id="upgrade-modal-secondary" href={essentialUrl} className="upgrade-modal-secondary go-to-checkout"><span className="go-to-checkout" style={{pointerEvents:'none'}}>Não, prefiro o Essencial por R$ 14,90</span></a>
     </div>
   </div>;
   return typeof document!=='undefined'?createPortal(modal,document.body):null
