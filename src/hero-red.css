@@ -1824,3 +1824,179 @@ body,
     border-radius: 18px !important;
   }
 }
+
+/* Tema preto com tipografia branca e acentos dourados. */
+html,
+body,
+#root,
+#root main.dark-tech-shell {
+  background: #000000 !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+  color: #FFFFFF !important;
+}
+
+#root main.dark-tech-shell::before {
+  display: none !important;
+  content: none !important;
+}
+
+#root main.dark-tech-shell > section,
+#root main.dark-tech-shell > footer,
+#root main.dark-tech-shell > aside,
+#root #hero-section,
+#root #mapas-preview,
+#root #modulos,
+#root #pain-solutions,
+#root #bonus-section,
+#root #ofertas,
+#root #garantia,
+#root #faq,
+#root .site-footer,
+#root .hero-offer-banner {
+  background: #000000 !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+  color: #FFFFFF !important;
+}
+
+/* Branco como padrão de texto em absolutamente todas as seções. */
+#root main.dark-tech-shell section,
+#root main.dark-tech-shell section *,
+#root main.dark-tech-shell footer,
+#root main.dark-tech-shell footer *,
+#root main.dark-tech-shell aside,
+#root main.dark-tech-shell aside * {
+  color: #FFFFFF !important;
+}
+
+/* Superfícies internas seguem pretas, sem cartões claros. */
+#root #bonus-section .bonus-card,
+#root #bonus-section .bonus-card-image,
+#root #mapas-preview .maps-preview-card,
+#root #mapas-preview .maps-preview-image,
+#root #modulos .module-card-title,
+#root #pain-solutions .pain-solution-card,
+#root #pain-solutions .pain-solution-state,
+#root #ofertas .pricing-card,
+#root #ofertas .grid > .pricing-card:nth-child(2),
+#root #garantia .guarantee-inner,
+#root #upgrade-modal-card {
+  background: #080808 !important;
+  background-color: #080808 !important;
+  border-color: #292929 !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 10px 28px rgba(0,0,0,.38) !important;
+}
+
+/* Dourado reservado a pequenos destaques e palavras-chave. */
+#root #hero-section .headline-number,
+#root #mapas-preview .maps-preview-title-highlight,
+#root #modulos .modules-section-highlight,
+#root #pain-solutions .section-kicker,
+#root #pain-solutions .pain-solution-number,
+#root #pain-solutions .pain-solution-label,
+#root #pain-solutions .pain-solution-state-label,
+#root #bonus-section .bonus-title-highlight,
+#root #ofertas .pricing-subtitle,
+#root #ofertas .pricing-price-current,
+#root #ofertas .pricing-price-premium,
+#root #garantia .guarantee-title-cyan,
+#root #faq .faq-heading span,
+#root .site-footer .site-footer-metacognition {
+  color: #D6B45A !important;
+  -webkit-text-fill-color: #D6B45A !important;
+}
+
+/* Mantém headline branca, exceto o número dourado. */
+#root #hero-section .headline-main,
+#root #hero-section .headline-script {
+  color: #FFFFFF !important;
+  background: none !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+  text-shadow: none !important;
+}
+
+/* Banner de oferta também preto, com texto branco. */
+#root .hero-offer-banner {
+  background: #000000 !important;
+  border-bottom: 1px solid #292929 !important;
+}
+
+/* Player vertical 9:16 no lugar do mockup da Hero. */
+#root #hero-section .hero-video-frame {
+  position: relative !important;
+  display: block !important;
+  width: min(100%, 405px) !important;
+  max-width: 405px !important;
+  aspect-ratio: 9 / 16 !important;
+  height: auto !important;
+  max-height: min(80vh, 720px) !important;
+  margin-right: auto !important;
+  margin-left: auto !important;
+  overflow: hidden !important;
+  border: 1px solid #292929 !important;
+  border-radius: 18px !important;
+  background: #000000 !important;
+  box-shadow: 0 18px 48px rgba(0,0,0,.55) !important;
+}
+#root #hero-section .hero-video-frame iframe {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  border: 0 !important;
+  background: #000000 !important;
+}
+
+/* Contornos e divisórias discretos no tema preto. */
+#root #faq .border-slate-300,
+#root #faq .faq-row,
+#root .site-footer {
+  border-color: #292929 !important;
+}
+#root .site-footer {
+  border-top: 1px solid #292929 !important;
+}
+#root .site-footer .site-footer-headline,
+#root .site-footer .site-footer-description,
+#root .site-footer .site-footer-nav a,
+#root .site-footer .site-footer-copyright,
+#root .site-footer .site-footer-disclaimer {
+  color: #FFFFFF !important;
+}
+
+/* Elementos de formulário e pop-up continuam legíveis sobre preto. */
+#root #upgrade-modal-overlay {
+  background: rgba(0,0,0,.88) !important;
+}
+#root #upgrade-modal-card,
+#root #upgrade-modal-card * {
+  color: #FFFFFF !important;
+}
+#root #upgrade-modal-card .upgrade-modal-label,
+#root #upgrade-modal-card .upgrade-modal-title span {
+  color: #D6B45A !important;
+}
+
+/* Botões continuam com leitura clara e texto branco. */
+#root .dark-tech-shell a,
+#root .dark-tech-shell button {
+  text-decoration-color: #D6B45A;
+}
+#root .dark-tech-shell a.bg-emerald-600,
+#root .dark-tech-shell a.bg-emerald-700,
+#root .dark-tech-shell button.bg-emerald-600,
+#root .dark-tech-shell button.bg-emerald-700,
+#root #garantia .guarantee-cta,
+#root .site-footer .site-footer-cta {
+  color: #FFFFFF !important;
+}
+
+@media (max-width: 700px) {
+  #root #hero-section .hero-video-frame {
+    width: min(100%, 360px) !important;
+    max-width: 360px !important;
+    max-height: min(78vh, 640px) !important;
+    border-radius: 16px !important;
+  }
+}
