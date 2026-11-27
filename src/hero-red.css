@@ -2231,3 +2231,114 @@ body,
     font-size: 14px !important;
   }
 }
+
+/* FAQ revisado: cinco perguntas do curso de higienização. */
+#root #faq {
+  background: #000000 !important;
+  color: #FFFFFF !important;
+}
+#root #faq .faq-heading,
+#root #faq .faq-question,
+#root #faq .faq-row button,
+#root #faq .faq-row button span,
+#root #faq .faq-row div,
+#root #faq .faq-row div div {
+  color: #FFFFFF !important;
+}
+#root #faq .faq-heading span {
+  color: #D6B45A !important;
+  -webkit-text-fill-color: #D6B45A !important;
+}
+#root #faq .faq-row,
+#root #faq .border-slate-300 {
+  border-color: #3A3324 !important;
+}
+#root #faq .faq-plus {
+  color: #D6B45A !important;
+}
+
+/* Garantia atualizada para sete dias, sem o selo antigo de 30 dias. */
+#root #garantia {
+  background: #000000 !important;
+  background-color: #000000 !important;
+}
+#root #garantia .guarantee-main-title,
+#root #garantia .guarantee-title-line {
+  color: #FFFFFF !important;
+}
+#root #garantia .guarantee-title-cyan {
+  color: #D6B45A !important;
+  -webkit-text-fill-color: #D6B45A !important;
+}
+#root #garantia .guarantee-seven-day-seal {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  width: 210px !important;
+  height: 210px !important;
+  min-width: 210px !important;
+  min-height: 210px !important;
+  margin: 0 auto !important;
+  padding: 18px !important;
+  box-sizing: border-box !important;
+  border: 3px solid #D6B45A !important;
+  border-radius: 50% !important;
+  background: #080808 !important;
+  box-shadow: 0 0 0 7px rgba(214,180,90,.10), 0 12px 36px rgba(0,0,0,.5) !important;
+}
+#root #garantia .guarantee-seven-number {
+  display: block !important;
+  color: #D6B45A !important;
+  font-size: 86px !important;
+  font-weight: 900 !important;
+  line-height: .86 !important;
+  letter-spacing: -.07em !important;
+}
+#root #garantia .guarantee-seven-label {
+  display: block !important;
+  color: #FFFFFF !important;
+  font-size: 13px !important;
+  font-weight: 900 !important;
+  line-height: 1.2 !important;
+  letter-spacing: .08em !important;
+  text-align: center !important;
+}
+#root #garantia .guarantee-description {
+  color: #FFFFFF !important;
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+}
+#root #garantia .guarantee-cta {
+  color: #FFFFFF !important;
+}
+@media (max-width: 700px) {
+  #root #garantia .guarantee-seven-day-seal {
+    width: 176px !important;
+    height: 176px !important;
+    min-width: 176px !important;
+    min-height: 176px !important;
+  }
+  #root #garantia .guarantee-seven-number {
+    font-size: 72px !important;
+  }
+}
+
+/* Card de oferta um pouco mais alto; preço R$ 37,00 em branco. */
+#root #ofertas .single-offer-card {
+  min-height: 590px !important;
+  padding-top: 48px !important;
+  padding-bottom: 48px !important;
+}
+#root #ofertas .single-offer-card .offer-price {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+@media (max-width: 700px) {
+  #root #ofertas .single-offer-card {
+    min-height: 560px !important;
+    padding-top: 38px !important;
+    padding-bottom: 38px !important;
+  }
+}
