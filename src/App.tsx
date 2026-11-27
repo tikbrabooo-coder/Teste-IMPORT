@@ -14,7 +14,7 @@ const HERO_MOCKUP_SRCSET = [
   `${optimizeImage(HERO_SOURCE, 1024, 50)} 1024w`
 ].join(', ');
 const img = (name: string, width = 768) => optimizeImage(ASSET + encodeURIComponent(name), width, 70);
-const CHECKOUTS = { ESSENCIAL: 'https://app.zuptos.com.br/checkout/379b8701b0decb56', COMPLETO: 'https://app.zuptos.com.br/checkout/555265f25997ca6c', UPSELL: 'https://app.zuptos.com.br/checkout/3562e3fbe46e2e86' };
+const CHECKOUTS = { ESSENCIAL: 'https://app.zuptos.com.br/checkout/379b8701b0decb56', COMPLETO: 'https://pay.cakto.com.br/bi3xeo5_1366090', UPSELL: 'https://app.zuptos.com.br/checkout/3562e3fbe46e2e86' };
 
 /** Repasse ao checkout os parâmetros de campanha recebidos pela página de vendas. */
 const checkoutHref = (checkoutUrl: string) => {
