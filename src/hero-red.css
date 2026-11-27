@@ -1998,3 +1998,24 @@ body,
     border-radius: 16px !important;
   }
 }
+
+/* Reprodução nativa do vídeo: remove a moldura/controles da plataforma de hospedagem. */
+#root #hero-section .hero-video-frame {
+  width: min(100%, 405px) !important;
+  max-width: 405px !important;
+  aspect-ratio: 9 / 16 !important;
+  background: #000000 !important;
+  border: 1px solid #292929 !important;
+  border-radius: 18px !important;
+  overflow: hidden !important;
+}
+#root #hero-section .hero-video-frame video.hero-video {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  aspect-ratio: 9 / 16 !important;
+  object-fit: contain !important;
+  background: #000000 !important;
+  border: 0 !important;
+  outline: 0 !important;
+}
