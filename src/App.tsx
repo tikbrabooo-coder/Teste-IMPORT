@@ -116,6 +116,7 @@ function ModulesSection(){
 }
 function Pricing(){
   const features = [
+    '+200 módulos completos pra renda extra com estofados, cadeiras e ar condicionados',
     'Checklist de Equipamentos para Começar',
     'Tabela de Preços para Cobrar',
     '20 Mensagens de WhatsApp Prontas para Usar',
@@ -126,8 +127,7 @@ function Pricing(){
     <div className="mx-auto max-w-3xl">
       <h2 className="mb-8 text-center text-2xl font-black sm:text-4xl">KIT COMPLETO <span className="offer-heading-highlight">PARA COMEÇAR</span></h2>
       <article className="pricing-card single-offer-card mx-auto flex w-full flex-col rounded-3xl p-6 sm:p-9">
-        <h3 className="text-center text-2xl font-black sm:text-3xl">Tudo o que você precisa para começar</h3>
-        <p className="single-offer-description mt-3 text-center text-base font-bold sm:text-lg">+200 módulos completos pra renda extra com estofados, cadeiras e ar condicionados</p>
+        <h3 className="text-center text-2xl font-black sm:text-3xl">Tudo o que você precisa para começar:</h3>
         <ul className="mt-7 flex-1 space-y-4">
           {features.map((feature)=><li key={feature} className="flex items-start gap-3 text-sm font-bold sm:text-base"><Check className="mt-0.5 h-5 w-5 shrink-0"/><span>{feature}</span></li>)}
         </ul>
