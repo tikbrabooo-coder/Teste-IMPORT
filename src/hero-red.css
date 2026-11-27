@@ -2097,3 +2097,29 @@ body,
     border-radius: 20px !important;
   }
 }
+
+/* Headline da oferta de higienização, posicionada acima do vídeo. */
+#root #hero-section .hero-offer-headline {
+  max-width: 900px !important;
+  margin: 0 auto 26px !important;
+  color: #FFFFFF !important;
+  font-family: "Inter", Arial, Helvetica, sans-serif !important;
+  font-size: clamp(23px, 3.2vw, 38px) !important;
+  font-weight: 850 !important;
+  line-height: 1.18 !important;
+  letter-spacing: -.035em !important;
+  text-align: center !important;
+  text-wrap: balance !important;
+}
+#root #hero-section .hero-offer-headline .hero-gold-highlight {
+  color: #D6B45A !important;
+  -webkit-text-fill-color: #D6B45A !important;
+}
+@media (max-width: 700px) {
+  #root #hero-section .hero-offer-headline {
+    margin-bottom: 20px !important;
+    font-size: clamp(22px, 6.2vw, 28px) !important;
+    line-height: 1.22 !important;
+    letter-spacing: -.03em !important;
+  }
+}
