@@ -1652,3 +1652,92 @@ html body section#bonus-section.perf-section {
     padding: 19px !important;
   }
 }
+
+/* Fundo inteiramente branco em todas as seções da página. */
+html,
+body,
+#root,
+#root main.dark-tech-shell {
+  background: #FFFFFF !important;
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+}
+
+#root main.dark-tech-shell::before {
+  display: none !important;
+  content: none !important;
+  background: none !important;
+}
+
+#root main.dark-tech-shell > section,
+#root main.dark-tech-shell > footer,
+#root main.dark-tech-shell > aside,
+#root #hero-section,
+#root #mapas-preview,
+#root #modulos,
+#root #bonus-section,
+#root #ofertas,
+#root #garantia,
+#root #faq,
+#root .site-footer,
+#root .hero-offer-banner {
+  background: #FFFFFF !important;
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+}
+
+#root .hero-offer-banner {
+  color: #0F172A !important;
+  border-bottom: 1px solid #E5E7EB !important;
+}
+
+#root #hero-section {
+  color: #0F172A !important;
+}
+
+#root #hero-section .headline-script {
+  color: #0F172A !important;
+  -webkit-text-fill-color: #0F172A !important;
+  background: none !important;
+}
+
+#root #hero-section .hero-assurance-item {
+  color: #334155 !important;
+}
+
+#root #bonus-section,
+#root #bonus-section .bonus-title,
+#root #bonus-section .bonus-title-line,
+#root #bonus-section .bonus-swipe-hint,
+#root #bonus-section .bonus-card-copy h3,
+#root #bonus-section .bonus-card-description {
+  color: #0F172A !important;
+}
+
+#root #garantia {
+  color: #0F172A !important;
+}
+
+#root #garantia .guarantee-main-title {
+  color: #0F172A !important;
+}
+
+#root #garantia .guarantee-description {
+  color: #475569 !important;
+}
+
+#root .site-footer {
+  color: #334155 !important;
+  border-top: 1px solid #E5E7EB !important;
+}
+
+#root .site-footer .site-footer-headline {
+  color: #0F172A !important;
+}
+
+#root .site-footer .site-footer-description,
+#root .site-footer .site-footer-nav a,
+#root .site-footer .site-footer-copyright,
+#root .site-footer .site-footer-disclaimer {
+  color: #475569 !important;
+}
