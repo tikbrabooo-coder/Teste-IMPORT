@@ -91,36 +91,25 @@ function PainSolutions(){
   </section>;
 }
 
-function Bonuses(){
-  const [bonusProgress, setBonusProgress] = useState(0);
-  const handleBonusScroll = (event: React.UIEvent<HTMLDivElement>) => {
-    const element = event.currentTarget;
-    const maxScroll = element.scrollWidth - element.clientWidth;
-    setBonusProgress(maxScroll > 0 ? (element.scrollLeft / maxScroll) * 100 : 0);
-  };
-  return <section id="bonus-section" className="perf-section px-4 py-12 sm:py-16">
-    <div className="mx-auto max-w-6xl">
-      <div className="bonus-heading mb-7 text-center">
-        <h2 className="bonus-title"><span className="bonus-title-line">E você ainda recebe</span><span className="bonus-title-line">um pacote com <span className="bonus-title-highlight">5 BÔNUS</span></span></h2>
-        <p className="bonus-swipe-hint"><span aria-hidden="true">←</span> DESLIZE PARA O LADO PARA VER MAIS <span aria-hidden="true">→</span></p>
-      </div>
-      <div className="bonus-carousel-viewport" aria-label="Carrossel de cinco bônus" onScroll={handleBonusScroll}>
-        <div className="bonus-carousel-track">
-          {bonuses.map(({title,description,image}, index) => (
-            <article key={title} className="bonus-card">
-              <div className="bonus-card-image">
-                <img src={optimizeImage(image, 320, 35)} srcSet={[240, 320, 480].map((width) => `${optimizeImage(image, width, width === 480 ? 40 : 35)} ${width}w`).join(', ')} sizes="(max-width: 700px) 250px, 320px" alt={title} width={720} height={720} loading="lazy" fetchPriority="low" decoding="async" onError={(event)=>{const element=event.currentTarget;if(element.dataset.originalFallback==="true")return;element.dataset.originalFallback="true";element.removeAttribute("srcset");element.src=image;}}/>
-              </div>
-              <div className="bonus-card-copy">
-                <h3>{title}</h3>
-                <p className="bonus-card-description">{description}</p>
-              </div>
-            </article>
-          ))}
-        </div>
-      </div>
-      <div className="bonus-progress-track" role="progressbar" aria-label="Progresso do carrossel de bônus" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(bonusProgress)}>
-        <span style={{width: Math.max(16, bonusProgress) + '%'}}/>
+function ModulesSection(){
+  const modules = [
+    {number:"01", title:"Tudo sobre o Kit Mínimo para Começar sua renda extra com as limpezas"},
+    {number:"02", title:"Como limpar Sofás por Tipo de Tecido sem estragar o sofá de seu cliente"},
+    {number:"03", title:"Todos os tipos de serviços com Colchões, Tapetes e Cadeiras"},
+    {number:"04", title:"Tudo sobre Manchas e Odores e como tirar"},
+    {number:"05", title:"Tudo sobre limpeza de ar-Condicionado Residencial"}
+  ];
+  return <section id="modulos" className="modules-section px-4 py-14 sm:py-20">
+    <div className="modules-section-inner mx-auto max-w-5xl">
+      <h2 className="modules-section-title">
+        <span>NOSSOS <span className="modules-section-highlight">MÓDULOS</span></span>
+        <span>O que você vai aprender</span>
+      </h2>
+      <div className="modules-grid">
+        {modules.map(module => <article className="module-card" key={module.number}>
+          <span className="module-number">{module.number}</span>
+          <div className="module-card-title"><span className="module-label">MÓDULO {Number(module.number)}:</span> {module.title}</div>
+        </article>)}
       </div>
     </div>
   </section>;
@@ -197,4 +186,4 @@ function UpgradeModal({open,onClose}:{open:boolean;onClose:()=>void}){
   </div>;
   return typeof document!=='undefined'?createPortal(modal,document.body):null
 }
-export default function App(){useEffect(()=>{window.scrollTo(0,0)},[]);return <main className="dark-tech-shell min-h-screen overflow-x-hidden"><Hero/><Bonuses/><Pricing/><Guarantee/><FAQ/><Footer/></main>}
+export default function App(){useEffect(()=>{window.scrollTo(0,0)},[]);return <main className="dark-tech-shell min-h-screen overflow-x-hidden"><Hero/><ModulesSection/><Pricing/><Guarantee/><FAQ/><Footer/></main>}
