@@ -139,19 +139,17 @@ function Pricing(){
     </div>
   </section>;
 }
-function Guarantee(){return <section id="garantia" className="perf-section bg-[#050914] px-4 py-10 sm:py-14"><div className="guarantee-outer mx-auto max-w-5xl"><h2 className="guarantee-main-title"><span className="guarantee-title-line">Você tem <span className="guarantee-title-cyan">30</span></span><span className="guarantee-title-line"><span className="guarantee-title-cyan">dias</span> para testar</span></h2><div className="guarantee-inner mx-auto grid items-center gap-7 lg:grid-cols-[240px_minmax(0,1fr)] lg:gap-8"><div className="guarantee-seal flex justify-center" style={{display:"flex",alignItems:"center",justifyContent:"center",width:220,height:220,minWidth:220,minHeight:220,margin:"0 auto",padding:10,boxSizing:"border-box",background:"#FFFFFF",border:"2px solid #D9B45B",borderRadius:"50%",boxShadow:"0 8px 24px rgba(0,0,0,.22)"}}><img src={optimizeImage("https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Selo%20Dourado%20de%20Garantia%2030%20Dias.png?v=20261026", 240, 35)} alt="Selo dourado de garantia de 30 dias" width={320} height={320} className="block h-full w-full object-contain opacity-100" style={{display:"block",width:"100%",height:"100%",padding:4,objectFit:"contain",opacity:1,visibility:"visible",filter:"none",background:"#FFFFFF",borderRadius:"50%"}} loading="lazy" decoding="async" fetchPriority="low" onError={event=>{const image=event.currentTarget;const step=Number(image.dataset.fallbackStep||"0");const fallbacks=["https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Selo30dias.webp?v=20261026","https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Selo%20Dourado%20de%20Garantia%2030%20Dias.png?v=20261026"];if(step<fallbacks.length){image.dataset.fallbackStep=String(step+1);image.src=fallbacks[step];}}}/></div><div className="guarantee-copy"><p className="guarantee-description">Após realizar a compra, você poderá acessar, baixar e explorar todos os +150 Mapas Mentais de Metacognição e todos os bônus. Se por qualquer motivo você achar que o material não atende às suas expectativas, basta solicitar o reembolso integral dentro de 30 dias com apenas 1 clique.</p><button type="button" className="guarantee-cta" onClick={()=>{const offers=document.getElementById("ofertas");if(offers){offers.scrollIntoView({behavior:"smooth",block:"start"});}}}>QUERO ACESSAR COM 30 DIAS DE GARANTIA <span aria-hidden="true">→</span></button></div></div></div></section>}
+function Guarantee(){return <section id="garantia" className="perf-section bg-black px-4 py-10 sm:py-14"><div className="guarantee-outer mx-auto max-w-5xl"><h2 className="guarantee-main-title"><span className="guarantee-title-line">Você tem <span className="guarantee-title-cyan">7</span></span><span className="guarantee-title-line"><span className="guarantee-title-cyan">dias</span> para testar</span></h2><div className="guarantee-inner mx-auto grid items-center gap-7 lg:grid-cols-[240px_minmax(0,1fr)] lg:gap-8"><div className="guarantee-seal guarantee-seven-day-seal" aria-label="7 dias de garantia"><span className="guarantee-seven-number">7</span><span className="guarantee-seven-label">DIAS DE GARANTIA</span></div><div className="guarantee-copy"><p className="guarantee-description">Depois de realizar a compra, você vai poder acessar o módulo e começar a estudar sobre o seu serviço para ganhar sua renda extra com Higienização de Estofados, Limpeza de Ar-Condicionado e Aluguel de Cadeiras e Mesas. Se por qualquer motivo você não gostar, é só solicitar o reembolso dentro de 7 dias, de forma simples e sem burocracia.</p><button type="button" className="guarantee-cta" onClick={()=>{const offers=document.getElementById("ofertas");if(offers){offers.scrollIntoView({behavior:"smooth",block:"start"});}}}>QUERO ACESSAR COM 7 DIAS DE GARANTIA <span aria-hidden="true">→</span></button></div></div></div></section>}
 function FAQ(){
   const[open,setOpen]=useState<number|null>(0);
   const items=[
-    {question:'O material é físico ou digital?',answer:'O material é 100% digital. Você recebe o acesso aos arquivos para consultar pelo celular, tablet ou computador, sem esperar por entrega física.'},
-    {question:'O que vem no Plano Completo?',answer:'O Plano Completo inclui os +150 Mapas Mentais de Metacognição e sete materiais práticos: Checklist de Autoavaliação Cognitiva, 30 Mapas para Destravar Decisões, Mapa dos Padrões de Pensamento, Kit de Clareza Mental e Organização de Ideias, Manual para Questionar as Próprias Conclusões, Caderno de Exercícios de Metacognição e Guia Visual do Córtex Pré-Frontal.'},
-    {question:'Qual é a diferença entre o Plano Essencial e o Plano Completo?',answer:'O Plano Essencial reúne os +150 Mapas Mentais de Metacognição organizados por tema. O Plano Completo inclui todo esse acervo mais sete materiais práticos para aprofundar a autoavaliação cognitiva, a clareza mental e a tomada de decisões.'},
-    {question:'Quais temas os mapas de metacognição abordam?',answer:'O conteúdo ajuda a refletir sobre padrões de pensamento, autoavaliação cognitiva, clareza mental, tomada de decisões, organização de ideias e os próprios processos de aprendizagem.'},
-    {question:'Posso estudar pelo celular?',answer:'Sim. O material é digital e pode ser consultado pelo celular, tablet ou computador.'},
-    {question:'Como recebo o acesso ao material?',answer:'Após a confirmação do pagamento, você recebe pelo WhatsApp as instruções para acessar o material digital.'},
-    {question:'Como funciona a garantia de 30 dias?',answer:'Você tem 30 dias para conhecer o material. Caso ele não atenda às suas expectativas, poderá solicitar o reembolso dentro das condições da plataforma de pagamento.'}
+    {question:'O material é físico ou digital?',answer:'É 100% digital.'},
+    {question:'Como recebo o acesso ao material?',answer:'Depois da confirmação do pagamento, você recebe no seu e-mail.'},
+    {question:'Preciso de experiência ou de muito dinheiro?',answer:'Não. O módulo tem o passo a passo do zero e mostra como começar com pouco.'},
+    {question:'Posso estudar pelo celular?',answer:'Sim. O material é digital e pode ser consultado pelo celular, tablet ou computador na hora do serviço com o cliente.'},
+    {question:'E se eu não gostar?',answer:'Você tem 7 dias de garantia. Se não gostar, é só pedir o reembolso.'}
   ];
-  return <section id="faq" className="bg-[#F3F7FC] px-4 py-12 sm:py-16">
+  return <section id="faq" className="bg-black px-4 py-12 sm:py-16">
     <div className="mx-auto max-w-3xl">
       <h2 className="faq-heading">Perguntas<br/><span>frequentes</span></h2>
       <div className="mx-auto mt-8 max-w-2xl border-t border-slate-300">
@@ -165,11 +163,10 @@ function FAQ(){
           </div>
         </div>)}
       </div>
-      <div className="mx-auto mt-8 max-w-md"><Button href="#ofertas">QUERO VER AS OFERTAS</Button></div>
+      <div className="mx-auto mt-8 max-w-md"><Button href="#ofertas">QUERO VER A OFERTA</Button></div>
     </div>
   </section>;
 }
-
 function UpgradeModal({open,onClose}:{open:boolean;onClose:()=>void}){
   if(!open)return null;
   const completeUrl = checkoutHref(CHECKOUTS.UPSELL);
