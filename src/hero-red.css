@@ -2019,3 +2019,81 @@ body,
   border: 0 !important;
   outline: 0 !important;
 }
+
+/* Oferta única: um card central, preto, com detalhes dourados e texto branco. */
+#root #ofertas {
+  background: #000000 !important;
+  background-color: #000000 !important;
+  padding-top: 64px !important;
+  padding-bottom: 72px !important;
+}
+#root #ofertas > div {
+  max-width: 760px !important;
+}
+#root #ofertas h2 {
+  color: #FFFFFF !important;
+  margin-bottom: 30px !important;
+}
+#root #ofertas h2 .offer-heading-highlight {
+  color: #D6B45A !important;
+}
+#root #ofertas .single-offer-card {
+  width: 100% !important;
+  max-width: 650px !important;
+  margin-inline: auto !important;
+  padding: clamp(24px, 4vw, 40px) !important;
+  background: #080808 !important;
+  background-color: #080808 !important;
+  border: 1px solid #8D7130 !important;
+  border-radius: 24px !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 16px 46px rgba(0,0,0,.5), 0 0 24px rgba(214,180,90,.08) !important;
+}
+#root #ofertas .single-offer-card h3 {
+  color: #FFFFFF !important;
+  text-align: center !important;
+  font-size: clamp(21px, 3vw, 28px) !important;
+  line-height: 1.2 !important;
+}
+#root #ofertas .single-offer-card ul {
+  margin-top: 30px !important;
+}
+#root #ofertas .single-offer-card li {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 12px !important;
+  color: #FFFFFF !important;
+  line-height: 1.45 !important;
+}
+#root #ofertas .single-offer-card li svg {
+  color: #D6B45A !important;
+  flex: 0 0 auto !important;
+}
+#root #ofertas .single-offer-card li span {
+  color: #FFFFFF !important;
+}
+#root #ofertas .single-offer-card .offer-price {
+  margin: 0 !important;
+  color: #D6B45A !important;
+  font-size: clamp(40px, 7vw, 58px) !important;
+  font-weight: 900 !important;
+  line-height: 1 !important;
+  letter-spacing: -.05em !important;
+  font-variant-numeric: tabular-nums !important;
+}
+#root #ofertas .single-offer-card .border-t {
+  border-color: rgba(214,180,90,.36) !important;
+}
+#root #ofertas .single-offer-card .mt-2.text-xs {
+  color: #D1D5DB !important;
+}
+@media (max-width: 700px) {
+  #root #ofertas {
+    padding-top: 48px !important;
+    padding-bottom: 54px !important;
+  }
+  #root #ofertas .single-offer-card {
+    padding: 24px 20px !important;
+    border-radius: 20px !important;
+  }
+}
