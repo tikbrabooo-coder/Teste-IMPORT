@@ -1653,14 +1653,16 @@ html body section#bonus-section.perf-section {
   }
 }
 
-/* Fundo inteiramente branco em todas as seções da página. */
+/* Tema azul quase preto aplicado a todas as seções. */
 html,
 body,
 #root,
 #root main.dark-tech-shell {
-  background: #FFFFFF !important;
-  background-color: #FFFFFF !important;
+  min-height: 100%;
+  background: #061329 !important;
+  background-color: #061329 !important;
   background-image: none !important;
+  color: #F8FAFC !important;
 }
 
 #root main.dark-tech-shell::before {
@@ -1679,65 +1681,146 @@ body,
 #root #ofertas,
 #root #garantia,
 #root #faq,
+#root #pain-solutions,
 #root .site-footer,
 #root .hero-offer-banner {
-  background: #FFFFFF !important;
-  background-color: #FFFFFF !important;
+  background: #061329 !important;
+  background-color: #061329 !important;
   background-image: none !important;
+  color: #F8FAFC !important;
 }
 
-#root .hero-offer-banner {
-  color: #0F172A !important;
-  border-bottom: 1px solid #E5E7EB !important;
-}
-
-#root #hero-section {
-  color: #0F172A !important;
-}
-
-#root #hero-section .headline-script {
-  color: #0F172A !important;
-  -webkit-text-fill-color: #0F172A !important;
-  background: none !important;
-}
-
-#root #hero-section .hero-assurance-item {
-  color: #334155 !important;
-}
-
+/* Textos brancos em todas as áreas da página. */
+#root #hero-section,
+#root #hero-section *,
+#root #mapas-preview,
+#root #mapas-preview *,
+#root #modulos,
+#root #modulos *,
 #root #bonus-section,
-#root #bonus-section .bonus-title,
-#root #bonus-section .bonus-title-line,
-#root #bonus-section .bonus-swipe-hint,
-#root #bonus-section .bonus-card-copy h3,
-#root #bonus-section .bonus-card-description {
-  color: #0F172A !important;
+#root #bonus-section *,
+#root #ofertas,
+#root #ofertas *,
+#root #garantia,
+#root #garantia *,
+#root #faq,
+#root #faq *,
+#root #pain-solutions,
+#root #pain-solutions *,
+#root .site-footer,
+#root .site-footer *,
+#root .hero-offer-banner,
+#root .hero-offer-banner * {
+  color: #F8FAFC !important;
 }
 
-#root #garantia {
-  color: #0F172A !important;
+/* A headline deixa de usar letras transparentes com gradiente. */
+#root #hero-section .headline-main,
+#root #hero-section .headline-script {
+  color: #FFFFFF !important;
+  background: none !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+  text-shadow: none !important;
 }
 
-#root #garantia .guarantee-main-title {
-  color: #0F172A !important;
+/* Banner, texto auxiliar e elementos de confiança da Hero. */
+#root .hero-offer-banner {
+  border-bottom: 1px solid #1B3552 !important;
+}
+#root #hero-section .hero-assurance-strip {
+  background: transparent !important;
+}
+#root #hero-section .hero-assurance-item,
+#root #hero-section p {
+  color: #F8FAFC !important;
 }
 
-#root #garantia .guarantee-description {
-  color: #475569 !important;
+/* Player do Imgur no espaço do mockup principal. */
+#root #hero-section .hero-video-frame {
+  position: relative !important;
+  display: block !important;
+  width: min(100%, 560px) !important;
+  max-width: 560px !important;
+  aspect-ratio: 1 / 1 !important;
+  margin-right: auto !important;
+  margin-left: auto !important;
+  overflow: hidden !important;
+  border: 1px solid #1C3A5D !important;
+  border-radius: 22px !important;
+  background: #08172B !important;
+  box-shadow: 0 18px 48px rgba(0,0,0,.34) !important;
+}
+#root #hero-section .hero-video-frame iframe {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  border: 0 !important;
+  background: #08172B !important;
 }
 
+/* Cartões e superfícies internas acompanham o tema escuro. */
+#root #bonus-section .bonus-card,
+#root #bonus-section .bonus-card-image,
+#root #mapas-preview .maps-preview-card,
+#root #mapas-preview .maps-preview-image,
+#root #modulos .module-card-title,
+#root #ofertas .pricing-card,
+#root #ofertas .grid > .pricing-card:nth-child(2),
+#root #garantia .guarantee-inner,
+#root #pain-solutions article {
+  background: #0A1C33 !important;
+  background-color: #0A1C33 !important;
+  border-color: #1B3552 !important;
+  color: #F8FAFC !important;
+  box-shadow: 0 10px 28px rgba(0,0,0,.18) !important;
+}
+
+/* Textos dos cartões e componentes internos também brancos. */
+#root #bonus-section .bonus-card *,
+#root #mapas-preview .maps-preview-card *,
+#root #modulos .module-card-title *,
+#root #ofertas .pricing-card *,
+#root #garantia .guarantee-inner *,
+#root #pain-solutions article * {
+  color: #F8FAFC !important;
+}
+
+/* Mantém o número dos módulos e o selo MAIS ESCOLHIDO destacados, com texto branco. */
+#root #modulos .module-number,
+#root #ofertas .pricing-card > span {
+  color: #FFFFFF !important;
+}
+
+/* Botões verdes permanecem destacados, sempre com texto branco. */
+#root .dark-tech-shell a.bg-emerald-600,
+#root .dark-tech-shell a.bg-emerald-700,
+#root .dark-tech-shell button.bg-emerald-600,
+#root .dark-tech-shell button.bg-emerald-700,
+#root #garantia .guarantee-cta,
+#root .site-footer .site-footer-cta {
+  color: #FFFFFF !important;
+}
+
+/* FAQ e rodapé em azul-marinho, com divisórias discretas. */
+#root #faq .border-slate-300,
+#root #faq .faq-row {
+  border-color: #29415F !important;
+}
 #root .site-footer {
-  color: #334155 !important;
-  border-top: 1px solid #E5E7EB !important;
+  border-top: 1px solid #1B3552 !important;
 }
-
-#root .site-footer .site-footer-headline {
-  color: #0F172A !important;
-}
-
+#root .site-footer .site-footer-headline,
 #root .site-footer .site-footer-description,
 #root .site-footer .site-footer-nav a,
 #root .site-footer .site-footer-copyright,
 #root .site-footer .site-footer-disclaimer {
-  color: #475569 !important;
+  color: #F8FAFC !important;
+}
+
+@media (max-width: 700px) {
+  #root #hero-section .hero-video-frame {
+    width: min(100%, 507px) !important;
+    max-width: 507px !important;
+    border-radius: 18px !important;
+  }
 }
