@@ -194,47 +194,28 @@ function Bonuses(){
     </div>
   </section>;
 }
-function Pricing({onUpgrade}:{onUpgrade:()=>void}){
-  const featuresEssential = [
-    '+150 Mapas Mentais de Metacognição',
-    'Mapas organizados por tema',
-    'Conteúdo visual para consulta e revisão',
-    'Acesso digital imediato'
+function Pricing(){
+  const features = [
+    'Checklist de Equipamentos para Começar',
+    'Tabela de Preços para Cobrar',
+    '20 Mensagens de WhatsApp Prontas para Usar',
+    'Calendário de Anotações',
+    'Serviços Prontos para Começar'
   ];
-  const featuresComplete = [
-    '+150 Mapas Mentais de Metacognição',
-    'Checklist de Autoavaliação Cognitiva',
-    '30 Mapas para Destravar Decisões',
-    'Mapa dos Padrões de Pensamento',
-    'Kit de Clareza Mental e Organização de Ideias',
-    'Manual para Questionar as Próprias Conclusões',
-    'Caderno de Exercícios de Metacognição',
-    'Guia Visual do Córtex Pré-Frontal'
-  ];
-  const Card=({complete}:{complete:boolean})=>{
-    const features=complete?featuresComplete:featuresEssential;
-    return <article className="pricing-card font-sans relative flex h-full flex-col rounded-3xl bg-white p-6 sm:p-8">
-      {complete&&<span className="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-blue-600 px-4 py-1.5 text-xs font-black uppercase text-white shadow-md"><Star className="mr-1 inline h-3.5 w-3.5 fill-current"/>MAIS ESCOLHIDO</span>}
-      <h3 className="text-2xl font-black sm:text-3xl">{complete?'Plano Completo':'Material Essencial'}</h3>
-      {!complete&&<p className="pricing-subtitle mt-1 text-xs font-black uppercase tracking-wide">+150 MAPAS MENTAIS DE METACOGNIÇÃO</p>}
-      {complete&&<img src={HERO_MOCKUP} srcSet={HERO_MOCKUP_SRCSET} sizes="(max-width: 360px) 90vw, 330px" alt="Plano Completo com +150 Mapas Mentais de Metacognição" width={1024} height={1024} className="mx-auto mt-5 w-full max-w-[330px] object-contain" loading="lazy" decoding="async" fetchPriority="low" onError={(event)=>{const element=event.currentTarget;if(element.dataset.originalFallback==="true")return;element.dataset.originalFallback="true";element.removeAttribute("srcset");element.src=HERO_SOURCE;}}/>}
-      <ul className="mt-7 flex-1 space-y-3">
-        {features.map((feature,i)=><li key={feature} className="flex items-center gap-3 text-sm font-bold sm:text-base"><Check className="h-5 w-5 shrink-0 text-blue-600"/><span>{feature}</span></li>)}
-      </ul>
-      <div className="mt-8 border-t border-slate-100 pt-6 text-center">
-        <p className="pricing-price-original">{complete?'R$ 67,00':'R$ 37,00'}</p>
-        <p className={'pricing-price-current ' + (complete?'pricing-price-premium':'pricing-price-essential')}>{complete?'R$ 27,00':'R$ 14,90'}</p>
-        {complete&&<div className="premium-value-note-wrap"><p className="premium-value-note">Com apenas <span>R$ 12,10 a mais</span>, destrave o acervo completo de mapas + 7 materiais práticos para desenvolver sua clareza mental e autoavaliação.</p></div>}
-        <p className="mt-1 text-xs font-semibold text-slate-500 sm:text-sm">Pagamento único. Sem mensalidade.</p>
-        <div className="mt-6">{complete?<Button href={checkoutHref(CHECKOUTS.COMPLETO)}>QUERO COMPRAR</Button>:<><Button muted onClick={onUpgrade}>QUERO O PLANO ESSENCIAL</Button><div className="pricing-promo-nudge mt-3 flex items-center justify-center gap-1.5 text-xs font-black sm:text-sm">CONFIRA ABAIXO👇</div></>}</div>
-        {complete&&<p className="mt-3 text-center text-xs font-semibold text-slate-500">Compra única • Acesso imediato • Garantia de 30 dias</p>}
-      </div>
-    </article>;
-  };
-  return <section id="ofertas" className="perf-section bg-[#F0F4FA] px-4 py-14 sm:py-20">
-    <div className="mx-auto max-w-6xl">
-      <h2 className="text-center text-2xl font-black text-slate-900 sm:text-4xl">ESCOLHA A MELHOR <span className="text-blue-600">OPÇÃO PARA VOCÊ</span></h2>
-      <div className="mt-8 grid items-stretch gap-8 lg:grid-cols-2"><Card complete={false}/><Card complete/></div>
+  return <section id="ofertas" className="perf-section px-4 py-14 sm:py-20">
+    <div className="mx-auto max-w-3xl">
+      <h2 className="mb-8 text-center text-2xl font-black sm:text-4xl">KIT COMPLETO <span className="offer-heading-highlight">PARA COMEÇAR</span></h2>
+      <article className="pricing-card single-offer-card mx-auto flex w-full flex-col rounded-3xl p-6 sm:p-9">
+        <h3 className="text-center text-2xl font-black sm:text-3xl">Tudo o que você precisa para começar</h3>
+        <ul className="mt-7 flex-1 space-y-4">
+          {features.map((feature)=><li key={feature} className="flex items-start gap-3 text-sm font-bold sm:text-base"><Check className="mt-0.5 h-5 w-5 shrink-0"/><span>{feature}</span></li>)}
+        </ul>
+        <div className="mt-8 border-t border-slate-700 pt-6 text-center">
+          <p className="offer-price">R$ 37,00</p>
+          <p className="mt-2 text-xs font-semibold sm:text-sm">Pagamento único. Sem mensalidade.</p>
+          <div className="mt-6"><Button href={checkoutHref(CHECKOUTS.COMPLETO)}>QUERO COMPRAR</Button></div>
+        </div>
+      </article>
     </div>
   </section>;
 }
@@ -285,4 +266,4 @@ function UpgradeModal({open,onClose}:{open:boolean;onClose:()=>void}){
   </div>;
   return typeof document!=='undefined'?createPortal(modal,document.body):null
 }
-export default function App(){const[upgradeOpen,setUpgradeOpen]=useState(false);useEffect(()=>{window.scrollTo(0,0)},[]);return <main className="dark-tech-shell min-h-screen overflow-x-hidden"><Hero/><MapsSection/><ModulesSection/><Bonuses/><Pricing onUpgrade={()=>setUpgradeOpen(true)}/><Guarantee/><FAQ/><Footer/><UpgradeModal open={upgradeOpen} onClose={()=>setUpgradeOpen(false)}/></main>}
+export default function App(){useEffect(()=>{window.scrollTo(0,0)},[]);return <main className="dark-tech-shell min-h-screen overflow-x-hidden"><Hero/><Bonuses/><Pricing/><Guarantee/><FAQ/><Footer/></main>}
