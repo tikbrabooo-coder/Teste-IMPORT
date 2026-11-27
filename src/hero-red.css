@@ -1931,7 +1931,6 @@ body,
   max-width: 405px !important;
   aspect-ratio: 9 / 16 !important;
   height: auto !important;
-  max-height: min(80vh, 720px) !important;
   margin-right: auto !important;
   margin-left: auto !important;
   overflow: hidden !important;
@@ -1996,7 +1995,6 @@ body,
   #root #hero-section .hero-video-frame {
     width: min(100%, 360px) !important;
     max-width: 360px !important;
-    max-height: min(78vh, 640px) !important;
     border-radius: 16px !important;
   }
 }
