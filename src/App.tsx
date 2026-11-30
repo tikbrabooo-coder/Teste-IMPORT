@@ -119,7 +119,6 @@ function Pricing(){
     '+200 módulos completos pra renda extra com estofados, cadeiras e ar condicionados',
     'Checklist de Equipamentos para Começar',
     'Tabela de Preços para Cobrar',
-    '20 Mensagens de WhatsApp Prontas para Usar',
     'Calendário de Anotações',
     'Serviços Prontos para Começar'
   ];
