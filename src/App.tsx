@@ -46,7 +46,17 @@ const bonuses = [
   {title:'Kit de Clareza Mental e Organização de Ideias',description:'Estruture ideias e transforme pensamentos dispersos em um plano visual.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Kit%20de%20Clareza%20Mental%203D.png'},
   {title:'Manual para Questionar as Próprias Conclusões',description:'Use perguntas guiadas para examinar interpretações e conclusões com mais cuidado.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Manual%20Para%20Questionar%20Conclus%C3%B5es%20%281%29.png'}
 ];
-const Button=({href,children,muted=false,onClick}:{href?:string;children:React.ReactNode;muted?:boolean;onClick?:()=>void})=>{const isCheckout=Boolean(href&&(href.includes('payfast.greenn.com.br/redirect/')||href.includes('app.zuptos.com.br/checkout/')));const className=`inline-flex w-full items-center justify-center gap-2 rounded-2xl px-6 py-4 text-center font-extrabold uppercase transition ${isCheckout?'go-to-checkout ':''}${muted?'border border-slate-300 bg-white text-slate-900 hover:bg-slate-50':'bg-emerald-600 text-white shadow-pink-cta hover:bg-emerald-700'}`;const inner=<><span className={isCheckout?'go-to-checkout':''} style={isCheckout?{pointerEvents:'none'}:undefined}>{children}</span><ArrowRight className={isCheckout?'h-5 w-5 go-to-checkout':'h-5 w-5'} style={isCheckout?{pointerEvents:'none'}:undefined}/></>;if(isCheckout&&href)return <a href={href} className={className}>{inner}</a>;return <a href={href||'#'} onClick={onClick?e=>{e.preventDefault();onClick()}:undefined} className={className}>{inner}</a>};
+const Button=({href,children,muted=false,onClick}:{href?:string;children:React.ReactNode;muted?:boolean;onClick?:()=>void})=>{
+  const isCheckout=Boolean(href&&(
+    href.includes('payfast.greenn.com.br/redirect/')||
+    href.includes('app.zuptos.com.br/checkout/')||
+    href.includes('pay.cakto.com.br/')
+  ));
+  const className=`inline-flex w-full items-center justify-center gap-2 rounded-2xl px-6 py-4 text-center font-extrabold uppercase transition ${isCheckout?'go-to-checkout ':''}${muted?'border border-slate-300 bg-white text-slate-900 hover:bg-slate-50':'bg-emerald-600 text-white shadow-pink-cta hover:bg-emerald-700'}`;
+  const inner=<><span>{children}</span><ArrowRight className="h-5 w-5"/></>;
+  if(isCheckout&&href)return <a href={href} className={className}>{inner}</a>;
+  return <a href={href||'#'} onClick={onClick?e=>{e.preventDefault();onClick()}:undefined} className={className}>{inner}</a>
+};
 function Hero(){return <section id="hero-section" className="bg-black px-4 py-8 sm:py-10"><div className="mx-auto max-w-[1229px] text-center"><h1 className="hero-offer-headline mx-auto mb-6 max-w-4xl text-center">Aprenda a fazer higienização de estofados, limpezas de ar condicionado, aluguel de cadeiras e muito mais, tudo dentro da sua casa <span className="hero-gold-highlight">em apenas 7 dias</span> e <span className="hero-gold-highlight">sem gastar milhares de reais</span>.</h1><div className="hero-video-frame mx-auto w-full"><video className="hero-video" src="https://i.imgur.com/ricdoQY.mp4" controls playsInline preload="metadata" controlsList="nodownload noplaybackrate" disablePictureInPicture aria-label="Vídeo de apresentação dos Mapas Mentais de Metacognição"><p>Seu navegador não consegue reproduzir este vídeo.</p></video></div></div></section>}
 function PainSolutions(){
   const items = [
