@@ -42,7 +42,7 @@ function Hero(){
 
   return <section id="hero-section" className="bg-black px-4 py-8 sm:py-10">
     <div className="mx-auto max-w-[1229px] text-center">
-      <div className="hero-offer-banner mb-6 w-full rounded-md border border-[#D6B45A] bg-[#D6B45A] px-4 py-3 text-center text-xs font-black uppercase tracking-[0.12em] text-black shadow-[0_3px_16px_rgba(214,180,90,0.18)] sm:text-sm">
+      <div className="hero-promo-gold mb-6 w-full rounded-md border border-[#D6B45A] bg-[#D6B45A] px-4 py-3 text-center text-xs font-black uppercase tracking-[0.12em] text-black shadow-[0_3px_16px_rgba(214,180,90,0.18)] sm:text-sm">
         OFERTA PROMOCIONAL DISPONÍVEL SOMENTE HOJE
       </div>
       <h1 className="hero-offer-headline mx-auto mb-6 max-w-4xl text-center">
