@@ -16,29 +16,6 @@ const HERO_MOCKUP_SRCSET = [
 const img = (name: string, width = 768) => optimizeImage(ASSET + encodeURIComponent(name), width, 70);
 const CHECKOUTS = { ESSENCIAL: 'https://app.zuptos.com.br/checkout/379b8701b0decb56', COMPLETO: 'https://pay.cakto.com.br/bi3xeo5_1366090', UPSELL: 'https://app.zuptos.com.br/checkout/3562e3fbe46e2e86' };
 
-/** Repasse ao checkout os parâmetros de campanha recebidos pela página de vendas. */
-const checkoutHref = (checkoutUrl: string) => {
-  if (typeof window === 'undefined') return checkoutUrl;
-
-  const incomingParams = new URLSearchParams(window.location.search);
-  const isTrackingParam = (key: string) =>
-    /^(utm_[a-z0-9_]+|fbclid|gclid|gbraid|wbraid|ttclid|twclid|msclkid|xcod|sck|src|sub[_-]?id[_-]?\d*|sub\d+|aff[_-]?sub[_-]?\d*|click[_-]?id|li_fat_id|epik|rdt_cid|sc_cid)$/i.test(key);
-
-  const destination = new URL(checkoutUrl);
-  // Remove UTMs antigos que foram copiados quando o componente foi renderizado.
-  [...destination.searchParams.keys()].forEach((key) => {
-    if (isTrackingParam(key)) destination.searchParams.delete(key);
-  });
-
-  // Lê os parâmetros atuais no momento do clique e os envia ao checkout.
-  incomingParams.forEach((value, key) => {
-    if (isTrackingParam(key) && value.trim() !== '') {
-      destination.searchParams.set(key, value);
-    }
-  });
-
-  return destination.toString();
-};
 const bonuses = [
   {title:'Checklist de Autoavaliação Cognitiva',description:'Observe seus hábitos mentais e identifique padrões que merecem atenção.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Checklist%20de%20Autoavalia%C3%A7%C3%A3o%20Cognitiva.png'},
   {title:'30 Mapas para Destravar Decisões',description:'Organize possibilidades, compare caminhos e escolha com mais clareza.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/30%20Mapas%20para%20Destravar%20Decis%C3%B5es.png'},
@@ -47,14 +24,8 @@ const bonuses = [
   {title:'Manual para Questionar as Próprias Conclusões',description:'Use perguntas guiadas para examinar interpretações e conclusões com mais cuidado.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Manual%20Para%20Questionar%20Conclus%C3%B5es%20%281%29.png'}
 ];
 const Button=({href,children,muted=false,onClick}:{href?:string;children:React.ReactNode;muted?:boolean;onClick?:()=>void})=>{
-  const isCheckout=Boolean(href&&(
-    href.includes('payfast.greenn.com.br/redirect/')||
-    href.includes('app.zuptos.com.br/checkout/')||
-    href.includes('pay.cakto.com.br/')
-  ));
-  const className=`inline-flex w-full items-center justify-center gap-2 rounded-2xl px-6 py-4 text-center font-extrabold uppercase transition ${isCheckout?'go-to-checkout ':''}${muted?'border border-slate-300 bg-white text-slate-900 hover:bg-slate-50':'bg-emerald-600 text-white shadow-pink-cta hover:bg-emerald-700'}`;
+  const className=`inline-flex w-full items-center justify-center gap-2 rounded-2xl px-6 py-4 text-center font-extrabold uppercase transition ${muted?'border border-slate-300 bg-white text-slate-900 hover:bg-slate-50':'bg-emerald-600 text-white shadow-pink-cta hover:bg-emerald-700'}`;
   const inner=<><span>{children}</span><ArrowRight className="h-5 w-5"/></>;
-  if(isCheckout&&href)return <a href={href} className={className}>{inner}</a>;
   return <a href={href||'#'} onClick={onClick?e=>{e.preventDefault();onClick()}:undefined} className={className}>{inner}</a>
 };
 function Hero(){return <section id="hero-section" className="bg-black px-4 py-8 sm:py-10"><div className="mx-auto max-w-[1229px] text-center"><h1 className="hero-offer-headline mx-auto mb-6 max-w-4xl text-center">Aprenda a fazer higienização de estofados, limpezas de ar condicionado, aluguel de cadeiras e muito mais, tudo dentro da sua casa <span className="hero-gold-highlight">em apenas 7 dias</span> e <span className="hero-gold-highlight">sem gastar milhares de reais</span>.</h1><div className="hero-video-frame mx-auto w-full"><video className="hero-video" src="https://i.imgur.com/ricdoQY.mp4" controls playsInline preload="metadata" controlsList="nodownload noplaybackrate" disablePictureInPicture aria-label="Vídeo de apresentação dos Mapas Mentais de Metacognição"><p>Seu navegador não consegue reproduzir este vídeo.</p></video></div></div></section>}
@@ -143,7 +114,7 @@ function Pricing(){
         <div className="mt-8 border-t border-slate-700 pt-6 text-center">
           <p className="offer-price">R$ 37,00</p>
           <p className="mt-2 text-xs font-semibold sm:text-sm">Pagamento único. Sem mensalidade.</p>
-          <div className="mt-6"><Button href={checkoutHref(CHECKOUTS.COMPLETO)}>QUERO COMPRAR</Button></div>
+          <div className="mt-6"><Button href={CHECKOUTS.COMPLETO}>QUERO COMPRAR</Button></div>
         </div>
       </article>
     </div>
@@ -178,16 +149,16 @@ function FAQ(){
 }
 function UpgradeModal({open,onClose}:{open:boolean;onClose:()=>void}){
   if(!open)return null;
-  const completeUrl = checkoutHref(CHECKOUTS.UPSELL);
-  const essentialUrl = checkoutHref(CHECKOUTS.ESSENCIAL);
+  const completeUrl = CHECKOUTS.UPSELL;
+  const essentialUrl = CHECKOUTS.ESSENCIAL;
   const modal=<div id="upgrade-modal-overlay" className="fixed inset-0 z-[2147483647] flex items-center justify-center bg-slate-950/70 p-3 font-sans" role="dialog" aria-modal="true" aria-label="Oferta especial do Plano Completo">
     <div id="upgrade-modal-card" className="relative w-full max-w-[330px] rounded-2xl bg-white p-4 shadow-2xl sm:max-w-[350px] sm:p-5">
       <button id="upgrade-modal-close" type="button" onClick={onClose} aria-label="Fechar oferta" className="absolute right-2 top-2 flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200"><X className="h-4 w-4"/></button>
       <p className="upgrade-modal-label">Oferta especial</p>
       <h2 className="upgrade-modal-title">Leve o Plano Completo por <span>R$ 19,90</span></h2>
       <p className="upgrade-modal-description">Tenha os +150 mapas mentais e mais 7 materiais práticos por apenas <strong>R$ 7,10 a menos</strong> que o preço normal de R$ 27,00.</p>
-      <a id="upgrade-modal-primary" href={completeUrl} className="upgrade-modal-primary go-to-checkout"><span className="go-to-checkout" style={{pointerEvents:'none'}}>Quero o Plano Completo</span></a>
-      <a id="upgrade-modal-secondary" href={essentialUrl} className="upgrade-modal-secondary go-to-checkout"><span className="go-to-checkout" style={{pointerEvents:'none'}}>Não, prefiro o Essencial por R$ 14,90</span></a>
+      <a id="upgrade-modal-primary" href={completeUrl} className="upgrade-modal-primary"><span>Quero o Plano Completo</span></a>
+      <a id="upgrade-modal-secondary" href={essentialUrl} className="upgrade-modal-secondary"><span>Não, prefiro o Essencial por R$ 14,90</span></a>
     </div>
   </div>;
   return typeof document!=='undefined'?createPortal(modal,document.body):null
