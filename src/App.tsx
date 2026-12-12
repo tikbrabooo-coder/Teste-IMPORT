@@ -28,7 +28,7 @@ const Button=({href,children,muted=false,onClick}:{href?:string;children:React.R
   const inner=<><span>{children}</span><ArrowRight className="h-5 w-5"/></>;
   return <a href={href||'#'} onClick={onClick?e=>{e.preventDefault();onClick()}:undefined} className={className}>{inner}</a>
 };
-function Hero(){return <section id="hero-section" className="bg-black px-4 py-8 sm:py-10"><div className="mx-auto max-w-[1229px] text-center"><h1 className="hero-offer-headline mx-auto mb-6 max-w-4xl text-center">Aprenda a fazer higienização de estofados, limpezas de ar condicionado, aluguel de cadeiras e muito mais, tudo dentro da sua casa <span className="hero-gold-highlight">em apenas 7 dias</span> e <span className="hero-gold-highlight">sem gastar milhares de reais</span>.</h1><div className="hero-video-frame mx-auto w-full"><video className="hero-video" src="https://i.imgur.com/ricdoQY.mp4" controls playsInline preload="metadata" controlsList="nodownload noplaybackrate" disablePictureInPicture aria-label="Vídeo de apresentação dos Mapas Mentais de Metacognição"><p>Seu navegador não consegue reproduzir este vídeo.</p></video></div></div></section>}
+function Hero(){return <section id="hero-section" className="bg-black px-4 py-8 sm:py-10"><div className="mx-auto max-w-[1229px] text-center"><div className="mb-6 w-full rounded-md border border-[#D6B45A] bg-[#D6B45A] px-4 py-3 text-center text-xs font-black uppercase tracking-[0.12em] text-black shadow-[0_3px_16px_rgba(214,180,90,0.18)] sm:text-sm">OFERTA PROMOCIONAL DISPONÍVEL SOMENTE HOJE</div><h1 className="hero-offer-headline mx-auto mb-6 max-w-4xl text-center">Aprenda a fazer higienização de estofados, limpezas de ar condicionado, aluguel de cadeiras e muito mais, tudo dentro da sua casa <span className="hero-gold-highlight">em apenas 7 dias</span> e <span className="hero-gold-highlight">sem gastar milhares de reais</span>.</h1><div className="hero-video-frame mx-auto w-full"><video className="hero-video" src="https://i.imgur.com/ricdoQY.mp4" controls playsInline preload="metadata" controlsList="nodownload noplaybackrate" disablePictureInPicture aria-label="Vídeo de apresentação dos Mapas Mentais de Metacognição"><p>Seu navegador não consegue reproduzir este vídeo.</p></video></div></div></section>}
 function PainSolutions(){
   const items = [
     {
@@ -112,6 +112,7 @@ function Pricing(){
           {features.map((feature)=><li key={feature} className="flex items-start gap-3 text-sm font-bold sm:text-base"><Check className="mt-0.5 h-5 w-5 shrink-0"/><span>{feature}</span></li>)}
         </ul>
         <div className="mt-8 border-t border-slate-700 pt-6 text-center">
+          <p className="mb-1 text-lg font-extrabold text-slate-400 line-through decoration-2">R$ 97,00</p>
           <p className="offer-price">R$ 37,00</p>
           <p className="mt-2 text-xs font-semibold sm:text-sm">Pagamento único. Sem mensalidade.</p>
           <div className="mt-6"><Button href={CHECKOUTS.COMPLETO}>QUERO COMPRAR</Button></div>
