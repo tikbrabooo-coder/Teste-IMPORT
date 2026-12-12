@@ -77,6 +77,9 @@ function Hero(){
           </div>
         )}
       </div>
+      <div className="mx-auto mt-6 max-w-md">
+        <Button href="#ofertas">Garanta seu acesso</Button>
+      </div>
     </div>
   </section>;
 }
