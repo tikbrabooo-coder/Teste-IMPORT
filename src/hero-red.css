@@ -2384,3 +2384,13 @@ body,
     min-height: 190px !important;
   }
 }
+
+
+/* Força o preço original da oferta em vermelho, acima das regras globais do card. */
+#root #ofertas .single-offer-card p.pricing-price-original {
+  color: #EF4444 !important;
+  -webkit-text-fill-color: #EF4444 !important;
+  text-decoration-line: line-through !important;
+  text-decoration-color: #EF4444 !important;
+  text-decoration-thickness: 2px !important;
+}
