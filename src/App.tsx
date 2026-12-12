@@ -163,7 +163,7 @@ function Pricing(){
           {features.map((feature)=><li key={feature} className="flex items-start gap-3 text-sm font-bold sm:text-base"><Check className="mt-0.5 h-5 w-5 shrink-0"/><span>{feature}</span></li>)}
         </ul>
         <div className="mt-8 border-t border-slate-700 pt-6 text-center">
-          <p className="mb-1 text-lg font-extrabold text-red-500 line-through decoration-2">R$ 97,00</p>
+          <p className="pricing-price-original mb-1 text-lg font-extrabold line-through decoration-2">R$ 97,00</p>
           <p className="offer-price">R$ 37,00</p>
           <p className="mt-2 text-xs font-semibold sm:text-sm">Pagamento único. Sem mensalidade.</p>
           <div className="mt-6"><Button href={CHECKOUTS.COMPLETO}>QUERO COMPRAR</Button></div>
