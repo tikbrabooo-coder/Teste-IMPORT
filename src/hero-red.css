@@ -2482,3 +2482,36 @@ body,
     animation: none !important;
   }
 }
+
+
+/* Faixa promocional da Hero: fundo dourado sólido em toda a superfície. */
+#root #hero-section div.hero-promo-gold {
+  box-sizing: border-box !important;
+  display: flex !important;
+  width: calc(100% + 12px) !important;
+  min-height: 58px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 0 24px -6px !important;
+  padding: 12px 14px !important;
+  border: 1px solid #E7C979 !important;
+  border-radius: 7px !important;
+  background: #D6B45A !important;
+  background-color: #D6B45A !important;
+  background-image: none !important;
+  color: #FFFFFF !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 3px 16px rgba(214,180,90,.2) !important;
+}
+#root #hero-section div.hero-promo-gold,
+#root #hero-section div.hero-promo-gold * {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+@media (max-width: 640px) {
+  #root #hero-section div.hero-promo-gold {
+    width: calc(100% + 12px) !important;
+    min-height: 58px !important;
+    margin-left: -6px !important;
+    padding: 12px 10px !important;
+  }
+}
