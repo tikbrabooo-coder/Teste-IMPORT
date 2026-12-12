@@ -23,8 +23,8 @@ const bonuses = [
   {title:'Kit de Clareza Mental e Organização de Ideias',description:'Estruture ideias e transforme pensamentos dispersos em um plano visual.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Kit%20de%20Clareza%20Mental%203D.png'},
   {title:'Manual para Questionar as Próprias Conclusões',description:'Use perguntas guiadas para examinar interpretações e conclusões com mais cuidado.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Manual%20Para%20Questionar%20Conclus%C3%B5es%20%281%29.png'}
 ];
-const Button=({href,children,muted=false,onClick}:{href?:string;children:React.ReactNode;muted?:boolean;onClick?:()=>void})=>{
-  const className=`inline-flex w-full items-center justify-center gap-2 rounded-2xl px-6 py-4 text-center font-extrabold uppercase transition ${muted?'border border-slate-300 bg-white text-slate-900 hover:bg-slate-50':'bg-emerald-600 text-white shadow-pink-cta hover:bg-emerald-700'}`;
+const Button=({href,children,muted=false,onClick,heroCta=false}:{href?:string;children:React.ReactNode;muted?:boolean;onClick?:()=>void;heroCta?:boolean})=>{
+  const className=`inline-flex w-full items-center justify-center gap-2 rounded-2xl px-6 py-4 text-center font-extrabold uppercase transition ${heroCta?'hero-main-cta':muted?'border border-slate-300 bg-white text-slate-900 hover:bg-slate-50':'bg-emerald-600 text-white shadow-pink-cta hover:bg-emerald-700'}`;
   const inner=<><span>{children}</span><ArrowRight className="h-5 w-5"/></>;
   return <a href={href||'#'} onClick={onClick?e=>{e.preventDefault();onClick()}:undefined} className={className}>{inner}</a>
 };
@@ -42,7 +42,7 @@ function Hero(){
 
   return <section id="hero-section" className="bg-black px-4 py-8 sm:py-10">
     <div className="mx-auto max-w-[1229px] text-center">
-      <div className="mb-6 w-full rounded-md border border-[#D6B45A] bg-[#D6B45A] px-4 py-3 text-center text-xs font-black uppercase tracking-[0.12em] text-black shadow-[0_3px_16px_rgba(214,180,90,0.18)] sm:text-sm">
+      <div className="hero-offer-banner mb-6 w-full rounded-md border border-[#D6B45A] bg-[#D6B45A] px-4 py-3 text-center text-xs font-black uppercase tracking-[0.12em] text-black shadow-[0_3px_16px_rgba(214,180,90,0.18)] sm:text-sm">
         OFERTA PROMOCIONAL DISPONÍVEL SOMENTE HOJE
       </div>
       <h1 className="hero-offer-headline mx-auto mb-6 max-w-4xl text-center">
@@ -77,8 +77,8 @@ function Hero(){
           </div>
         )}
       </div>
-      <div className="mx-auto mt-6 max-w-md">
-        <Button href="#ofertas">Garanta seu acesso</Button>
+      <div className="hero-cta-wrap mx-auto mt-6">
+        <Button href="#ofertas" heroCta>Garanta seu acesso</Button>
       </div>
     </div>
   </section>;
