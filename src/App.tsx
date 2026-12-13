@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { ArrowDown, ArrowRight, ArrowLeft, Check, ChevronDown, ShieldCheck, Sparkles, Star, Trophy, LockKeyhole, Play, X } from 'lucide-react';
+import { ArrowDown, ArrowRight, Check, ChevronDown, ShieldCheck, Sparkles, Star, Trophy, LockKeyhole, Play, X } from 'lucide-react';
 
 const ASSET = 'https://rainbow-brioche-d5ce72.netlify.app/images/';
 const HERO_SOURCE = 'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Mapas%20de%20Metacogni%C3%A7%C3%A3o%20Infogr%C3%A1fica.png';
@@ -178,42 +178,25 @@ const complementaryMaterials = [
 ];
 
 function MaterialsCarousel(){
-  const trackRef = useRef<HTMLDivElement | null>(null);
-  const moveCarousel = (direction: -1 | 1) => {
-    const track = trackRef.current;
-    if (!track) return;
-    const card = track.querySelector<HTMLElement>(".materials-carousel-card");
-    const distance = card ? card.getBoundingClientRect().width + 18 : track.clientWidth * 0.85;
-    track.scrollBy({left: distance * direction, behavior: "smooth"});
-  };
+  const renderImageGroup = (copy: "first" | "second") => (
+    <div className="materials-carousel-group" aria-hidden={copy === "second"}>
+      {complementaryMaterials.map((material,index)=><div className="materials-carousel-image" key={copy + "-" + material.title}>
+        <img
+          src={material.image}
+          alt={copy === "first" ? material.title : ""}
+          loading={copy === "first" && index < 3 ? "eager" : "lazy"}
+          decoding="async"
+        />
+      </div>)}
+    </div>
+  );
 
-  return <section id="materiais-complementares" className="materials-carousel-section">
-    <div className="materials-carousel-inner">
-      <div className="materials-carousel-heading">
-        <p className="materials-carousel-kicker">MATERIAIS EXTRAS</p>
-        <h2>Conteúdos para ajudar você na prática</h2>
-        <p>Deslize para conferir os materiais complementares incluídos.</p>
+  return <section id="materiais-complementares" className="materials-carousel-section" aria-label="Materiais complementares">
+    <div className="materials-carousel-viewport">
+      <div className="materials-carousel-track">
+        {renderImageGroup("first")}
+        {renderImageGroup("second")}
       </div>
-      <div className="materials-carousel-controls">
-        <button type="button" onClick={()=>moveCarousel(-1)} aria-label="Ver materiais anteriores" className="materials-carousel-arrow">
-          <ArrowLeft className="h-5 w-5"/>
-        </button>
-        <button type="button" onClick={()=>moveCarousel(1)} aria-label="Ver próximos materiais" className="materials-carousel-arrow">
-          <ArrowRight className="h-5 w-5"/>
-        </button>
-      </div>
-      <div className="materials-carousel-track" ref={trackRef} aria-label="Carrossel de materiais complementares">
-        {complementaryMaterials.map((material,index)=><article className="materials-carousel-card" key={material.title}>
-          <div className="materials-carousel-image">
-            <img src={material.image} alt={material.title} loading="lazy" decoding="async"/>
-          </div>
-          <div className="materials-carousel-caption">
-            <span className="materials-carousel-index">MATERIAL {String(index+1).padStart(2,"0")}</span>
-            <h3>{material.title}</h3>
-          </div>
-        </article>)}
-      </div>
-      <p className="materials-carousel-hint">← Arraste ou use as setas para ver todos os materiais →</p>
     </div>
   </section>;
 }
