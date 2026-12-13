@@ -2515,3 +2515,167 @@ body,
     padding: 12px 10px !important;
   }
 }
+
+
+/* Carrossel com os seis materiais complementares enviados ao GitHub. */
+#root #materiais-complementares {
+  padding: 58px 18px 64px !important;
+  background: #000000 !important;
+  color: #FFFFFF !important;
+  border-top: 1px solid rgba(214,180,90,.16) !important;
+  border-bottom: 1px solid rgba(214,180,90,.16) !important;
+}
+#root #materiais-complementares .materials-carousel-inner {
+  width: 100% !important;
+  max-width: 1120px !important;
+  margin: 0 auto !important;
+}
+#root #materiais-complementares .materials-carousel-heading {
+  margin: 0 auto 22px !important;
+  text-align: center !important;
+}
+#root #materiais-complementares .materials-carousel-kicker {
+  margin: 0 0 10px !important;
+  color: #D6B45A !important;
+  font-size: 11px !important;
+  font-weight: 900 !important;
+  letter-spacing: .16em !important;
+}
+#root #materiais-complementares .materials-carousel-heading h2 {
+  margin: 0 !important;
+  color: #FFFFFF !important;
+  font-size: clamp(23px, 3.4vw, 34px) !important;
+  font-weight: 900 !important;
+  line-height: 1.15 !important;
+  letter-spacing: -.035em !important;
+}
+#root #materiais-complementares .materials-carousel-heading > p:last-child {
+  margin: 10px 0 0 !important;
+  color: #B9B9B9 !important;
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+}
+#root #materiais-complementares .materials-carousel-controls {
+  display: flex !important;
+  justify-content: flex-end !important;
+  gap: 10px !important;
+  margin: 0 0 12px !important;
+}
+#root #materiais-complementares .materials-carousel-arrow {
+  display: inline-flex !important;
+  width: 42px !important;
+  height: 42px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  border: 1px solid rgba(214,180,90,.55) !important;
+  border-radius: 50% !important;
+  background: #111111 !important;
+  color: #D6B45A !important;
+  box-shadow: 0 4px 14px rgba(0,0,0,.28) !important;
+  cursor: pointer !important;
+  transition: background .2s ease, transform .2s ease !important;
+}
+#root #materiais-complementares .materials-carousel-arrow:hover {
+  background: #241E11 !important;
+  transform: translateY(-1px) !important;
+}
+#root #materiais-complementares .materials-carousel-track {
+  display: grid !important;
+  grid-auto-flow: column !important;
+  grid-auto-columns: calc((100% - 36px) / 3) !important;
+  gap: 18px !important;
+  width: 100% !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  padding: 2px 2px 12px !important;
+  scroll-snap-type: x mandatory !important;
+  scroll-behavior: smooth !important;
+  overscroll-behavior-x: contain !important;
+  scrollbar-width: thin !important;
+  scrollbar-color: #80652C #171717 !important;
+  -webkit-overflow-scrolling: touch !important;
+}
+#root #materiais-complementares .materials-carousel-card {
+  min-width: 0 !important;
+  overflow: hidden !important;
+  scroll-snap-align: start !important;
+  border: 1px solid rgba(214,180,90,.35) !important;
+  border-radius: 16px !important;
+  background: #090909 !important;
+  box-shadow: 0 10px 26px rgba(0,0,0,.32) !important;
+}
+#root #materiais-complementares .materials-carousel-image {
+  display: flex !important;
+  width: 100% !important;
+  aspect-ratio: 4 / 5 !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+  padding: 8px !important;
+  background: #111111 !important;
+}
+#root #materiais-complementares .materials-carousel-image img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  background: #111111 !important;
+}
+#root #materiais-complementares .materials-carousel-caption {
+  min-height: 92px !important;
+  padding: 13px 15px 16px !important;
+  border-top: 1px solid rgba(214,180,90,.18) !important;
+}
+#root #materiais-complementares .materials-carousel-index {
+  display: block !important;
+  margin-bottom: 6px !important;
+  color: #D6B45A !important;
+  font-size: 9px !important;
+  font-weight: 900 !important;
+  letter-spacing: .13em !important;
+}
+#root #materiais-complementares .materials-carousel-caption h3 {
+  margin: 0 !important;
+  color: #FFFFFF !important;
+  font-size: 14px !important;
+  font-weight: 800 !important;
+  line-height: 1.35 !important;
+}
+#root #materiais-complementares .materials-carousel-hint {
+  margin: 12px 0 0 !important;
+  color: #888888 !important;
+  font-size: 11px !important;
+  text-align: center !important;
+}
+@media (max-width: 900px) {
+  #root #materiais-complementares .materials-carousel-track {
+    grid-auto-columns: calc((100% - 18px) / 2) !important;
+  }
+}
+@media (max-width: 640px) {
+  #root #materiais-complementares {
+    padding: 44px 13px 48px !important;
+  }
+  #root #materiais-complementares .materials-carousel-heading {
+    margin-bottom: 18px !important;
+  }
+  #root #materiais-complementares .materials-carousel-track {
+    grid-auto-columns: minmax(0, 1fr) !important;
+    grid-auto-columns: 84% !important;
+    gap: 12px !important;
+    padding-bottom: 10px !important;
+  }
+  #root #materiais-complementares .materials-carousel-controls {
+    margin-bottom: 10px !important;
+  }
+  #root #materiais-complementares .materials-carousel-image {
+    aspect-ratio: 4 / 5 !important;
+  }
+  #root #materiais-complementares .materials-carousel-caption {
+    min-height: 82px !important;
+  }
+}
