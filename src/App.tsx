@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { ArrowDown, ArrowRight, Check, ChevronDown, ShieldCheck, Sparkles, Star, Trophy, LockKeyhole, Play, X } from 'lucide-react';
+import { ArrowDown, ArrowRight, ArrowLeft, Check, ChevronDown, ShieldCheck, Sparkles, Star, Trophy, LockKeyhole, Play, X } from 'lucide-react';
 
 const ASSET = 'https://rainbow-brioche-d5ce72.netlify.app/images/';
 const HERO_SOURCE = 'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Mapas%20de%20Metacogni%C3%A7%C3%A3o%20Infogr%C3%A1fica.png';
@@ -149,6 +149,75 @@ function ModulesSection(){
     </div>
   </section>;
 }
+
+const complementaryMaterials = [
+  {
+    title: "Como Fechar Orçamentos no WhatsApp",
+    image: "https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Como%20Fechar%20Or%C3%A7amentos%20no%20WhatsApp.png"
+  },
+  {
+    title: "Guia Ilustrado de Limpeza do Ar-Condicionado",
+    image: "https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Guia%20Ilustrado%20de%20Limpeza%20do%20Ar-Condicionado.png"
+  },
+  {
+    title: "Guia para Encontrar os Primeiros Clientes",
+    image: "https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Guia%20para%20Encontrar%20os%20Primeiros%20Clientes.png"
+  },
+  {
+    title: "Higienização de Sofás: Passo a Passo",
+    image: "https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Higieniza%C3%A7%C3%A3o%20de%20Sof%C3%A1s_%20Passo%20a%20Passo.png"
+  },
+  {
+    title: "Venda de Serviços em Pacotes",
+    image: "https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Infogr%C3%A1fico_%20Venda%20de%20Servi%C3%A7os%20em%20Pacotes.png"
+  },
+  {
+    title: "Aluguel de Mesas e Cadeiras",
+    image: "https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Infogr%C3%A1fico_%20aluguel%20de%20mesas%20e%20cadeiras.png"
+  }
+];
+
+function MaterialsCarousel(){
+  const trackRef = useRef<HTMLDivElement | null>(null);
+  const moveCarousel = (direction: -1 | 1) => {
+    const track = trackRef.current;
+    if (!track) return;
+    const card = track.querySelector<HTMLElement>(".materials-carousel-card");
+    const distance = card ? card.getBoundingClientRect().width + 18 : track.clientWidth * 0.85;
+    track.scrollBy({left: distance * direction, behavior: "smooth"});
+  };
+
+  return <section id="materiais-complementares" className="materials-carousel-section">
+    <div className="materials-carousel-inner">
+      <div className="materials-carousel-heading">
+        <p className="materials-carousel-kicker">MATERIAIS EXTRAS</p>
+        <h2>Conteúdos para ajudar você na prática</h2>
+        <p>Deslize para conferir os materiais complementares incluídos.</p>
+      </div>
+      <div className="materials-carousel-controls">
+        <button type="button" onClick={()=>moveCarousel(-1)} aria-label="Ver materiais anteriores" className="materials-carousel-arrow">
+          <ArrowLeft className="h-5 w-5"/>
+        </button>
+        <button type="button" onClick={()=>moveCarousel(1)} aria-label="Ver próximos materiais" className="materials-carousel-arrow">
+          <ArrowRight className="h-5 w-5"/>
+        </button>
+      </div>
+      <div className="materials-carousel-track" ref={trackRef} aria-label="Carrossel de materiais complementares">
+        {complementaryMaterials.map((material,index)=><article className="materials-carousel-card" key={material.title}>
+          <div className="materials-carousel-image">
+            <img src={material.image} alt={material.title} loading="lazy" decoding="async"/>
+          </div>
+          <div className="materials-carousel-caption">
+            <span className="materials-carousel-index">MATERIAL {String(index+1).padStart(2,"0")}</span>
+            <h3>{material.title}</h3>
+          </div>
+        </article>)}
+      </div>
+      <p className="materials-carousel-hint">← Arraste ou use as setas para ver todos os materiais →</p>
+    </div>
+  </section>;
+}
+
 function Pricing(){
   const features = [
     '+200 módulos completos pra renda extra com estofados, cadeiras e ar condicionados',
@@ -218,4 +287,4 @@ function UpgradeModal({open,onClose}:{open:boolean;onClose:()=>void}){
   </div>;
   return typeof document!=='undefined'?createPortal(modal,document.body):null
 }
-export default function App(){useEffect(()=>{window.scrollTo(0,0)},[]);return <main className="dark-tech-shell min-h-screen overflow-x-hidden"><Hero/><ModulesSection/><Pricing/><Guarantee/><FAQ/></main>}
+export default function App(){useEffect(()=>{window.scrollTo(0,0)},[]);return <main className="dark-tech-shell min-h-screen overflow-x-hidden"><Hero/><ModulesSection/><MaterialsCarousel/><Pricing/><Guarantee/><FAQ/></main>}
