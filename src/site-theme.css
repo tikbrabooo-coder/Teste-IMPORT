@@ -647,3 +647,81 @@ aside {
   color: #FFFFFF !important;
   -webkit-text-fill-color: #FFFFFF !important;
 }
+
+
+/* Centraliza o texto da garantia mostrado no print. */
+#root #garantia .guarantee-copy {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  width: 100% !important;
+}
+#root #garantia .guarantee-description {
+  width: 100% !important;
+  max-width: 820px !important;
+  margin: 0 auto !important;
+  text-align: center !important;
+  text-wrap: pretty !important;
+}
+
+/* Rodapé inteiramente centralizado: marca, descrição, navegação e assinatura. */
+#root #site-footer .site-footer-main {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 24px !important;
+  text-align: center !important;
+}
+#root #site-footer .site-footer-brand {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12px !important;
+  max-width: 520px !important;
+  text-align: center !important;
+}
+#root #site-footer .site-footer-brand h2,
+#root #site-footer .site-footer-brand p {
+  width: 100% !important;
+  max-width: 520px !important;
+  margin-right: auto !important;
+  margin-left: auto !important;
+  text-align: center !important;
+}
+#root #site-footer .site-footer-nav {
+  display: flex !important;
+  width: 100% !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 12px 22px !important;
+  text-align: center !important;
+}
+#root #site-footer .site-footer-bottom {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  width: 100% !important;
+  text-align: center !important;
+}
+#root #site-footer .site-footer-bottom span {
+  display: block !important;
+  width: 100% !important;
+  text-align: center !important;
+}
+@media (max-width: 720px) {
+  #root #site-footer .site-footer-main,
+  #root #site-footer .site-footer-brand,
+  #root #site-footer .site-footer-nav,
+  #root #site-footer .site-footer-bottom {
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+  }
+  #root #site-footer .site-footer-nav {
+    gap: 12px 18px !important;
+  }
+}
