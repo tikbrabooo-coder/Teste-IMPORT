@@ -513,3 +513,23 @@ html body #root main.dark-tech-shell > footer#site-footer.site-footer {
   #root #hero-section a.hero-main-cta,
   #root #materiais-complementares .materials-carousel-track { animation: none !important; }
 }
+
+
+/* Azul final uniforme, mais profundo e luminoso nas três áreas principais. */
+html body #root main.dark-tech-shell > section#modulos.modules-section,
+html body #root main.dark-tech-shell > section#ofertas,
+html body #root main.dark-tech-shell > footer#site-footer.site-footer {
+  background: #0A2A50 !important;
+  background-color: #0A2A50 !important;
+  background-image: none !important;
+  color: #FFFFFF !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.08), inset 0 16px 34px rgba(33,104,169,.10), 0 0 24px rgba(10,42,80,.12) !important;
+  border-color: #21466D !important;
+}
+#root #site-footer .site-footer-bottom {
+  border-top-color: #315578 !important;
+}
+#root #site-footer .site-footer-brand-mark {
+  color: #0A2A50 !important;
+  -webkit-text-fill-color: #0A2A50 !important;
+}
