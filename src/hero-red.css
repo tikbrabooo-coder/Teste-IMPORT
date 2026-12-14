@@ -2841,8 +2841,8 @@ body,
 
 
 /* Tema claro consistente: todas as seções brancas e textos escuros para máximo contraste. */
-#root html,
-#root body,
+html,
+body,
 #root main.dark-tech-shell {
   background: #FFFFFF !important;
   background-color: #FFFFFF !important;
