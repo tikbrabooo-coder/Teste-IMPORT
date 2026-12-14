@@ -599,3 +599,23 @@ article,
 aside {
   font-family: Inter, Arial, Helvetica, sans-serif !important;
 }
+
+
+/* Módulos sem o bloco azul atrás do texto: mantém apenas a numeração dourada e o texto. */
+#root #modulos .module-card-title,
+#root #modulos .module-card-title * {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+#root #modulos .module-card-title {
+  padding: 15px 4px !important;
+  color: #FFFFFF !important;
+}
+#root #modulos .module-card-title * {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
