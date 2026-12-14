@@ -212,7 +212,7 @@ function Pricing(){
   ];
   return <section id="ofertas" className="perf-section px-4 py-14 sm:py-20">
     <div className="mx-auto max-w-3xl">
-      <h2 className="mb-8 text-center text-2xl font-black sm:text-4xl">KIT COMPLETO <span className="offer-heading-highlight">PARA COMEÇAR</span></h2>
+      <h2 className="offer-section-title"><span>KIT COMPLETO</span><span className="offer-heading-highlight">PARA COMEÇAR</span></h2>
       <article className="pricing-card single-offer-card mx-auto flex w-full flex-col rounded-3xl p-6 sm:p-9">
         <h3 className="text-center text-2xl font-black sm:text-3xl">Tudo o que você precisa para começar:</h3>
         <ul className="mt-7 flex-1 space-y-4">
