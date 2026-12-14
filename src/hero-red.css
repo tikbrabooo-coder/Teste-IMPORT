@@ -2780,3 +2780,61 @@ body,
     transform: none !important;
   }
 }
+
+
+/* Ajuste visual da Hero e da demonstração dos materiais. */
+#root #hero-section div.hero-promo-gold {
+  background: #D62828 !important;
+  background-color: #D62828 !important;
+  background-image: none !important;
+  border: 1px solid #D6B45A !important;
+  border-radius: 8px !important;
+  color: #FFFFFF !important;
+}
+#root #hero-section div.hero-promo-gold,
+#root #hero-section div.hero-promo-gold * {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+
+#root #materiais-complementares {
+  padding: 30px 0 28px !important;
+}
+#root #materiais-complementares .materials-carousel-demo-title {
+  display: block !important;
+  margin: 0 16px 22px !important;
+  color: #FFFFFF !important;
+  font-family: "Inter", Arial, Helvetica, sans-serif !important;
+  font-size: clamp(21px, 3vw, 29px) !important;
+  font-weight: 900 !important;
+  line-height: 1.2 !important;
+  letter-spacing: -.025em !important;
+  text-align: center !important;
+}
+#root #materiais-complementares .materials-carousel-image {
+  height: auto !important;
+  aspect-ratio: 3 / 2 !important;
+  overflow: hidden !important;
+  border: 1px solid rgba(214,180,90,.78) !important;
+  border-radius: 12px !important;
+  background: #080808 !important;
+  box-shadow: 0 0 0 1px rgba(214,180,90,.10), 0 5px 18px rgba(0,0,0,.28) !important;
+}
+#root #materiais-complementares .materials-carousel-image img {
+  border: 0 !important;
+  border-radius: 10px !important;
+  object-fit: contain !important;
+}
+@media (max-width: 640px) {
+  #root #materiais-complementares {
+    padding: 24px 0 20px !important;
+  }
+  #root #materiais-complementares .materials-carousel-demo-title {
+    margin-bottom: 17px !important;
+    font-size: 21px !important;
+  }
+  #root #materiais-complementares .materials-carousel-image {
+    aspect-ratio: 3 / 2 !important;
+    height: auto !important;
+  }
+}
