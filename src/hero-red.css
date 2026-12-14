@@ -2838,3 +2838,208 @@ body,
     height: auto !important;
   }
 }
+
+
+/* Tema claro consistente: todas as seções brancas e textos escuros para máximo contraste. */
+#root html,
+#root body,
+#root main.dark-tech-shell {
+  background: #FFFFFF !important;
+  background-color: #FFFFFF !important;
+  color: #171717 !important;
+}
+#root main.dark-tech-shell:before {
+  display: none !important;
+  content: none !important;
+}
+#root main.dark-tech-shell > section,
+#root main.dark-tech-shell > footer,
+#root main.dark-tech-shell > aside {
+  background: #FFFFFF !important;
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+  color: #171717 !important;
+  border-color: #E5E7EB !important;
+}
+#root main.dark-tech-shell > section,
+#root main.dark-tech-shell > section *:not(video):not(img),
+#root main.dark-tech-shell > footer,
+#root main.dark-tech-shell > footer * {
+  color: #171717 !important;
+  -webkit-text-fill-color: #171717 !important;
+}
+
+/* Superfícies internas claras, sem cartões escuros sobre o fundo branco. */
+#root #modulos .module-card-title,
+#root #ofertas .pricing-card,
+#root #garantia .guarantee-inner {
+  background: #FFFFFF !important;
+  background-color: #FFFFFF !important;
+  border-color: #E5E7EB !important;
+  color: #171717 !important;
+  box-shadow: 0 8px 24px rgba(15,23,42,.07) !important;
+}
+#root #modulos .module-card-title *,
+#root #ofertas .pricing-card *,
+#root #garantia .guarantee-inner * {
+  color: #171717 !important;
+  -webkit-text-fill-color: #171717 !important;
+}
+#root #modulos .module-number {
+  background: #D6B45A !important;
+  color: #171717 !important;
+  -webkit-text-fill-color: #171717 !important;
+}
+#root #modulos .modules-section-highlight,
+#root #modulos .module-label,
+#root #garantia .guarantee-title-cyan,
+#root #ofertas .offer-heading-highlight,
+#root #faq .faq-heading span,
+#root #materiais-complementares .materials-carousel-demo-title {
+  color: #171717 !important;
+  -webkit-text-fill-color: #171717 !important;
+}
+#root #ofertas .single-offer-card .offer-price,
+#root #ofertas .single-offer-card p.pricing-price-original {
+  color: #171717 !important;
+  -webkit-text-fill-color: #171717 !important;
+}
+#root #faq .faq-row,
+#root #faq .border-slate-300 {
+  border-color: #D1D5DB !important;
+}
+#root #faq .faq-plus {
+  color: #171717 !important;
+  -webkit-text-fill-color: #171717 !important;
+}
+
+/* Exceções de contraste: faixa promocional vermelha e botões verdes mantêm texto branco. */
+#root #hero-section div.hero-promo-gold,
+#root #hero-section div.hero-promo-gold * {
+  background-color: #D62828 !important;
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+#root #hero-section a.hero-main-cta,
+#root #hero-section a.hero-main-cta *,
+#root main.dark-tech-shell a.bg-emerald-600,
+#root main.dark-tech-shell a.bg-emerald-600 *,
+#root main.dark-tech-shell a.bg-emerald-700,
+#root main.dark-tech-shell a.bg-emerald-700 * {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+
+/* Rodapé branco, limpo e responsivo com assinatura Juarez Ferreira. */
+#root #site-footer.site-footer {
+  display: block !important;
+  padding: 42px 20px 20px !important;
+  background: #FFFFFF !important;
+  background-color: #FFFFFF !important;
+  color: #171717 !important;
+  border-top: 1px solid #E5E7EB !important;
+}
+#root #site-footer .site-footer-inner {
+  width: 100% !important;
+  max-width: 1120px !important;
+  margin: 0 auto !important;
+}
+#root #site-footer .site-footer-main {
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  gap: 34px !important;
+  padding-bottom: 30px !important;
+}
+#root #site-footer .site-footer-brand {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 14px !important;
+  max-width: 440px !important;
+}
+#root #site-footer .site-footer-brand-mark {
+  display: flex !important;
+  flex: 0 0 44px !important;
+  width: 44px !important;
+  height: 44px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 12px !important;
+  background: #D6B45A !important;
+  color: #171717 !important;
+  font-size: 14px !important;
+  font-weight: 950 !important;
+  letter-spacing: -.04em !important;
+}
+#root #site-footer .site-footer-brand h2 {
+  margin: 0 0 8px !important;
+  color: #171717 !important;
+  font-size: 17px !important;
+  font-weight: 900 !important;
+  line-height: 1.2 !important;
+}
+#root #site-footer .site-footer-brand p {
+  max-width: 370px !important;
+  margin: 0 !important;
+  color: #5B6470 !important;
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+}
+#root #site-footer .site-footer-nav {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: flex-end !important;
+  gap: 12px 22px !important;
+  padding-top: 5px !important;
+}
+#root #site-footer .site-footer-nav a {
+  color: #333333 !important;
+  font-size: 13px !important;
+  font-weight: 750 !important;
+  text-decoration: none !important;
+  transition: color .2s ease !important;
+}
+#root #site-footer .site-footer-nav a:hover {
+  color: #8B681D !important;
+}
+#root #site-footer .site-footer-bottom {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  padding-top: 17px !important;
+  border-top: 1px solid #E5E7EB !important;
+  color: #6B7280 !important;
+  font-size: 11px !important;
+  line-height: 1.5 !important;
+}
+#root #site-footer .site-footer-bottom span {
+  color: #6B7280 !important;
+  -webkit-text-fill-color: #6B7280 !important;
+}
+#root #site-footer .site-footer-bottom .site-footer-signature {
+  color: #171717 !important;
+  -webkit-text-fill-color: #171717 !important;
+  font-weight: 850 !important;
+  letter-spacing: .02em !important;
+}
+@media (max-width: 720px) {
+  #root #site-footer.site-footer {
+    padding: 34px 18px 18px !important;
+  }
+  #root #site-footer .site-footer-main {
+    flex-direction: column !important;
+    gap: 24px !important;
+    padding-bottom: 24px !important;
+  }
+  #root #site-footer .site-footer-nav {
+    justify-content: flex-start !important;
+    gap: 12px 18px !important;
+  }
+}
+@media (max-width: 420px) {
+  #root #site-footer .site-footer-bottom {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+  }
+}
