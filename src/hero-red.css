@@ -3196,3 +3196,9 @@ html body #root main.dark-tech-shell > footer#site-footer {
   color: #FFFFFF !important;
   -webkit-text-fill-color: #FFFFFF !important;
 }
+
+/* O destaque numérico da garantia também acompanha a tipografia preta do tema claro. */
+#root #garantia .guarantee-title-cyan {
+  color: #111111 !important;
+  -webkit-text-fill-color: #111111 !important;
+}
