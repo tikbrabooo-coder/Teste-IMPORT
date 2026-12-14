@@ -191,7 +191,8 @@ function MaterialsCarousel(){
     </div>
   );
 
-  return <section id="materiais-complementares" className="materials-carousel-section" aria-label="Materiais complementares">
+  return <section id="materiais-complementares" className="materials-carousel-section" aria-label="Demonstração do que você vai receber">
+    <h2 className="materials-carousel-demo-title">Demonstração do que vai receber</h2>
     <div className="materials-carousel-viewport">
       <div className="materials-carousel-track">
         {renderImageGroup("first")}
