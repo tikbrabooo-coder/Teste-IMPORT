@@ -255,6 +255,34 @@ function FAQ(){
     </div>
   </section>;
 }
+
+function SiteFooter(){
+  return <footer id="site-footer" className="site-footer">
+    <div className="site-footer-inner">
+      <div className="site-footer-main">
+        <div className="site-footer-brand">
+          <span className="site-footer-brand-mark">ML</span>
+          <div>
+            <h2>Meu Negócio de Limpeza</h2>
+            <p>Materiais digitais para apoiar seus primeiros passos em serviços de limpeza e locação.</p>
+          </div>
+        </div>
+        <nav className="site-footer-nav" aria-label="Navegação do rodapé">
+          <a href="#modulos">Módulos</a>
+          <a href="#materiais-complementares">Demonstração</a>
+          <a href="#ofertas">Oferta</a>
+          <a href="#garantia">Garantia</a>
+          <a href="#faq">Dúvidas frequentes</a>
+        </nav>
+      </div>
+      <div className="site-footer-bottom">
+        <span>© 2026 · Meu Negócio de Limpeza</span>
+        <span className="site-footer-signature">Juarez Ferreira</span>
+      </div>
+    </div>
+  </footer>;
+}
+
 function UpgradeModal({open,onClose}:{open:boolean;onClose:()=>void}){
   if(!open)return null;
   const completeUrl = CHECKOUTS.UPSELL;
@@ -271,4 +299,4 @@ function UpgradeModal({open,onClose}:{open:boolean;onClose:()=>void}){
   </div>;
   return typeof document!=='undefined'?createPortal(modal,document.body):null
 }
-export default function App(){useEffect(()=>{window.scrollTo(0,0)},[]);return <main className="dark-tech-shell min-h-screen overflow-x-hidden"><Hero/><ModulesSection/><MaterialsCarousel/><Pricing/><Guarantee/><FAQ/></main>}
+export default function App(){useEffect(()=>{window.scrollTo(0,0)},[]);return <main className="dark-tech-shell min-h-screen overflow-x-hidden"><Hero/><ModulesSection/><MaterialsCarousel/><Pricing/><Guarantee/><FAQ/><SiteFooter/></main>}
