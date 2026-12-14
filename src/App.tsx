@@ -299,4 +299,4 @@ function UpgradeModal({open,onClose}:{open:boolean;onClose:()=>void}){
   </div>;
   return typeof document!=='undefined'?createPortal(modal,document.body):null
 }
-export default function App(){useEffect(()=>{window.scrollTo(0,0)},[]);return <main className="dark-tech-shell min-h-screen overflow-x-hidden"><Hero/><ModulesSection/><MaterialsCarousel/><Pricing/><Guarantee/><FAQ/><SiteFooter/></main>}
+export default function App(){useEffect(()=>{window.scrollTo(0,0)},[]);return <main className="dark-tech-shell min-h-screen overflow-x-hidden"><Hero/><MaterialsCarousel/><ModulesSection/><Pricing/><Guarantee/><FAQ/><SiteFooter/></main>}
