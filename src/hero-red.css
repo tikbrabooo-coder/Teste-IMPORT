@@ -3043,3 +3043,156 @@ body,
     flex-direction: column !important;
   }
 }
+
+
+/* Correção definitiva do tema claro: o fundo e os textos das seções ficam brancos/pretos. */
+html body #root main.dark-tech-shell > section#hero-section,
+html body #root main.dark-tech-shell > section#modulos.modules-section,
+html body #root main.dark-tech-shell > section#materiais-complementares,
+html body #root main.dark-tech-shell > section#ofertas,
+html body #root main.dark-tech-shell > section#garantia,
+html body #root main.dark-tech-shell > section#faq,
+html body #root main.dark-tech-shell > footer#site-footer {
+  background: #FFFFFF !important;
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+  color: #111111 !important;
+  border-color: #E5E7EB !important;
+}
+
+/* Hero: headline escura para não desaparecer no fundo branco. */
+#root #hero-section .hero-offer-headline,
+#root #hero-section .hero-offer-headline .hero-gold-highlight {
+  color: #111111 !important;
+  -webkit-text-fill-color: #111111 !important;
+  background: none !important;
+  text-shadow: none !important;
+}
+
+/* Módulos: corrige especificamente o fundo preto e o título que ficaram invisíveis. */
+#root #modulos.modules-section.modules-section {
+  background: #FFFFFF !important;
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+  color: #111111 !important;
+}
+#root #modulos .modules-section-title,
+#root #modulos .modules-section-title > span {
+  color: #111111 !important;
+  -webkit-text-fill-color: #111111 !important;
+  text-shadow: none !important;
+}
+#root #modulos .modules-section-highlight,
+#root #modulos .module-label {
+  color: #111111 !important;
+  -webkit-text-fill-color: #111111 !important;
+}
+#root #modulos .module-card-title,
+#root #modulos .module-card-title * {
+  background: #FFFFFF !important;
+  background-color: #FFFFFF !important;
+  color: #111111 !important;
+  -webkit-text-fill-color: #111111 !important;
+  border-color: #E5E7EB !important;
+  box-shadow: 0 5px 18px rgba(15,23,42,.06) !important;
+}
+#root #modulos .module-number {
+  background: #D6B45A !important;
+  color: #111111 !important;
+  -webkit-text-fill-color: #111111 !important;
+}
+
+/* Demonstração: mantém a moldura dourada, com fundo branco e título preto. */
+#root #materiais-complementares .materials-carousel-demo-title {
+  color: #111111 !important;
+  -webkit-text-fill-color: #111111 !important;
+}
+#root #materiais-complementares .materials-carousel-image {
+  background: #FFFFFF !important;
+  border: 1px solid rgba(214,180,90,.82) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 16px rgba(15,23,42,.08) !important;
+}
+#root #materiais-complementares .materials-carousel-image img {
+  background: #FFFFFF !important;
+}
+
+/* Oferta: card claro e tipografia escura; CTA verde continua com texto branco. */
+#root #ofertas .single-offer-card {
+  background: #FFFFFF !important;
+  border: 1px solid #E5E7EB !important;
+  color: #111111 !important;
+  box-shadow: 0 8px 26px rgba(15,23,42,.08) !important;
+}
+#root #ofertas .single-offer-card h3,
+#root #ofertas .single-offer-card li,
+#root #ofertas .single-offer-card li span,
+#root #ofertas .single-offer-card .text-xs,
+#root #ofertas > div > h2 {
+  color: #111111 !important;
+  -webkit-text-fill-color: #111111 !important;
+}
+#root #ofertas .single-offer-card .offer-price {
+  color: #111111 !important;
+  -webkit-text-fill-color: #111111 !important;
+}
+#root #ofertas .single-offer-card a,
+#root #ofertas .single-offer-card a * {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+#root #ofertas .single-offer-card p.pricing-price-original {
+  color: #B42318 !important;
+  -webkit-text-fill-color: #B42318 !important;
+}
+
+/* Garantia e perguntas frequentes: fundo branco, textos e divisórias com contraste. */
+#root #garantia .guarantee-main-title,
+#root #garantia .guarantee-title-line,
+#root #garantia .guarantee-description {
+  color: #111111 !important;
+  -webkit-text-fill-color: #111111 !important;
+}
+#root #garantia .guarantee-inner {
+  background: #FFFFFF !important;
+  border: 1px solid #E5E7EB !important;
+  color: #111111 !important;
+  box-shadow: 0 8px 24px rgba(15,23,42,.07) !important;
+}
+#root #faq .faq-heading,
+#root #faq .faq-heading span,
+#root #faq .faq-question,
+#root #faq .faq-row button,
+#root #faq .faq-row button span,
+#root #faq .faq-row div,
+#root #faq .faq-row div div {
+  color: #111111 !important;
+  -webkit-text-fill-color: #111111 !important;
+}
+#root #faq .faq-row,
+#root #faq .border-slate-300 {
+  border-color: #D1D5DB !important;
+}
+#root #faq .faq-plus {
+  color: #111111 !important;
+  -webkit-text-fill-color: #111111 !important;
+}
+
+/* Preserva as duas exceções de fundo e seus textos brancos. */
+#root #hero-section div.hero-promo-gold {
+  background: #D62828 !important;
+  background-color: #D62828 !important;
+  border: 1px solid #D6B45A !important;
+}
+#root #hero-section div.hero-promo-gold,
+#root #hero-section div.hero-promo-gold * {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+#root #hero-section a.hero-main-cta,
+#root #hero-section a.hero-main-cta *,
+#root #ofertas .single-offer-card a,
+#root #ofertas .single-offer-card a * {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
