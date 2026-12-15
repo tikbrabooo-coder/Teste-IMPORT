@@ -196,7 +196,7 @@ function ModulesSection(){
 const bonusBooks = [
   {
     title: "Checklist Visual de Limpeza de Ar-Condicionado",
-    image: "https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Checklist%20Visual%20de%20Limpeza%20de%20Ar-Condicionado%20(1).png"
+    image: "https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Checklist%20Visual%20de%20Limpeza%20do%20Ar-Condicionado.png"
   },
   {
     title: "Checklist de Atendimento ao Cliente",
