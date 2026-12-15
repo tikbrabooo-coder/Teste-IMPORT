@@ -357,7 +357,7 @@ function FAQ(){
   const[open,setOpen]=useState<number|null>(0);
   const items=[
     {question:'O material é físico ou digital?',answer:'É 100% digital.'},
-    {question:'Como recebo o acesso ao material?',answer:'Depois da confirmação do pagamento, você recebe no seu e-mail.'},
+    {question:'Como recebo o acesso ao material?',answer:'Depois da confirmação do pagamento, você recebe o acesso diretamente no WhatsApp.'},
     {question:'Preciso de experiência ou de muito dinheiro?',answer:'Não. O módulo tem o passo a passo do zero e mostra como começar com pouco.'},
     {question:'Posso estudar pelo celular?',answer:'Sim. O material é digital e pode ser consultado pelo celular, tablet ou computador na hora do serviço com o cliente.'},
     {question:'E se eu não gostar?',answer:'Você tem 7 dias de garantia. Se não gostar, é só pedir o reembolso.'}
