@@ -200,7 +200,7 @@ const bonusBooks = [
   },
   {
     title: "Checklist de Atendimento ao Cliente",
-    image: "https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Checklist%20de%20Atendimento%20ao%20Cliente.png"
+    image: "https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Checklist%20de%20Atendimento%20ao%20Cliente%20em%203D.png"
   },
   {
     title: "Guia Visual de Higienização de Sofás",
