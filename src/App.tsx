@@ -65,11 +65,11 @@ function Hero(){
         style={{
           display:'block', width:'100%', maxWidth:900, margin:'0 auto 22px',
           color:'#111827', fontFamily:'Inter, Arial, Helvetica, sans-serif',
-          fontSize:'clamp(20px, 2.8vw, 36px)', fontWeight:900, lineHeight:1.2,
+          fontSize:'clamp(24px, 3.36vw, 43.2px)', fontWeight:900, lineHeight:1.2,
           letterSpacing:'-.035em', textAlign:'center'
         }}
       >
-        +200 passo a passos para higienizar estofados, limpar ar-condicionado e alugar cadeiras
+        +200 passo a passos para higienizar estofados, limpar ar-condicionado e alugar cadeiras, em 7 dias e sem gastar muito
       </h1>
       <div
         className="hero-video-frame relative mx-auto w-full"
@@ -192,12 +192,50 @@ function ModulesSection(){
 }
 
 
+
+const bonusBooks = [
+  {
+    title: "Checklist Visual de Limpeza de Ar-Condicionado",
+    image: "https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Checklist%20Visual%20de%20Limpeza%20de%20Ar-Condicionado%20(1).png"
+  },
+  {
+    title: "Checklist de Atendimento ao Cliente",
+    image: "https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Checklist%20de%20Atendimento%20ao%20Cliente.png"
+  },
+  {
+    title: "Guia Visual de Higienização de Sofás",
+    image: "https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Guia%20Visual%20de%20Higieniza%C3%A7%C3%A3o%20de%20Sof%C3%A1s.png"
+  },
+  {
+    title: "Infográfico dos 3 Serviços de Limpeza",
+    image: "https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Infogr%C3%A1fico%20dos%203%20Servi%C3%A7os%20de%20Limpeza.png"
+  },
+  {
+    title: "Modelo de Orçamento e Contrato Simples",
+    image: "https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Modelo%20de%20Or%C3%A7amento%20e%20Contrato%20Simples.png"
+  }
+];
+
+function BonusesSection(){
+  return <section id="bonus" className="bonus-section" aria-label="Materiais bônus">
+    <div className="bonus-section-inner">
+      <h2 className="bonus-section-title">5 MATERIAIS BÔNUS</h2>
+      <div className="bonus-books-row">
+        {bonusBooks.map((book,index)=><article className="bonus-book-card" key={book.title}>
+          <img src={book.image} alt={book.title} loading="lazy" decoding="async" />
+        </article>)}
+      </div>
+    </div>
+  </section>;
+}
+
+
 function AboutProductSection(){
   return <section id="sobre-o-produto" className="about-product-section" aria-label="Sobre o material">
     <div className="about-product-inner">
       <figure className="about-product-cover">
         <img
-          src="https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Seu%20Neg%C3%B3cio%20de%20Limpeza%20Brilhando.png"
+          src="https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Kit%20Completo%20de%20Passo%20a%20Passo.png"
           alt="Capa do produto Seu Negócio de Limpeza"
           loading="lazy"
           decoding="async"
@@ -379,4 +417,4 @@ function UpgradeModal({open,onClose}:{open:boolean;onClose:()=>void}){
   </div>;
   return typeof document!=='undefined'?createPortal(modal,document.body):null
 }
-export default function App(){useEffect(()=>{window.scrollTo(0,0)},[]);return <main className="dark-tech-shell min-h-screen overflow-x-hidden"><Hero/><MaterialsCarousel/><ModulesSection/><AboutProductSection/><Pricing/><Guarantee/><FAQ/><SiteFooter/></main>}
+export default function App(){useEffect(()=>{window.scrollTo(0,0)},[]);return <main className="dark-tech-shell min-h-screen overflow-x-hidden"><Hero/><MaterialsCarousel/><ModulesSection/><BonusesSection/><AboutProductSection/><Pricing/><Guarantee/><FAQ/><SiteFooter/></main>}
