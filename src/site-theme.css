@@ -795,3 +795,70 @@ html body #root main.dark-tech-shell > section#modulos.modules-section {
   color: #142B45 !important;
   -webkit-text-fill-color: #142B45 !important;
 }
+
+
+/* Grade dos módulos: sempre dois por linha, inclusive em telas menores. */
+#root #modulos .modules-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  grid-auto-flow: row !important;
+  align-items: stretch !important;
+  gap: 18px !important;
+}
+#root #modulos .module-card {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: stretch !important;
+  min-width: 0 !important;
+  gap: 10px !important;
+}
+#root #modulos .module-number {
+  flex: 0 0 54px !important;
+  min-height: 100% !important;
+  align-self: stretch !important;
+}
+#root #modulos .module-card-title {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  overflow-wrap: anywhere !important;
+}
+@media (max-width: 760px) {
+  #root #modulos .modules-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 14px 12px !important;
+  }
+  #root #modulos .module-card {
+    flex-direction: column !important;
+    gap: 0 !important;
+  }
+  #root #modulos .module-number {
+    flex: 0 0 auto !important;
+    width: 100% !important;
+    min-height: 34px !important;
+    border-radius: 11px 11px 0 0 !important;
+    font-size: 17px !important;
+  }
+  #root #modulos .module-card-title {
+    display: block !important;
+    min-height: 142px !important;
+    padding: 12px 11px !important;
+    border-radius: 0 0 11px 11px !important;
+    font-size: 12px !important;
+    line-height: 1.4 !important;
+    overflow-wrap: break-word !important;
+  }
+}
+@media (max-width: 390px) {
+  #root #modulos .modules-grid {
+    gap: 12px 9px !important;
+  }
+  #root #modulos .module-card-title {
+    min-height: 156px !important;
+    padding: 10px 9px !important;
+    font-size: 11px !important;
+  }
+  #root #modulos .module-number {
+    min-height: 31px !important;
+    font-size: 15px !important;
+  }
+}
