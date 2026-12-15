@@ -1357,3 +1357,34 @@ html body #root main.dark-tech-shell > section#bonus.bonus-section {
 @media (prefers-reduced-motion: reduce) {
   #root #bonus .bonus-carousel-track { animation-duration: 180s !important; }
 }
+
+
+/* Ajuste fino da composição do texto da garantia: bloco mais estreito e linhas equilibradas. */
+html body #root main.dark-tech-shell section#garantia .guarantee-inner .guarantee-copy {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+html body #root main.dark-tech-shell section#garantia .guarantee-inner .guarantee-copy p.guarantee-description {
+  display: block !important;
+  width: min(100%, 660px) !important;
+  max-width: 660px !important;
+  margin: 0 auto !important;
+  padding: 0 8px !important;
+  text-align: center !important;
+  text-wrap: balance !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  line-height: 1.65 !important;
+}
+@media (max-width: 700px) {
+  html body #root main.dark-tech-shell section#garantia .guarantee-inner .guarantee-copy p.guarantee-description {
+    width: min(100%, 390px) !important;
+    max-width: 390px !important;
+    padding: 0 6px !important;
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+  }
+}
