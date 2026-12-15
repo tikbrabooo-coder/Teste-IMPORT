@@ -1051,3 +1051,10 @@ html body #root main.dark-tech-shell > section#sobre-o-produto.about-product-sec
   color: #FFFFFF !important;
   -webkit-text-fill-color: #FFFFFF !important;
 }
+
+
+/* Remove o espaço branco acima da faixa promocional no topo da página. */
+html body #root main.dark-tech-shell > section#hero-section {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
