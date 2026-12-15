@@ -725,3 +725,73 @@ aside {
     gap: 12px 18px !important;
   }
 }
+
+
+/* Troca de fundos: demonstração recebe o azul profundo; módulos voltam ao branco. */
+html body #root main.dark-tech-shell > section#materiais-complementares {
+  background-color: #041326 !important;
+  background-image:
+    radial-gradient(ellipse 76% 92% at 50% 38%, rgba(24, 91, 158, .34) 0%, rgba(13, 53, 98, .23) 42%, rgba(4, 19, 38, .68) 100%),
+    linear-gradient(145deg, #06172C 0%, #09294B 48%, #041326 100%) !important;
+  background-repeat: no-repeat !important;
+  background-size: 100% 100% !important;
+  background-blend-mode: screen, normal !important;
+  color: #FFFFFF !important;
+  border-color: rgba(107, 155, 202, .24) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.055),
+    inset 0 24px 60px rgba(21,81,140,.07),
+    0 0 28px rgba(4,19,38,.10) !important;
+}
+#root #materiais-complementares .materials-carousel-demo-title {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+
+/* Módulos: fundo externo branco, mantendo os cards no azul atual. */
+html body #root main.dark-tech-shell > section#modulos.modules-section {
+  background: #FFFFFF !important;
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+  color: #111827 !important;
+  border-color: #E5E7EB !important;
+  box-shadow: none !important;
+}
+#root #modulos .modules-section-title,
+#root #modulos .modules-section-title > span {
+  color: #111827 !important;
+  -webkit-text-fill-color: #111827 !important;
+  text-shadow: none !important;
+}
+#root #modulos .modules-section-highlight {
+  color: #A77B1D !important;
+  -webkit-text-fill-color: #A77B1D !important;
+}
+/* Mantém os cartões azuis e a tipografia interna branca. */
+#root #modulos .module-card-title {
+  background: linear-gradient(145deg, #0B2948 0%, #0A2340 56%, #071A30 100%) !important;
+  background-color: #0A2340 !important;
+  border: 1px solid rgba(115,159,202,.30) !important;
+  border-radius: 13px !important;
+  color: #FFFFFF !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.045),
+    0 9px 24px rgba(0,0,0,.18) !important;
+}
+#root #modulos .module-card-title *,
+#root #modulos .module-card-title .module-label {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+#root #modulos .module-card-title .module-label {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+#root #modulos .module-number {
+  background: #D6B45A !important;
+  color: #142B45 !important;
+  -webkit-text-fill-color: #142B45 !important;
+}
