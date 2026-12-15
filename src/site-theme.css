@@ -879,3 +879,103 @@ html body #root main.dark-tech-shell > section#modulos.modules-section {
     line-height: 1.4 !important;
   }
 }
+
+
+/* Seção sobre o produto — capa em destaque e quatro cards retangulares. */
+html body #root main.dark-tech-shell > section#sobre-o-produto.about-product-section {
+  width: 100% !important;
+  padding: 46px 18px 60px !important;
+  background: #FFFFFF !important;
+  color: #10243A !important;
+}
+#root #sobre-o-produto .about-product-inner {
+  width: 100% !important;
+  max-width: 1040px !important;
+  margin: 0 auto !important;
+}
+#root #sobre-o-produto .about-product-cover {
+  width: min(100%, 440px) !important;
+  margin: 0 auto 34px !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  border: 1px solid rgba(15, 48, 79, .10) !important;
+  border-radius: 18px !important;
+  background: #F4F8FC !important;
+  box-shadow: 0 14px 34px rgba(13, 42, 72, .13) !important;
+}
+#root #sobre-o-produto .about-product-cover img {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  object-fit: contain !important;
+}
+#root #sobre-o-produto .about-product-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  align-items: stretch !important;
+  gap: 18px !important;
+}
+#root #sobre-o-produto .about-product-card {
+  display: flex !important;
+  flex-direction: column !important;
+  min-width: 0 !important;
+  min-height: 190px !important;
+  padding: 23px 24px !important;
+  border: 1px solid rgba(115, 159, 202, .30) !important;
+  border-radius: 16px !important;
+  background: linear-gradient(145deg, #0B2948 0%, #0A2340 56%, #071A30 100%) !important;
+  color: #FFFFFF !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.045), 0 9px 24px rgba(0,0,0,.14) !important;
+}
+#root #sobre-o-produto .about-product-card h3 {
+  margin: 0 0 12px !important;
+  color: #F0D58B !important;
+  -webkit-text-fill-color: #F0D58B !important;
+  font-size: 16px !important;
+  font-weight: 900 !important;
+  line-height: 1.25 !important;
+  letter-spacing: .025em !important;
+}
+#root #sobre-o-produto .about-product-card p,
+#root #sobre-o-produto .about-product-card li {
+  margin: 0 !important;
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+  font-size: 14px !important;
+  font-weight: 550 !important;
+  line-height: 1.65 !important;
+  overflow-wrap: break-word !important;
+}
+#root #sobre-o-produto .about-product-card ol {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+  margin: 0 !important;
+  padding-left: 21px !important;
+  list-style: decimal !important;
+}
+#root #sobre-o-produto .about-product-card li { padding-left: 2px !important; }
+@media (max-width: 760px) {
+  html body #root main.dark-tech-shell > section#sobre-o-produto.about-product-section {
+    padding: 34px 14px 48px !important;
+  }
+  #root #sobre-o-produto .about-product-cover {
+    width: min(100%, 380px) !important;
+    margin-bottom: 25px !important;
+    border-radius: 14px !important;
+  }
+  #root #sobre-o-produto .about-product-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 13px !important;
+  }
+  #root #sobre-o-produto .about-product-card {
+    min-height: 0 !important;
+    padding: 19px 18px !important;
+    border-radius: 13px !important;
+  }
+  #root #sobre-o-produto .about-product-card p,
+  #root #sobre-o-produto .about-product-card li {
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+  }
+}
