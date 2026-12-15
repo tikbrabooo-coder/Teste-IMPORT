@@ -155,6 +155,44 @@ function ModulesSection(){
   </section>;
 }
 
+
+function AboutProductSection(){
+  return <section id="sobre-o-produto" className="about-product-section" aria-label="Sobre o material">
+    <div className="about-product-inner">
+      <figure className="about-product-cover">
+        <img
+          src="https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Seu%20Neg%C3%B3cio%20de%20Limpeza%20Brilhando.png"
+          alt="Capa do produto Seu Negócio de Limpeza"
+          loading="lazy"
+          decoding="async"
+        />
+      </figure>
+      <div className="about-product-grid">
+        <article className="about-product-card">
+          <h3>O QUE É</h3>
+          <p>é um material digital que te leva do zero até o primeiro atendimento. Você vai aprender a higienizar sofás sem estragar o tecido, a limpar o ar-condicionado com segurança e a começar no aluguel de mesas e cadeiras mesmo que tenha poucas</p>
+        </article>
+        <article className="about-product-card">
+          <h3>POR QUE OS 3 JUNTOS</h3>
+          <p>Quem tem o sofá manchado também tem o ar-condicionado sujo e sempre tem uma festa de algum parente chegando. se você dominar esses três serviços, pode até acabar virando a sua renda principal</p>
+        </article>
+        <article className="about-product-card">
+          <h3>PARA QUEM É</h3>
+          <p>Para quem quer começar um trabalho por conta própria, sem loja e sem investir uma fortuna. Não precisa de experiência: você começa por um serviço e vai somando os outros no seu ritmo</p>
+        </article>
+        <article className="about-product-card">
+          <h3>COMO FUNCIONA</h3>
+          <ol>
+            <li>Você recebe o acesso no WhatsApp</li>
+            <li>Escolhe por qual serviço você quer começar</li>
+            <li>E Segue o passo a passo, no celular ou impresso, e já começa seu atendimento</li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>;
+}
+
 const complementaryMaterials = [
   {
     title: "Como Fechar Orçamentos no WhatsApp",
@@ -305,4 +343,4 @@ function UpgradeModal({open,onClose}:{open:boolean;onClose:()=>void}){
   </div>;
   return typeof document!=='undefined'?createPortal(modal,document.body):null
 }
-export default function App(){useEffect(()=>{window.scrollTo(0,0)},[]);return <main className="dark-tech-shell min-h-screen overflow-x-hidden"><Hero/><MaterialsCarousel/><ModulesSection/><Pricing/><Guarantee/><FAQ/><SiteFooter/></main>}
+export default function App(){useEffect(()=>{window.scrollTo(0,0)},[]);return <main className="dark-tech-shell min-h-screen overflow-x-hidden"><Hero/><MaterialsCarousel/><ModulesSection/><AboutProductSection/><Pricing/><Guarantee/><FAQ/><SiteFooter/></main>}
