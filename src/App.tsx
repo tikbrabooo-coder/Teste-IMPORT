@@ -132,7 +132,12 @@ function ModulesSection(){
     {number:"02", title:"Como limpar Sofás por Tipo de Tecido sem estragar o sofá de seu cliente"},
     {number:"03", title:"Todos os tipos de serviços com Colchões, Tapetes e Cadeiras"},
     {number:"04", title:"Tudo sobre Manchas e Odores e como tirar"},
-    {number:"05", title:"Tudo sobre limpeza de ar-Condicionado Residencial"}
+    {number:"05", title:"Tudo sobre limpeza de ar-Condicionado Residencial"},
+    {number:"06", title:"Aluguel de Mesa e Cadeiras: Como Começar Pequeno"},
+    {number:"07", title:"Quanto Cobrar: Como Usar a Tabela de Preços"},
+    {number:"08", title:"Pacotes: Como Vender Mais de um Serviço ao Mesmo Cliente"},
+    {number:"09", title:"Organize seus Atendimentos com o Calendário de Anotações"},
+    {number:"10", title:"Serviços Prontos para Começar: do Primeiro Cliente ao Primeiro Orçamento"}
   ];
   return <section id="modulos" className="modules-section px-4 py-14 sm:py-20">
     <div className="modules-section-inner mx-auto max-w-5xl">
