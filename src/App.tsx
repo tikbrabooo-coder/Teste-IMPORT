@@ -208,7 +208,8 @@ function Pricing(){
     'Checklist de Equipamentos para Começar',
     'Tabela de Preços para Cobrar',
     'Calendário de Anotações',
-    'Serviços Prontos para Começar'
+    'Serviços Prontos para Começar',
+    'Recebe diretamente no WhatsApp'
   ];
   return <section id="ofertas" className="perf-section px-4 py-14 sm:py-20">
     <div className="mx-auto max-w-3xl">
