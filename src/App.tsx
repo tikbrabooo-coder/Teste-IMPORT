@@ -327,11 +327,11 @@ function Pricing(){
     'Calendário de Anotações',
     'Serviços Prontos para Começar',
     'Recebe diretamente no WhatsApp',
-    'BÔNUS: Checklist Visual de Limpeza de Ar-Condicionado',
-    'BÔNUS: Guia Visual de Higienização de Sofás',
-    'BÔNUS: Infográficos-Resumo dos 3 Serviços',
-    'BÔNUS: Modelo de Orçamento e Contrato Simples',
-    'BÔNUS: Checklist de Atendimento ao Cliente'
+    'Checklist Visual de Limpeza de Ar-Condicionado BÔNUS🎁',
+    'Guia Visual de Higienização de Sofás BÔNUS🎁',
+    'Infográficos-Resumo dos 3 Serviços BÔNUS🎁',
+    'Modelo de Orçamento e Contrato Simples BÔNUS🎁',
+    'Checklist de Atendimento ao Cliente BÔNUS🎁'
 
   ];
   return <section id="ofertas" className="perf-section px-4 py-14 sm:py-20">
