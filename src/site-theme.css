@@ -1018,3 +1018,36 @@ html body #root main.dark-tech-shell > section#sobre-o-produto.about-product-sec
   color: #FFFFFF !important;
   -webkit-text-fill-color: #FFFFFF !important;
 }
+
+
+/* Faixa promocional exclusiva: substitui completamente o antigo formato de cartão. */
+#root main.dark-tech-shell #hero-section .hero-promo-strip {
+  display: flex !important;
+  position: relative !important;
+  left: 50% !important;
+  width: 100vw !important;
+  max-width: none !important;
+  min-height: 42px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 0 24px -50vw !important;
+  padding: 9px 16px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  outline: 0 !important;
+  background: #D62828 !important;
+  background-image: none !important;
+  color: #FFFFFF !important;
+  font-size: 13px !important;
+  font-weight: 900 !important;
+  line-height: 1.25 !important;
+  letter-spacing: .1em !important;
+  text-align: center !important;
+  text-transform: uppercase !important;
+  box-shadow: none !important;
+}
+#root main.dark-tech-shell #hero-section .hero-promo-strip,
+#root main.dark-tech-shell #hero-section .hero-promo-strip * {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
