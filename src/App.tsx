@@ -209,7 +209,7 @@ function MaterialsCarousel(){
 
 function Pricing(){
   const features = [
-    '+200 módulos completos pra renda extra com estofados, cadeiras e ar condicionados',
+    '+200 módulos completos pra lucrar muito com estofados, cadeiras e ar condicionados',
     'Checklist de Equipamentos para Começar',
     'Tabela de Preços para Cobrar',
     'Calendário de Anotações',
