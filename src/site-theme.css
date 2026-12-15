@@ -1255,3 +1255,29 @@ html body #root main.dark-tech-shell > section#bonus.bonus-section {
     height: 190px !important;
   }
 }
+
+
+/* Limpa as laterais cinzas das duas primeiras capas de bônus, revelando o card branco. */
+#root #bonus .bonus-book-card:nth-child(1) img {
+  clip-path: inset(0 7% 0 0) !important;
+  object-position: left center !important;
+}
+#root #bonus .bonus-book-card:nth-child(2) img {
+  clip-path: inset(0 12% 0 0) !important;
+  object-position: left center !important;
+}
+
+/* Retira a moldura externa e a linha ao redor do mockup principal de +200 passos. */
+#root #sobre-o-produto .about-product-cover {
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+#root #sobre-o-produto .about-product-cover img {
+  clip-path: inset(1.2% 1.2% 1.2% 1.2%) !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
