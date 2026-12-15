@@ -383,8 +383,17 @@ function FAQ(){
 function SiteFooter(){
   return <footer id="site-footer" className="site-footer">
     <div className="site-footer-inner">
-      <div className="site-footer-main flex items-center justify-center py-5 text-center">
-        <h2 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">Meu Negócio de Limpeza</h2>
+      <div className="site-footer-main">
+        <div className="site-footer-brand">
+          <span className="site-footer-brand-mark">ML</span>
+          <div>
+            <h2>Meu Negócio de Limpeza</h2>
+            <p>Materiais digitais para apoiar seus primeiros passos em serviços de limpeza e locação.</p>
+          </div>
+        </div>
+        <div className="site-footer-nav">
+          <span className="text-white font-extrabold text-base">Meu Negócio de Limpeza</span>
+        </div>
       </div>
       <div className="site-footer-bottom">
         <span>© 2026 · Meu Negócio de Limpeza</span>
