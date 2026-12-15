@@ -217,13 +217,21 @@ const bonusBooks = [
 ];
 
 function BonusesSection(){
+  const renderBonusGroup = (copy: "first" | "second") => (
+    <div className="bonus-carousel-group" aria-hidden={copy === "second"}>
+      {bonusBooks.map((book,index)=><div className="bonus-carousel-image" key={copy + "-" + book.title}>
+        <img src={book.image} alt={copy === "first" ? book.title : ""} loading={copy === "first" ? "eager" : "lazy"} decoding="async" />
+      </div>)}
+    </div>
+  );
   return <section id="bonus" className="bonus-section" aria-label="Materiais bônus">
     <div className="bonus-section-inner">
       <h2 className="bonus-section-title">MATERIAIS BÔNUS</h2>
-      <div className="bonus-books-row">
-        {bonusBooks.map((book,index)=><article className="bonus-book-card" key={book.title}>
-          <img src={book.image} alt={book.title} loading="lazy" decoding="async" />
-        </article>)}
+      <div className="bonus-carousel-viewport">
+        <div className="bonus-carousel-track">
+          {renderBonusGroup("first")}
+          {renderBonusGroup("second")}
+        </div>
       </div>
     </div>
   </section>;
