@@ -69,7 +69,7 @@ function Hero(){
           letterSpacing:'-.035em', textAlign:'center'
         }}
       >
-        Aprenda a fazer higienização de estofados, limpezas de ar condicionado, aluguel de cadeiras e muito mais, tudo dentro da sua casa <span className="hero-gold-highlight" style={{color:'#9A741C'}}>em apenas 7 dias</span> e <span className="hero-gold-highlight" style={{color:'#9A741C'}}>sem gastar milhares de reais</span>.
+        +200 passo a passos para higienizar estofados, limpar ar-condicionado e alugar cadeiras
       </h1>
       <div
         className="hero-video-frame relative mx-auto w-full"
