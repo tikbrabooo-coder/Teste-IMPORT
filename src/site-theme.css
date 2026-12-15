@@ -991,3 +991,30 @@ html body #root main.dark-tech-shell > section#sobre-o-produto.about-product-sec
   text-align: justify !important;
   text-justify: inter-word !important;
 }
+
+
+/* Faixa promocional: aparência de listra horizontal, sem formato de card. */
+#root #hero-section .hero-promo-gold {
+  display: flex !important;
+  width: 100vw !important;
+  min-height: 42px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 0 24px calc(50% - 50vw) !important;
+  padding: 9px 16px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #D62828 !important;
+  color: #FFFFFF !important;
+  font-size: 13px !important;
+  font-weight: 900 !important;
+  line-height: 1.25 !important;
+  letter-spacing: .1em !important;
+  text-align: center !important;
+  text-transform: uppercase !important;
+  box-shadow: none !important;
+}
+#root #hero-section .hero-promo-gold * {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
