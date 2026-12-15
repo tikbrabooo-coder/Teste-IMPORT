@@ -69,7 +69,7 @@ function Hero(){
           letterSpacing:'-.035em', textAlign:'center'
         }}
       >
-        +200 passo a passos para higienizar estofados, limpar ar-condicionado e alugar cadeiras, em 7 dias e sem gastar muito
+        +200 formas de você lucrar com higienização de estofados, aluguel de cadeiras e muito mais, sem gastar milhares de reais
       </h1>
       <div
         className="hero-video-frame relative mx-auto w-full"
