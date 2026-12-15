@@ -219,7 +219,7 @@ const bonusBooks = [
 function BonusesSection(){
   return <section id="bonus" className="bonus-section" aria-label="Materiais bônus">
     <div className="bonus-section-inner">
-      <h2 className="bonus-section-title">5 MATERIAIS BÔNUS</h2>
+      <h2 className="bonus-section-title">MATERIAIS BÔNUS</h2>
       <div className="bonus-books-row">
         {bonusBooks.map((book,index)=><article className="bonus-book-card" key={book.title}>
           <img src={book.image} alt={book.title} loading="lazy" decoding="async" />
@@ -326,7 +326,13 @@ function Pricing(){
     'Tabela de Preços para Cobrar',
     'Calendário de Anotações',
     'Serviços Prontos para Começar',
-    'Recebe diretamente no WhatsApp'
+    'Recebe diretamente no WhatsApp',
+    'BÔNUS: Checklist Visual de Limpeza de Ar-Condicionado',
+    'BÔNUS: Guia Visual de Higienização de Sofás',
+    'BÔNUS: Infográficos-Resumo dos 3 Serviços',
+    'BÔNUS: Modelo de Orçamento e Contrato Simples',
+    'BÔNUS: Checklist de Atendimento ao Cliente'
+
   ];
   return <section id="ofertas" className="perf-section px-4 py-14 sm:py-20">
     <div className="mx-auto max-w-3xl">
