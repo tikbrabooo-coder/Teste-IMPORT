@@ -862,3 +862,20 @@ html body #root main.dark-tech-shell > section#modulos.modules-section {
     font-size: 15px !important;
   }
 }
+
+
+/* Cards dos módulos no celular: mantém duas colunas, mas recupera o formato retangular. */
+@media (max-width: 760px) {
+  #root #modulos .module-card-title {
+    min-height: 112px !important;
+    padding: 12px 11px !important;
+  }
+}
+@media (max-width: 390px) {
+  #root #modulos .module-card-title {
+    min-height: 112px !important;
+    padding: 10px 9px !important;
+    font-size: 11px !important;
+    line-height: 1.4 !important;
+  }
+}
