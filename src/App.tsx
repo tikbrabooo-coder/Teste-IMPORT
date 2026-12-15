@@ -40,15 +40,46 @@ function Hero(){
     });
   };
 
-  return <section id="hero-section" className="bg-black px-4 py-8 sm:py-10">
-    <div className="mx-auto max-w-[1229px] text-center">
-      <div className="hero-promo-strip">
+  return <section
+    id="hero-section"
+    className="bg-black px-4 py-8 sm:py-10"
+    style={{display:'block', width:'100%', margin:0, padding:'0 16px 38px', background:'#FFFFFF', color:'#111827', fontFamily:'Inter, Arial, Helvetica, sans-serif', textAlign:'center'}}
+  >
+    <div className="mx-auto max-w-[1229px] text-center" style={{width:'100%', maxWidth:1229, margin:'0 auto', textAlign:'center'}}>
+      <div
+        className="hero-promo-strip"
+        style={{
+          position:'relative', left:'50%', display:'flex', width:'100vw', maxWidth:'none',
+          minHeight:42, alignItems:'center', justifyContent:'center',
+          margin:'0 0 22px -50vw', padding:'9px 16px',
+          border:0, borderRadius:0, background:'#D62828', color:'#FFFFFF',
+          fontFamily:'Inter, Arial, Helvetica, sans-serif', fontSize:13, fontWeight:900,
+          lineHeight:1.25, letterSpacing:'.1em', textAlign:'center',
+          textTransform:'uppercase', boxShadow:'none'
+        }}
+      >
         OFERTA PROMOCIONAL DISPONÍVEL SOMENTE HOJE
       </div>
-      <h1 className="hero-offer-headline mx-auto mb-6 max-w-4xl text-center">
-        Aprenda a fazer higienização de estofados, limpezas de ar condicionado, aluguel de cadeiras e muito mais, tudo dentro da sua casa <span className="hero-gold-highlight">em apenas 7 dias</span> e <span className="hero-gold-highlight">sem gastar milhares de reais</span>.
+      <h1
+        className="hero-offer-headline mx-auto mb-6 max-w-4xl text-center"
+        style={{
+          display:'block', width:'100%', maxWidth:900, margin:'0 auto 22px',
+          color:'#111827', fontFamily:'Inter, Arial, Helvetica, sans-serif',
+          fontSize:'clamp(20px, 2.8vw, 36px)', fontWeight:900, lineHeight:1.2,
+          letterSpacing:'-.035em', textAlign:'center'
+        }}
+      >
+        Aprenda a fazer higienização de estofados, limpezas de ar condicionado, aluguel de cadeiras e muito mais, tudo dentro da sua casa <span className="hero-gold-highlight" style={{color:'#9A741C'}}>em apenas 7 dias</span> e <span className="hero-gold-highlight" style={{color:'#9A741C'}}>sem gastar milhares de reais</span>.
       </h1>
-      <div className="hero-video-frame relative mx-auto w-full">
+      <div
+        className="hero-video-frame relative mx-auto w-full"
+        style={{
+          position:'relative', display:'block', width:'min(100%, 405px)',
+          maxWidth:405, aspectRatio:'9 / 16', margin:'0 auto',
+          overflow:'hidden', border:'1px solid #E5E7EB', borderRadius:18,
+          background:'#000000', boxShadow:'0 12px 34px rgba(0,0,0,.16)'
+        }}
+      >
         <video
           ref={videoRef}
           className="hero-video"
@@ -60,16 +91,21 @@ function Hero(){
           disablePictureInPicture
           onPlay={() => setVideoStarted(true)}
           aria-label="Vídeo de apresentação do treinamento"
+          style={{display:'block', width:'100%', height:'100%', objectFit:'contain', background:'#000000'}}
         >
           <p>Seu navegador não consegue reproduzir este vídeo.</p>
         </video>
         {!videoStarted && (
-          <div className="absolute inset-0 z-10 flex items-center justify-center bg-black/35">
+          <div
+            className="absolute inset-0 z-10 flex items-center justify-center bg-black/35"
+            style={{position:'absolute', inset:0, zIndex:10, display:'flex', alignItems:'center', justifyContent:'center', background:'rgba(0,0,0,.35)'}}
+          >
             <button
               type="button"
               onClick={startVideo}
               className="inline-flex items-center gap-3 rounded-full border-2 border-[#F0D28A] bg-[#D6B45A] px-8 py-4 text-base font-black uppercase tracking-wide text-black shadow-[0_8px_28px_rgba(0,0,0,0.45)] transition hover:scale-105 hover:bg-[#E5C575] focus:outline-none focus:ring-4 focus:ring-[#D6B45A]/50"
               aria-label="Assistir ao vídeo"
+              style={{display:'inline-flex', alignItems:'center', justifyContent:'center', gap:12, border:'2px solid #F0D28A', borderRadius:999, background:'#D6B45A', color:'#071A30', padding:'14px 28px', fontSize:15, fontWeight:900, letterSpacing:'.04em', boxShadow:'0 8px 28px rgba(0,0,0,.45)', cursor:'pointer'}}
             >
               <Play className="h-5 w-5 fill-current" />
               ASSISTIR
@@ -77,7 +113,7 @@ function Hero(){
           </div>
         )}
       </div>
-      <div className="hero-cta-wrap mx-auto mt-6">
+      <div className="hero-cta-wrap mx-auto mt-6" style={{width:'min(100%, 560px)', margin:'24px auto 0'}}>
         <Button href="#ofertas" heroCta>Garanta seu acesso</Button>
       </div>
     </div>
