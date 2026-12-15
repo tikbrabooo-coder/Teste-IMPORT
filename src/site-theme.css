@@ -1058,3 +1058,93 @@ html body #root main.dark-tech-shell > section#hero-section {
   padding-top: 0 !important;
   margin-top: 0 !important;
 }
+
+
+/* Correção reforçada da Hero: evita retorno ao estilo padrão e reduz a headline no mobile. */
+html body #root main.dark-tech-shell > section#hero-section {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 16px 38px !important;
+  background: #FFFFFF !important;
+  color: #111827 !important;
+  font-family: Inter, Arial, Helvetica, sans-serif !important;
+}
+#root main.dark-tech-shell #hero-section .hero-promo-strip {
+  position: relative !important;
+  left: 50% !important;
+  display: flex !important;
+  width: 100vw !important;
+  max-width: none !important;
+  min-height: 42px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 0 22px -50vw !important;
+  padding: 9px 16px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #D62828 !important;
+  color: #FFFFFF !important;
+  font-family: Inter, Arial, Helvetica, sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 900 !important;
+  line-height: 1.25 !important;
+  letter-spacing: .1em !important;
+  text-align: center !important;
+  text-transform: uppercase !important;
+  box-shadow: none !important;
+}
+#root main.dark-tech-shell #hero-section .hero-promo-strip,
+#root main.dark-tech-shell #hero-section .hero-promo-strip * {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+#root main.dark-tech-shell #hero-section .hero-offer-headline {
+  display: block !important;
+  width: 100% !important;
+  max-width: 900px !important;
+  margin: 0 auto 22px !important;
+  color: #111827 !important;
+  font-family: Inter, Arial, Helvetica, sans-serif !important;
+  font-size: clamp(20px, 2.8vw, 36px) !important;
+  font-weight: 900 !important;
+  line-height: 1.2 !important;
+  letter-spacing: -.035em !important;
+  text-align: center !important;
+  text-wrap: balance !important;
+}
+#root main.dark-tech-shell #hero-section .hero-offer-headline .hero-gold-highlight {
+  color: #9A741C !important;
+  -webkit-text-fill-color: #9A741C !important;
+}
+#root main.dark-tech-shell #hero-section .hero-video-frame {
+  position: relative !important;
+  display: block !important;
+  width: min(100%, 405px) !important;
+  max-width: 405px !important;
+  aspect-ratio: 9 / 16 !important;
+  margin: 0 auto !important;
+  overflow: hidden !important;
+  border: 1px solid #E5E7EB !important;
+  border-radius: 18px !important;
+  background: #000000 !important;
+}
+#root main.dark-tech-shell #hero-section .hero-video {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  background: #000000 !important;
+}
+@media (max-width: 600px) {
+  #root main.dark-tech-shell #hero-section .hero-offer-headline {
+    font-size: 20px !important;
+    line-height: 1.22 !important;
+    letter-spacing: -.025em !important;
+    margin-bottom: 18px !important;
+  }
+  #root main.dark-tech-shell #hero-section .hero-promo-strip {
+    font-size: 12px !important;
+    letter-spacing: .06em !important;
+  }
+}
