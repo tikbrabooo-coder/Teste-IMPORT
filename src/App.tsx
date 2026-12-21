@@ -1,6 +1,6 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { ArrowDown, ArrowRight, Check, ChevronDown, ShieldCheck, Sparkles, Star, Trophy, LockKeyhole, Play, X } from 'lucide-react';
+import { ArrowDown, ArrowRight, Check, ChevronDown, ShieldCheck, Sparkles, Star, Trophy, LockKeyhole, X } from 'lucide-react';
 
 const ASSET = 'https://rainbow-brioche-d5ce72.netlify.app/images/';
 const HERO_SOURCE = 'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Mapas%20de%20Metacogni%C3%A7%C3%A3o%20Infogr%C3%A1fica.png';
@@ -29,17 +29,6 @@ const Button=({href,children,muted=false,onClick,heroCta=false}:{href?:string;ch
   return <a href={href||'#'} onClick={onClick?e=>{e.preventDefault();onClick()}:undefined} className={className}>{inner}</a>
 };
 function Hero(){
-  const videoRef = useRef<HTMLVideoElement | null>(null);
-  const [videoStarted, setVideoStarted] = useState(false);
-
-  const startVideo = () => {
-    const video = videoRef.current;
-    if (!video) return;
-    video.play().catch(() => {
-      // Mantém o botão visível caso o navegador não consiga iniciar a reprodução.
-    });
-  };
-
   return <section
     id="hero-section"
     className="bg-black px-4 py-8 sm:py-10"
@@ -71,48 +60,6 @@ function Hero(){
       >
         +200 formas de você lucrar com higienização de estofados, aluguel de cadeiras e muito mais, sem gastar milhares de reais
       </h1>
-      <div
-        className="hero-video-frame relative mx-auto w-full"
-        style={{
-          position:'relative', display:'block', width:'min(100%, 405px)',
-          maxWidth:405, aspectRatio:'9 / 16', margin:'0 auto',
-          overflow:'hidden', border:'1px solid #E5E7EB', borderRadius:18,
-          background:'#000000', boxShadow:'0 12px 34px rgba(0,0,0,.16)'
-        }}
-      >
-        <video
-          ref={videoRef}
-          className="hero-video"
-          src="https://i.imgur.com/ricdoQY.mp4"
-          controls
-          playsInline
-          preload="metadata"
-          controlsList="nodownload noplaybackrate"
-          disablePictureInPicture
-          onPlay={() => setVideoStarted(true)}
-          aria-label="Vídeo de apresentação do treinamento"
-          style={{display:'block', width:'100%', height:'100%', objectFit:'contain', background:'#000000'}}
-        >
-          <p>Seu navegador não consegue reproduzir este vídeo.</p>
-        </video>
-        {!videoStarted && (
-          <div
-            className="absolute inset-0 z-10 flex items-center justify-center bg-black/35"
-            style={{position:'absolute', inset:0, zIndex:10, display:'flex', alignItems:'center', justifyContent:'center', background:'rgba(0,0,0,.35)'}}
-          >
-            <button
-              type="button"
-              onClick={startVideo}
-              className="inline-flex items-center gap-3 rounded-full border-2 border-[#F0D28A] bg-[#D6B45A] px-8 py-4 text-base font-black uppercase tracking-wide text-black shadow-[0_8px_28px_rgba(0,0,0,0.45)] transition hover:scale-105 hover:bg-[#E5C575] focus:outline-none focus:ring-4 focus:ring-[#D6B45A]/50"
-              aria-label="Assistir ao vídeo"
-              style={{display:'inline-flex', alignItems:'center', justifyContent:'center', gap:12, border:'2px solid #F0D28A', borderRadius:999, background:'#D6B45A', color:'#071A30', padding:'14px 28px', fontSize:15, fontWeight:900, letterSpacing:'.04em', boxShadow:'0 8px 28px rgba(0,0,0,.45)', cursor:'pointer'}}
-            >
-              <Play className="h-5 w-5 fill-current" />
-              ASSISTIR
-            </button>
-          </div>
-        )}
-      </div>
       <div className="hero-cta-wrap mx-auto mt-6" style={{width:'min(100%, 560px)', margin:'24px auto 0'}}>
         <Button href="#ofertas" heroCta>Garanta seu acesso</Button>
       </div>
