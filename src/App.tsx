@@ -60,6 +60,18 @@ function Hero(){
       >
         +200 formas de você lucrar com higienização de estofados, aluguel de cadeiras e muito mais, sem gastar milhares de reais
       </h1>
+      <img
+        className="hero-mockup-image"
+        src="https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Kit%20Completo%20de%20Cursos%20de%20Limpeza.png"
+        alt="Mockup do Kit Completo de Cursos de Limpeza"
+        loading="eager"
+        decoding="async"
+        style={{
+          display:'block', width:'min(100%, 507px)', maxWidth:507,
+          height:'auto', margin:'0 auto', objectFit:'contain',
+          background:'transparent', border:0, boxShadow:'none'
+        }}
+      />
       <div className="hero-cta-wrap mx-auto mt-6" style={{width:'min(100%, 560px)', margin:'24px auto 0'}}>
         <Button href="#ofertas" heroCta>Garanta seu acesso</Button>
       </div>
