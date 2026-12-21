@@ -352,7 +352,7 @@ function Pricing(){
         </ul>
         <div className="mt-8 border-t border-slate-700 pt-6 text-center">
           <p className="pricing-price-original mb-1 text-lg font-extrabold line-through decoration-2">R$ 97,00</p>
-          <p className="offer-price">R$ 37,00</p>
+          <p className="offer-price">R$ 9,90</p>
           <p className="mt-2 text-xs font-semibold sm:text-sm">Pagamento único. Sem mensalidade.</p>
           <div className="mt-6"><Button href={CHECKOUTS.COMPLETO}>QUERO COMPRAR</Button></div>
         </div>
