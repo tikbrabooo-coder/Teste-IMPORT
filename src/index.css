@@ -2333,3 +2333,40 @@ html body section#garantia.perf-section .guarantee-seal img {
     min-height:190px !important;
   }
 }
+
+
+/* Hero mobile: aproxima a headline, o mockup e o botão, removendo a distribuição com grandes vazios. */
+@media (max-width: 700px) {
+  html body #root main.dark-tech-shell > section#hero-section,
+  html body section#hero-section {
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 0 10px 20px !important;
+  }
+  html body section#hero-section > div {
+    display: block !important;
+    flex: none !important;
+    min-height: 0 !important;
+    height: auto !important;
+    justify-content: initial !important;
+    gap: 0 !important;
+  }
+  html body section#hero-section .hero-promo-strip {
+    margin-bottom: 16px !important;
+  }
+  html body section#hero-section h1.hero-offer-headline {
+    margin: 0 auto 14px !important;
+    line-height: 1.18 !important;
+  }
+  html body section#hero-section img.hero-mockup-image {
+    display: block !important;
+    width: min(100%, 390px) !important;
+    max-width: 390px !important;
+    height: auto !important;
+    margin: 0 auto !important;
+  }
+  html body section#hero-section .hero-cta-wrap {
+    width: min(100%, 560px) !important;
+    margin: 12px auto 0 !important;
+  }
+}
