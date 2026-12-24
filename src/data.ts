@@ -1,5 +1,5 @@
 export const CHECKOUT_URLS = { ESSENCIAL: 'https://app.zuptos.com.br/checkout/3964ebc0548af57e', COMPLETO: 'https://app.zuptos.com.br/checkout/58864c8277caafae', OFERTA_UPSELL: 'https://app.zuptos.com.br/checkout/e8d0547d33daa9bd' };
-const METACOG_IMAGE = 'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Mapas%20de%20Metacogni%C3%A7%C3%A3o%20Infogr%C3%A1fica.png';
+const METACOG_IMAGE = 'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/metacognicao/Mapas%20de%20Metacogni%C3%A7%C3%A3o%20Infogr%C3%A1fica.png';
 
 export const CAROUSEL_ITEMS = [
   {id:1,title:'Padrões de Pensamento',imageSrc:METACOG_IMAGE,alt:'Mapa visual de padrões de pensamento'},
