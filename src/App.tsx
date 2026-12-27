@@ -4,7 +4,7 @@ import { ArrowDown, ArrowRight, Check, ChevronDown, ShieldCheck, Sparkles, Star,
 
 const ASSET = 'https://rainbow-brioche-d5ce72.netlify.app/images/';
 const HERO_SOURCE = 'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Mapas%20de%20Metacogni%C3%A7%C3%A3o%20Infogr%C3%A1fica.png';
-const optimizeImage = (source: string, width: number, quality: 35 | 40 | 45 | 50 | 60 | 70 | 75 = 40) =>
+const optimizeImage = (source: string, width: number, quality: 35 | 40 | 45 | 50 | 60 | 70 | 75 | 80 | 85 = 40) =>
   `https://wsrv.nl/?url=${encodeURIComponent(source)}&w=${width}&q=${quality}&output=webp`;
 const HERO_MOCKUP = optimizeImage(HERO_SOURCE, 480, 40);
 const HERO_MOCKUP_SRCSET = [
@@ -95,16 +95,18 @@ function MapsSection(){
   ];
   const previewImageUrl = (file:string) => `https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/${encodeURIComponent(file)}`;
   const previewImageSrcSet = (file:string) => [
-    `${optimizeImage(previewImageUrl(file), 240, 35)} 240w`,
-    `${optimizeImage(previewImageUrl(file), 320, 35)} 320w`,
-    `${optimizeImage(previewImageUrl(file), 480, 40)} 480w`
+    `${optimizeImage(previewImageUrl(file), 480, 80)} 480w`,
+    `${optimizeImage(previewImageUrl(file), 768, 85)} 768w`,
+    `${optimizeImage(previewImageUrl(file), 1024, 85)} 1024w`,
+    `${optimizeImage(previewImageUrl(file), 1440, 85)} 1440w`,
+    `${optimizeImage(previewImageUrl(file), 1920, 85)} 1920w`
   ].join(', ');
   const renderMapGroup = (duplicate:boolean) => (
     <div className="maps-auto-group" aria-hidden={duplicate}>
       {previewMaps.map((map) => (
         <article className="maps-preview-card" key={duplicate ? `duplicate-${map.file}` : map.file}>
           <div className="maps-preview-image">
-            <img src={optimizeImage(previewImageUrl(map.file), 320, 35)} srcSet={previewImageSrcSet(map.file)} sizes="(max-width: 700px) 250px, 320px" alt={duplicate ? "" : map.alt} width={640} height={480} loading="lazy" fetchPriority="low" decoding="async" onError={(event)=>{const element=event.currentTarget;if(element.dataset.originalFallback==="true")return;element.dataset.originalFallback="true";element.removeAttribute("srcset");element.src=previewImageUrl(map.file);}}/>
+            <img src={optimizeImage(previewImageUrl(map.file), 1024, 85)} srcSet={previewImageSrcSet(map.file)} sizes="(max-width: 700px) 82vw, (max-width: 1200px) 72vw, 760px" alt={duplicate ? "" : map.alt} width={640} height={480} loading="lazy" fetchPriority="low" decoding="async" onError={(event)=>{const element=event.currentTarget;if(element.dataset.originalFallback==="true")return;element.dataset.originalFallback="true";element.removeAttribute("srcset");element.src=previewImageUrl(map.file);}}/>
           </div>
         </article>
       ))}
