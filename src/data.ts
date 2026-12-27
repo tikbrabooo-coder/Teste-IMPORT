@@ -10,11 +10,13 @@ export const CAROUSEL_ITEMS = [
 ];
 
 export const BONUS_ITEMS = [
-  {id:1,title:'Checklist de Autoavaliação Cognitiva',imageSrc:METACOG_IMAGE,alt:'Material de autoavaliação cognitiva',description:'Observe seus hábitos mentais e identifique padrões que merecem atenção.'},
-  {id:2,title:'30 Mapas para Destravar Decisões',imageSrc:METACOG_IMAGE,alt:'Mapas para organizar decisões',description:'Organize possibilidades, compare caminhos e escolha com mais clareza.'},
-  {id:3,title:'Mapa dos Padrões de Pensamento',imageSrc:METACOG_IMAGE,alt:'Mapa de padrões de pensamento',description:'Reconheça pensamentos recorrentes e reflita sobre como influenciam suas escolhas.'},
-  {id:4,title:'Kit de Clareza Mental e Organização de Ideias',imageSrc:METACOG_IMAGE,alt:'Kit de clareza mental',description:'Estruture ideias e transforme pensamentos dispersos em um plano visual.'},
-  {id:5,title:'Manual para Questionar as Próprias Conclusões',imageSrc:METACOG_IMAGE,alt:'Manual para refletir sobre conclusões',description:'Use perguntas guiadas para examinar interpretações e conclusões com mais cuidado.'}
+  {id:1,title:'Checklist de Autoavaliação Cognitiva',imageSrc:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Checklist%20de%20Autoavalia%C3%A7%C3%A3o%20Cognitiva.png',alt:'Material de autoavaliação cognitiva',description:'Observe seus hábitos mentais e identifique padrões que merecem atenção.'},
+  {id:2,title:'30 Mapas para Destravar Decisões',imageSrc:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/30%20Mapas%20para%20Destravar%20Decis%C3%B5es.png',alt:'Mapas para organizar decisões',description:'Organize possibilidades, compare caminhos e escolha com mais clareza.'},
+  {id:3,title:'Mapa dos Padrões de Pensamento',imageSrc:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Mapa%20Neon%20dos%20Padr%C3%B5es%20de%20Pensamento.png',alt:'Mapa de padrões de pensamento',description:'Reconheça pensamentos recorrentes e reflita sobre como influenciam suas escolhas.'},
+  {id:4,title:'Kit de Clareza Mental e Organização de Ideias',imageSrc:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Kit%20de%20Clareza%20Mental%203D.png',alt:'Kit de clareza mental',description:'Estruture ideias e transforme pensamentos dispersos em um plano visual.'},
+  {id:5,title:'Manual para Questionar as Próprias Conclusões',imageSrc:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Manual%20Para%20Questionar%20Conclus%C3%B5es%20%281%29.png',alt:'Manual para refletir sobre conclusões',description:'Use perguntas guiadas para examinar interpretações e conclusões com mais cuidado.'},
+  {id:6,title:'Caderno de Exercícios de Metacognição',imageSrc:'',alt:'Imagem pendente do Caderno de Exercícios de Metacognição',description:'Caderno de exercícios para praticar a metacognição.'},
+  {id:7,title:'Guia Visual do Córtex Pré-Frontal',imageSrc:'',alt:'Imagem pendente do Guia Visual do Córtex Pré-Frontal',description:'Guia visual sobre o córtex pré-frontal.'}
 ];
 
 export const PRICING_PLANS = [
