@@ -44,7 +44,9 @@ const bonuses = [
   {title:'30 Mapas para Destravar Decisões',description:'Organize possibilidades, compare caminhos e escolha com mais clareza.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/30%20Mapas%20para%20Destravar%20Decis%C3%B5es.png'},
   {title:'Mapa dos Padrões de Pensamento',description:'Reconheça pensamentos recorrentes e reflita sobre como influenciam suas escolhas.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Mapa%20Neon%20dos%20Padr%C3%B5es%20de%20Pensamento.png'},
   {title:'Kit de Clareza Mental e Organização de Ideias',description:'Estruture ideias e transforme pensamentos dispersos em um plano visual.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Kit%20de%20Clareza%20Mental%203D.png'},
-  {title:'Manual para Questionar as Próprias Conclusões',description:'Use perguntas guiadas para examinar interpretações e conclusões com mais cuidado.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Manual%20Para%20Questionar%20Conclus%C3%B5es%20%281%29.png'}
+  {title:'Manual para Questionar as Próprias Conclusões',description:'Use perguntas guiadas para examinar interpretações e conclusões com mais cuidado.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Manual%20Para%20Questionar%20Conclus%C3%B5es%20%281%29.png'},
+  {title:'Caderno de Exercícios de Metacognição',description:'Caderno de exercícios para praticar a metacognição.',image:null},
+  {title:'Guia Visual do Córtex Pré-Frontal',description:'Guia visual sobre o córtex pré-frontal.',image:null}
 ];
 const Button=({href,children,muted=false,onClick}:{href?:string;children:React.ReactNode;muted?:boolean;onClick?:()=>void})=>{const isCheckout=Boolean(href&&(href.includes('payfast.greenn.com.br/redirect/')||href.includes('app.zuptos.com.br/checkout/')));const className=`inline-flex w-full items-center justify-center gap-2 rounded-2xl px-6 py-4 text-center font-extrabold uppercase transition ${isCheckout?'go-to-checkout ':''}${muted?'border border-slate-300 bg-white text-slate-900 hover:bg-slate-50':'bg-emerald-600 text-white shadow-pink-cta hover:bg-emerald-700'}`;const inner=<><span className={isCheckout?'go-to-checkout':''} style={isCheckout?{pointerEvents:'none'}:undefined}>{children}</span><ArrowRight className={isCheckout?'h-5 w-5 go-to-checkout':'h-5 w-5'} style={isCheckout?{pointerEvents:'none'}:undefined}/></>;if(isCheckout&&href)return <a href={href} className={className}>{inner}</a>;return <a href={href||'#'} onClick={onClick?e=>{e.preventDefault();onClick()}:undefined} className={className}>{inner}</a>};
 function Hero(){return <><aside className="hero-offer-banner w-full bg-[#E53935] px-3 py-2 text-center text-xs font-bold text-white sm:text-sm"><span className="hero-offer-text">Oferta por tempo limitado disponível apenas hoje</span></aside><section id="hero-section" className="bg-[#071329] px-4 pb-12 pt-9 text-slate-100 sm:pb-20 sm:pt-12"><div className="mx-auto max-w-[1229px] text-center"><h1 className="metacognition-headline mx-auto w-full px-1 text-center">
@@ -174,15 +176,22 @@ function Bonuses(){
   return <section id="bonus-section" className="perf-section px-4 py-12 sm:py-16">
     <div className="mx-auto max-w-6xl">
       <div className="bonus-heading mb-7 text-center">
-        <h2 className="bonus-title"><span className="bonus-title-line">E você ainda recebe</span><span className="bonus-title-line">um pacote com <span className="bonus-title-highlight">5 BÔNUS</span></span></h2>
+        <h2 className="bonus-title"><span className="bonus-title-line">E você ainda recebe</span><span className="bonus-title-line">um pacote com <span className="bonus-title-highlight">7 BÔNUS</span></span></h2>
         <p className="bonus-swipe-hint"><span aria-hidden="true">←</span> DESLIZE PARA O LADO PARA VER MAIS <span aria-hidden="true">→</span></p>
       </div>
-      <div className="bonus-carousel-viewport" aria-label="Carrossel de cinco bônus" onScroll={handleBonusScroll}>
+      <div className="bonus-carousel-viewport" aria-label="Carrossel de sete bônus" onScroll={handleBonusScroll}>
         <div className="bonus-carousel-track">
           {bonuses.map(({title,description,image}, index) => (
             <article key={title} className="bonus-card">
-              <div className="bonus-card-image">
-                <img src={optimizeImage(image, 320, 35)} srcSet={[240, 320, 480].map((width) => `${optimizeImage(image, width, width === 480 ? 40 : 35)} ${width}w`).join(', ')} sizes="(max-width: 700px) 250px, 320px" alt={title} width={720} height={720} loading="lazy" fetchPriority="low" decoding="async" onError={(event)=>{const element=event.currentTarget;if(element.dataset.originalFallback==="true")return;element.dataset.originalFallback="true";element.removeAttribute("srcset");element.src=image;}}/>
+              <div className={`bonus-card-image${image ? '' : ' bonus-card-image-pending'}`}>
+                {image ? (
+                  <img src={optimizeImage(image, 320, 35)} srcSet={[240, 320, 480].map((width) => `${optimizeImage(image, width, width === 480 ? 40 : 35)} ${width}w`).join(', ')} sizes="(max-width: 700px) 250px, 320px" alt={title} width={720} height={720} loading="lazy" fetchPriority="low" decoding="async" onError={(event)=>{const element=event.currentTarget;if(element.dataset.originalFallback==="true")return;element.dataset.originalFallback="true";element.removeAttribute("srcset");element.src=image;}}/>
+                ) : (
+                  <div className="bonus-card-image-placeholder" role="img" aria-label={`Imagem pendente para ${title}`} style={{display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',gap:10,width:'100%',height:'100%',minHeight:250,color:'#60748A',background:'#F5F2EB',fontSize:12,fontWeight:800,letterSpacing:'.06em',textTransform:'uppercase'}}>
+                    <Sparkles aria-hidden="true" size={34} strokeWidth={1.6}/>
+                    <span>Imagem pendente</span>
+                  </div>
+                )}
               </div>
               <div className="bonus-card-copy">
                 <h3>{title}</h3>
