@@ -2513,3 +2513,35 @@ html body section#bonus-section.perf-section {
     min-height: 190px !important;
   }
 }
+
+
+/* Texto da garantia com alinhamento visual central. */
+#root #garantia .guarantee-inner .guarantee-copy p.guarantee-description {
+  display: block !important;
+  width: 100% !important;
+  max-width: 570px !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  line-height: 1.8 !important;
+  letter-spacing: 0 !important;
+  text-align: center !important;
+  text-align-last: center !important;
+  text-indent: 0 !important;
+  text-wrap: balance !important;
+  hyphens: none !important;
+  overflow-wrap: normal !important;
+}
+
+@media (max-width: 700px) {
+  #root #garantia .guarantee-inner .guarantee-copy p.guarantee-description {
+    max-width: 540px !important;
+    margin-inline: auto !important;
+    font-size: 14px !important;
+    line-height: 1.75 !important;
+    text-align: center !important;
+    text-align-last: center !important;
+    text-wrap: balance !important;
+  }
+}
