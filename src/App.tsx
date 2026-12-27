@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { ArrowDown, ArrowRight, Check, ChevronDown, ShieldCheck, Sparkles, Star, Trophy, LockKeyhole, X } from 'lucide-react';
 
@@ -55,6 +55,37 @@ function Hero(){return <><aside className="hero-offer-banner w-full bg-[#E53935]
   <span className="headline-script">de Metacognição</span>
 </h1><a href="#ofertas" className="hero-mockup-link mx-auto mt-3 block w-full sm:mt-5"><img src={HERO_MOCKUP} srcSet={HERO_MOCKUP_SRCSET} sizes="(max-width: 559px) 320px, (max-width: 1200px) 768px, 1024px" alt="Mockup +150 Mapas de Metacognição" width={1024} height={1024} fetchPriority="high" loading="eager" decoding="async" className="hero-mockup-image mx-auto block h-auto w-full object-contain" onError={(event)=>{const element=event.currentTarget;if(element.dataset.originalFallback==="true")return;element.dataset.originalFallback="true";element.removeAttribute("srcset");element.src=HERO_SOURCE;}}/></a><p className="mx-auto mt-7 max-w-2xl text-base font-medium leading-relaxed text-slate-600 sm:text-xl">Entenda seus padrões de pensamento, reconheça hábitos automáticos e aprenda a tomar decisões mais conscientes com mapas mentais visuais e fáceis de revisar.</p><div className="mx-auto mt-5 max-w-xl"><Button href="#ofertas" onClick={()=>document.getElementById("ofertas")?.scrollIntoView({behavior:"smooth",block:"start"})}>QUERO MEUS MAPAS</Button></div><div className="hero-assurance-strip" aria-label="Garantias da compra"><div className="hero-assurance-item"><ShieldCheck className="hero-assurance-icon hero-assurance-shield" aria-hidden="true"/><span>Compra<br/>Segura</span></div><div className="hero-assurance-item"><Trophy className="hero-assurance-icon hero-assurance-trophy" aria-hidden="true"/><span>Satisfação<br/>Garantida</span></div><div className="hero-assurance-item"><LockKeyhole className="hero-assurance-icon hero-assurance-lock" aria-hidden="true"/><span>Privacidade<br/>Protegida</span></div></div></div></section></>}
 function MapsSection(){
+  const [previewPaused, setPreviewPaused] = useState(false);
+  const previewResumeTimer = useRef<number | null>(null);
+
+  const pausePreview = () => {
+    if (previewResumeTimer.current !== null) {
+      window.clearTimeout(previewResumeTimer.current);
+      previewResumeTimer.current = null;
+    }
+    setPreviewPaused(true);
+  };
+
+  const schedulePreviewResume = () => {
+    if (previewResumeTimer.current !== null) {
+      window.clearTimeout(previewResumeTimer.current);
+    }
+    setPreviewPaused(true);
+    previewResumeTimer.current = window.setTimeout(() => {
+      setPreviewPaused(false);
+      previewResumeTimer.current = null;
+    }, 1600);
+  };
+
+  const handlePreviewScroll = () => {
+    schedulePreviewResume();
+  };
+
+  useEffect(() => () => {
+    if (previewResumeTimer.current !== null) {
+      window.clearTimeout(previewResumeTimer.current);
+    }
+  }, []);
   const previewMaps = [
     {file:"Creating_metacognition_mind_map_2K_20261026003658.jpg",alt:"Mapa mental de metacognição — exemplo 1"},
     {file:"Metacognition_mind_map_creation_…_2K_20261026003713.jpg",alt:"Mapa mental de metacognição — exemplo 2"},
@@ -82,7 +113,7 @@ function MapsSection(){
   return <section id="mapas-preview" className="perf-section bg-[#F7FAFF] px-4 py-12 sm:py-16">
     <div className="mx-auto max-w-6xl">
       <h2 className="maps-preview-title mb-8 text-center text-2xl font-black text-slate-900 sm:text-4xl"><span className="maps-preview-title-line">VEJA NA PRÁTICA UM</span><span className="maps-preview-title-line maps-preview-title-highlight text-[#8CCFFF]">POUCO DO MATERIAL</span></h2>
-      <div className="maps-auto-viewport" aria-label="Carrossel automático com cinco exemplos dos mapas mentais">
+      <div className="maps-auto-viewport" aria-label="Carrossel automático com cinco exemplos dos mapas mentais" data-user-interacting={previewPaused ? "true" : "false"} onTouchStart={pausePreview} onTouchEnd={schedulePreviewResume} onTouchCancel={schedulePreviewResume} onScroll={handlePreviewScroll}>
         <div className="maps-auto-track">
           {renderMapGroup(false)}
           {renderMapGroup(true)}
