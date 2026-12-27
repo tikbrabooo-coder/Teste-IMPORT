@@ -15,8 +15,8 @@ export const BONUS_ITEMS = [
   {id:3,title:'Mapa dos Padrões de Pensamento',imageSrc:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Mapa%20Neon%20dos%20Padr%C3%B5es%20de%20Pensamento.png',alt:'Mapa de padrões de pensamento',description:'Reconheça pensamentos recorrentes e reflita sobre como influenciam suas escolhas.'},
   {id:4,title:'Kit de Clareza Mental e Organização de Ideias',imageSrc:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Kit%20de%20Clareza%20Mental%203D.png',alt:'Kit de clareza mental',description:'Estruture ideias e transforme pensamentos dispersos em um plano visual.'},
   {id:5,title:'Manual para Questionar as Próprias Conclusões',imageSrc:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Manual%20Para%20Questionar%20Conclus%C3%B5es%20%281%29.png',alt:'Manual para refletir sobre conclusões',description:'Use perguntas guiadas para examinar interpretações e conclusões com mais cuidado.'},
-  {id:6,title:'Caderno de Exercícios de Metacognição',imageSrc:'',alt:'Imagem pendente do Caderno de Exercícios de Metacognição',description:'Caderno de exercícios para praticar a metacognição.'},
-  {id:7,title:'Guia Visual do Córtex Pré-Frontal',imageSrc:'',alt:'Imagem pendente do Guia Visual do Córtex Pré-Frontal',description:'Guia visual sobre o córtex pré-frontal.'}
+  {id:6,title:'Caderno de Exercícios de Metacognição',imageSrc:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/bonus-caderno.png',alt:'Caderno de Exercícios de Metacognição',description:'Caderno de exercícios para praticar a metacognição.'},
+  {id:7,title:'Guia Visual do Córtex Pré-Frontal',imageSrc:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/bonus-guia-cortex.png',alt:'Guia Visual do Córtex Pré-Frontal',description:'Guia visual sobre o córtex pré-frontal.'}
 ];
 
 export const PRICING_PLANS = [
