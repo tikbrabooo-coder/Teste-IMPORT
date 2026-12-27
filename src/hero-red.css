@@ -2147,7 +2147,8 @@ html body section#bonus-section.perf-section {
     display: none !important;
   }
 
-  #root #mapas-preview .maps-auto-viewport:active .maps-auto-track {
+  #root #mapas-preview .maps-auto-viewport:active .maps-auto-track,
+  #root #mapas-preview .maps-auto-viewport[data-user-interacting="true"] .maps-auto-track {
     animation-play-state: paused !important;
   }
 
