@@ -2035,3 +2035,144 @@ html body section#bonus-section.perf-section {
     font-size: 13.5px !important;
   }
 }
+
+
+/* Ajuste visual isolado da seção Veja na prática. */
+#root #mapas-preview .maps-preview-title {
+  margin-bottom: 42px !important;
+  color: #10243D !important;
+  font-family: "Plus Jakarta Sans", "Inter", Arial, Helvetica, sans-serif !important;
+  font-size: clamp(28px, 4.2vw, 44px) !important;
+  font-weight: 800 !important;
+  line-height: 1.12 !important;
+  letter-spacing: -.045em !important;
+  text-shadow: none !important;
+}
+
+#root #mapas-preview .maps-preview-title-highlight {
+  color: #267FE0 !important;
+  background: linear-gradient(105deg, #4BA8F7 0%, #2378D6 48%, #174FAE 100%) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+#root #mapas-preview .maps-auto-viewport {
+  --maps-preview-card-width: min(72vw, 760px);
+  width: 100% !important;
+  overflow: hidden !important;
+  border-radius: 24px !important;
+  touch-action: pan-y !important;
+}
+
+#root #mapas-preview .maps-auto-track {
+  width: max-content !important;
+  margin-left: calc((100% - var(--maps-preview-card-width)) / 2) !important;
+  align-items: center !important;
+}
+
+#root #mapas-preview .maps-auto-group {
+  align-items: center !important;
+  gap: 22px !important;
+  padding-right: 22px !important;
+}
+
+#root #mapas-preview .maps-preview-card {
+  display: flex !important;
+  flex: 0 0 auto !important;
+  width: var(--maps-preview-card-width) !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  padding: 14px !important;
+  overflow: hidden !important;
+  border: 1px solid #D9E4F1 !important;
+  border-radius: 22px !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 12px 30px rgba(17, 48, 84, .10), 0 2px 7px rgba(17, 48, 84, .045) !important;
+  transition: border-color .22s ease, box-shadow .22s ease, transform .22s ease !important;
+}
+
+#root #mapas-preview .maps-preview-image {
+  display: flex !important;
+  width: 100% !important;
+  aspect-ratio: 4 / 3 !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+  border-radius: 14px !important;
+  background: #FFFFFF !important;
+}
+
+#root #mapas-preview .maps-preview-image img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  padding: 5px !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  background: #FFFFFF !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #root #mapas-preview .maps-preview-card:hover {
+    border-color: #B9D5F2 !important;
+    box-shadow: 0 16px 36px rgba(17, 72, 130, .14), 0 3px 9px rgba(17, 48, 84, .06) !important;
+    transform: translateY(-3px) !important;
+  }
+}
+
+@media (max-width: 700px) {
+  #root #mapas-preview .maps-preview-title {
+    margin-bottom: 30px !important;
+    font-size: clamp(24px, 6.8vw, 31px) !important;
+    line-height: 1.14 !important;
+  }
+
+  #root #mapas-preview .maps-auto-viewport {
+    --maps-preview-card-width: min(82vw, 360px);
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    border-radius: 18px !important;
+    touch-action: pan-x pan-y !important;
+    -webkit-overflow-scrolling: touch !important;
+    overscroll-behavior-x: contain !important;
+    scroll-snap-type: x mandatory !important;
+    scroll-padding-inline: 50% !important;
+    scrollbar-width: none !important;
+  }
+
+  #root #mapas-preview .maps-auto-viewport::-webkit-scrollbar {
+    display: none !important;
+  }
+
+  #root #mapas-preview .maps-auto-viewport:active .maps-auto-track {
+    animation-play-state: paused !important;
+  }
+
+  #root #mapas-preview .maps-auto-track {
+    margin-left: calc((100% - var(--maps-preview-card-width)) / 2) !important;
+  }
+
+  #root #mapas-preview .maps-auto-group {
+    gap: 13px !important;
+    padding-right: 13px !important;
+  }
+
+  #root #mapas-preview .maps-preview-card {
+    width: var(--maps-preview-card-width) !important;
+    padding: 9px !important;
+    border-radius: 17px !important;
+    scroll-snap-align: center !important;
+    scroll-snap-stop: always !important;
+  }
+
+  #root #mapas-preview .maps-preview-image {
+    border-radius: 11px !important;
+  }
+
+  #root #mapas-preview .maps-preview-image img {
+    padding: 3px !important;
+  }
+}
