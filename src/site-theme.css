@@ -1165,7 +1165,7 @@ html body #root main.dark-tech-shell > section#hero-section {
   }
 }
 
-/* Bônus: mesma atmosfera azul da demonstração, com cinco capas em cards brancos. */
+/* Bônus: mesma atmosfera azul da demonstração, com sete capas em cards brancos. */
 html body #root main.dark-tech-shell > section#bonus.bonus-section {
   display: block !important;
   width: 100% !important;
