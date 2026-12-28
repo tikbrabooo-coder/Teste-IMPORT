@@ -257,10 +257,10 @@ body {
   border-color: #DCDDF4 !important;
   box-shadow: 0 12px 28px rgba(47,52,89,.07) !important;
 }
-.pricing-card:first-child {
+.pricing-card:nth-child(2) {
   background: linear-gradient(180deg,#FFFFFF 0%,#FAF9FF 100%) !important;
 }
-.pricing-card:nth-child(2) {
+.pricing-card:first-child {
   background: linear-gradient(180deg,#FFFFFF 0%,#F5FFFC 100%) !important;
   border-color: #BFE8DD !important;
   box-shadow: 0 14px 34px rgba(15,118,110,.10) !important;
@@ -283,7 +283,7 @@ body {
 .pricing-card .text-blue-700 {
   color: #6D3FE3 !important;
 }
-.pricing-card:nth-child(2) .text-blue-700 {
+.pricing-card:first-child .text-blue-700 {
   color: #0F766E !important;
 }
 .pricing-card .border.border-slate-300 {
@@ -624,10 +624,10 @@ footer {
   border-color: #CAD8EA !important;
   box-shadow: 0 14px 32px rgba(24,57,103,.09) !important;
 }
-.pricing-card:first-child {
+.pricing-card:nth-child(2) {
   background: linear-gradient(180deg,#FFFFFF 0%,#F7FAFF 100%) !important;
 }
-.pricing-card:nth-child(2) {
+.pricing-card:first-child {
   background: linear-gradient(180deg,#FFFFFF 0%,#EEF5FF 100%) !important;
   border-color: #9FC0EE !important;
   box-shadow: 0 16px 36px rgba(37,99,235,.13) !important;
@@ -1236,32 +1236,32 @@ footer {
 
 
 /* Plano Completo/Premium: fundo azul-escuro com contraste legível. */
-#ofertas .pricing-card:nth-child(2) {
+#ofertas .pricing-card:first-child {
   background: linear-gradient(145deg, #07172B 0%, #102B4A 100%) !important;
   border-color: #274B70 !important;
   box-shadow: 0 16px 36px rgba(3, 15, 31, .22) !important;
   color: #F8FAFC !important;
 }
 
-#ofertas .pricing-card:nth-child(2) h3,
-#ofertas .pricing-card:nth-child(2) li,
-#ofertas .pricing-card:nth-child(2) .text-3xl {
+#ofertas .pricing-card:first-child h3,
+#ofertas .pricing-card:first-child li,
+#ofertas .pricing-card:first-child .text-3xl {
   color: #F8FAFC !important;
 }
 
-#ofertas .pricing-card:nth-child(2) .text-xs.font-semibold {
+#ofertas .pricing-card:first-child .text-xs.font-semibold {
   color: #C0D0E2 !important;
 }
 
-#ofertas .pricing-card:nth-child(2) .text-blue-700 {
+#ofertas .pricing-card:first-child .text-blue-700 {
   color: #8DD5FF !important;
 }
 
-#ofertas .pricing-card:nth-child(2) .border-t {
+#ofertas .pricing-card:first-child .border-t {
   border-color: rgba(177, 202, 229, .2) !important;
 }
 
-#ofertas .pricing-card:nth-child(2) li svg {
+#ofertas .pricing-card:first-child li svg {
   color: #79C8F4 !important;
 }
 
