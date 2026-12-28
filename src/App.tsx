@@ -42,11 +42,8 @@ const checkoutHref = (checkoutUrl: string) => {
 const bonuses = [
   {title:'Checklist de Autoavaliação Cognitiva',description:'Observe seus hábitos mentais e identifique padrões que merecem atenção.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Checklist%20de%20Autoavalia%C3%A7%C3%A3o%20Cognitiva.png'},
   {title:'30 Mapas para Destravar Decisões',description:'Organize possibilidades, compare caminhos e escolha com mais clareza.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/30%20Mapas%20para%20Destravar%20Decis%C3%B5es.png'},
-  {title:'Mapa dos Padrões de Pensamento',description:'Reconheça pensamentos recorrentes e reflita sobre como influenciam suas escolhas.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Mapa%20Neon%20dos%20Padr%C3%B5es%20de%20Pensamento.png'},
   {title:'Kit de Clareza Mental e Organização de Ideias',description:'Estruture ideias e transforme pensamentos dispersos em um plano visual.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Kit%20de%20Clareza%20Mental%203D.png'},
   {title:'Manual para Questionar as Próprias Conclusões',description:'Use perguntas guiadas para examinar interpretações e conclusões com mais cuidado.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Manual%20Para%20Questionar%20Conclus%C3%B5es%20%281%29.png'},
-  {title:'Caderno de Exercícios de Metacognição',description:'Caderno de exercícios para praticar a metacognição.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/bonus-caderno.png'},
-  {title:'Guia Visual do Córtex Pré-Frontal',description:'Guia visual sobre o córtex pré-frontal.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/bonus-guia-cortex.png'}
 ];
 const Button=({href,children,muted=false,onClick}:{href?:string;children:React.ReactNode;muted?:boolean;onClick?:()=>void})=>{const isCheckout=Boolean(href&&(href.includes('payfast.greenn.com.br/redirect/')||href.includes('app.zuptos.com.br/checkout/')));const className=`inline-flex w-full items-center justify-center gap-2 rounded-2xl px-6 py-4 text-center font-extrabold uppercase transition ${isCheckout?'go-to-checkout ':''}${muted?'border border-slate-300 bg-white text-slate-900 hover:bg-slate-50':'bg-emerald-600 text-white shadow-pink-cta hover:bg-emerald-700'}`;const inner=<><span className={isCheckout?'go-to-checkout':''} style={isCheckout?{pointerEvents:'none'}:undefined}>{children}</span><ArrowRight className={isCheckout?'h-5 w-5 go-to-checkout':'h-5 w-5'} style={isCheckout?{pointerEvents:'none'}:undefined}/></>;if(isCheckout&&href)return <a href={href} className={className}>{inner}</a>;return <a href={href||'#'} onClick={onClick?e=>{e.preventDefault();onClick()}:undefined} className={className}>{inner}</a>};
 function Hero(){return <><aside className="hero-offer-banner w-full bg-[#E53935] px-3 py-2 text-center text-xs font-bold text-white sm:text-sm"><span className="hero-offer-text">Oferta por tempo limitado disponível apenas hoje</span></aside><section id="hero-section" className="bg-[#071329] px-4 pb-12 pt-9 text-slate-100 sm:pb-20 sm:pt-12"><div className="mx-auto max-w-[1229px] text-center"><h1 className="metacognition-headline mx-auto w-full px-1 text-center">
@@ -209,7 +206,7 @@ function Bonuses(){
   return <section id="bonus-section" className="perf-section px-4 py-12 sm:py-16">
     <div className="mx-auto max-w-6xl">
       <div className="bonus-heading mb-7 text-center">
-        <h2 className="bonus-title"><span className="bonus-title-line">E você ainda recebe</span><span className="bonus-title-line">um pacote com <span className="bonus-title-highlight">7 BÔNUS</span></span></h2>
+        <h2 className="bonus-title"><span className="bonus-title-line">E você ainda recebe</span><span className="bonus-title-line">um pacote com <span className="bonus-title-highlight">4 BÔNUS</span></span></h2>
         <p className="bonus-swipe-hint"><span aria-hidden="true">←</span> DESLIZE PARA O LADO PARA VER MAIS <span aria-hidden="true">→</span></p>
       </div>
       <div className="bonus-carousel-viewport" aria-label="Carrossel de sete bônus" onScroll={handleBonusScroll}>
@@ -251,11 +248,8 @@ function Pricing({onUpgrade}:{onUpgrade:()=>void}){
     '+150 Mapas Mentais de Metacognição',
     'Checklist de Autoavaliação Cognitiva',
     '30 Mapas para Destravar Decisões',
-    'Mapa dos Padrões de Pensamento',
     'Kit de Clareza Mental e Organização de Ideias',
     'Manual para Questionar as Próprias Conclusões',
-    'Caderno de Exercícios de Metacognição',
-    'Guia Visual do Córtex Pré-Frontal'
   ];
   const Card=({complete}:{complete:boolean})=>{
     const features=complete?featuresComplete:featuresEssential;
@@ -270,7 +264,7 @@ function Pricing({onUpgrade}:{onUpgrade:()=>void}){
       <div className="mt-8 border-t border-slate-100 pt-6 text-center">
         <p className="pricing-price-original">{complete?'R$ 67,00':'R$ 37,00'}</p>
         <p className={'pricing-price-current ' + (complete?'pricing-price-premium':'pricing-price-essential')}>{complete?'R$ 27,00':'R$ 14,90'}</p>
-        {complete&&<div className="premium-value-note-wrap"><p className="premium-value-note">Com apenas <span>R$ 12,10 a mais</span>, destrave o acervo completo de mapas + 7 materiais práticos para desenvolver sua clareza mental e autoavaliação.</p></div>}
+        {complete&&<div className="premium-value-note-wrap"><p className="premium-value-note">Com apenas <span>R$ 12,10 a mais</span>, destrave o acervo completo de mapas + 4 materiais práticos para desenvolver sua clareza mental e autoavaliação.</p></div>}
         <p className="mt-1 text-xs font-semibold text-slate-500 sm:text-sm">Pagamento único. Sem mensalidade.</p>
         <div className="mt-6">{complete?<Button href={checkoutHref(CHECKOUTS.COMPLETO)}>QUERO COMPRAR</Button>:<><Button muted onClick={onUpgrade}>QUERO O PLANO ESSENCIAL</Button><div className="pricing-promo-nudge mt-3 flex items-center justify-center gap-1.5 text-xs font-black sm:text-sm">CONFIRA ABAIXO👇</div></>}</div>
         {complete&&<p className="mt-3 text-center text-xs font-semibold text-slate-500">Compra única • Acesso imediato • Garantia de 30 dias</p>}
@@ -289,8 +283,8 @@ function FAQ(){
   const[open,setOpen]=useState<number|null>(0);
   const items=[
     {question:'O material é físico ou digital?',answer:'O material é 100% digital. Você recebe o acesso aos arquivos para consultar pelo celular, tablet ou computador, sem esperar por entrega física.'},
-    {question:'O que vem no Plano Completo?',answer:'O Plano Completo inclui os +150 Mapas Mentais de Metacognição e sete materiais práticos: Checklist de Autoavaliação Cognitiva, 30 Mapas para Destravar Decisões, Mapa dos Padrões de Pensamento, Kit de Clareza Mental e Organização de Ideias, Manual para Questionar as Próprias Conclusões, Caderno de Exercícios de Metacognição e Guia Visual do Córtex Pré-Frontal.'},
-    {question:'Qual é a diferença entre o Plano Essencial e o Plano Completo?',answer:'O Plano Essencial reúne os +150 Mapas Mentais de Metacognição organizados por tema. O Plano Completo inclui todo esse acervo mais sete materiais práticos para aprofundar a autoavaliação cognitiva, a clareza mental e a tomada de decisões.'},
+    {question:'O que vem no Plano Completo?',answer:'O Plano Completo inclui os +150 Mapas Mentais de Metacognição e quatro materiais práticos: Checklist de Autoavaliação Cognitiva, 30 Mapas para Destravar Decisões, Kit de Clareza Mental e Organização de Ideias e Manual para Questionar as Próprias Conclusões.'},
+    {question:'Qual é a diferença entre o Plano Essencial e o Plano Completo?',answer:'O Plano Essencial reúne os +150 Mapas Mentais de Metacognição organizados por tema. O Plano Completo inclui todo esse acervo mais quatro materiais práticos para aprofundar a autoavaliação cognitiva, a clareza mental e a tomada de decisões.'},
     {question:'Quais temas os mapas de metacognição abordam?',answer:'O conteúdo ajuda a refletir sobre padrões de pensamento, autoavaliação cognitiva, clareza mental, tomada de decisões, organização de ideias e os próprios processos de aprendizagem.'},
     {question:'Posso estudar pelo celular?',answer:'Sim. O material é digital e pode ser consultado pelo celular, tablet ou computador.'},
     {question:'Como recebo o acesso ao material?',answer:'Após a confirmação do pagamento, você recebe pelo WhatsApp as instruções para acessar o material digital.'},
@@ -324,7 +318,7 @@ function UpgradeModal({open,onClose}:{open:boolean;onClose:()=>void}){
       <button id="upgrade-modal-close" type="button" onClick={onClose} aria-label="Fechar oferta" className="absolute right-2 top-2 flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200"><X className="h-4 w-4"/></button>
       <p className="upgrade-modal-label">Oferta especial</p>
       <h2 className="upgrade-modal-title">Leve o Plano Completo por <span>R$ 19,90</span></h2>
-      <p className="upgrade-modal-description">Tenha os +150 mapas mentais e mais 7 materiais práticos por apenas <strong>R$ 7,10 a menos</strong> que o preço normal de R$ 27,00.</p>
+      <p className="upgrade-modal-description">Tenha os +150 mapas mentais e mais 4 materiais práticos por apenas <strong>R$ 7,10 a menos</strong> que o preço normal de R$ 27,00.</p>
       <a id="upgrade-modal-primary" href={completeUrl} className="upgrade-modal-primary go-to-checkout"><span className="go-to-checkout" style={{pointerEvents:'none'}}>Quero o Plano Completo</span></a>
       <a id="upgrade-modal-secondary" href={essentialUrl} className="upgrade-modal-secondary go-to-checkout"><span className="go-to-checkout" style={{pointerEvents:'none'}}>Não, prefiro o Essencial por R$ 14,90</span></a>
     </div>
