@@ -40,7 +40,7 @@ const checkoutHref = (checkoutUrl: string) => {
   return destination.toString();
 };
 const bonuses = [
-  {title:'30 Mapas para Destravar Decisões',description:'Organize possibilidades, compare caminhos e escolha com mais clareza.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/30%20Mapas%20para%20Destravar%20Decis%C3%B5es.png'},
+  {title:'30 Mapas para Destravar Decisões',description:'A organização de possibilidades, a comparação de caminhos… são as melhores chaves para fazer uma escolha com mais clareza.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/30%20Mapas%20para%20Destravar%20Decis%C3%B5es.png'},
   {title:'Kit de Clareza Mental e Organização de Ideias',description:'Estruture ideias e transforme pensamentos dispersos em um plano visual.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Kit%20de%20Clareza%20Mental%203D.png'},
   {title:'Manual para Questionar as Próprias Conclusões',description:'Use perguntas guiadas para examinar interpretações e conclusões com mais cuidado.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Manual%20Para%20Questionar%20Conclus%C3%B5es%20%281%29.png'},
 ];
