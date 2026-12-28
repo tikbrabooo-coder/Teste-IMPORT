@@ -114,7 +114,7 @@ function MapsSection(){
   );
   return <section id="mapas-preview" className="perf-section bg-[#F7FAFF] px-4 py-12 sm:py-16">
     <div className="mx-auto max-w-6xl">
-      <h2 className="maps-preview-title mb-8 text-center text-2xl font-black text-slate-900 sm:text-4xl"><span className="maps-preview-title-line">VEJA NA PRÁTICA UM</span><span className="maps-preview-title-line maps-preview-title-highlight text-[#8CCFFF]">POUCO DO MATERIAL</span></h2>
+      <h2 className="maps-preview-title mb-8 text-center text-2xl font-black text-slate-900 sm:text-4xl"><span className="maps-preview-title-line">Uma <span className="maps-preview-title-highlight">faísca</span> do que você vai receber...</span></h2>
       <div className="maps-auto-viewport" aria-label="Carrossel automático com cinco exemplos dos mapas mentais" data-user-interacting={previewPaused ? "true" : "false"} onTouchStart={pausePreview} onTouchEnd={schedulePreviewResume} onTouchCancel={schedulePreviewResume} onScroll={handlePreviewScroll}>
         <div className="maps-auto-track">
           {renderMapGroup(false)}
