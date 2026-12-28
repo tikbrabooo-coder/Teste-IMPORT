@@ -256,7 +256,7 @@ function Pricing({onUpgrade}:{onUpgrade:()=>void}){
     const features=complete?featuresComplete:featuresEssential;
     return <article className="pricing-card font-sans relative flex h-full flex-col rounded-3xl bg-white p-6 sm:p-8">
       {complete&&<span className="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-blue-600 px-4 py-1.5 text-xs font-black uppercase text-white shadow-md"><Star className="mr-1 inline h-3.5 w-3.5 fill-current"/>MAIS ESCOLHIDO</span>}
-      <h3 className="text-2xl font-black sm:text-3xl">{complete?'Plano Completo':'Material Essencial'}</h3>
+      <h3 className="text-2xl font-black sm:text-3xl">{complete?'Plano Completo':'Plano básico'}</h3>
       {!complete&&<p className="pricing-subtitle mt-1 text-xs font-black uppercase tracking-wide">+150 MAPAS MENTAIS DE METACOGNIÇÃO</p>}
       {complete&&<img src={HERO_MOCKUP} srcSet={HERO_MOCKUP_SRCSET} sizes="(max-width: 360px) 90vw, 330px" alt="Plano Completo com +150 Mapas Mentais de Metacognição" width={1024} height={1024} className="mx-auto mt-5 w-full max-w-[330px] object-contain" loading="lazy" decoding="async" fetchPriority="low" onError={(event)=>{const element=event.currentTarget;if(element.dataset.originalFallback==="true")return;element.dataset.originalFallback="true";element.removeAttribute("srcset");element.src=HERO_SOURCE;}}/>}
       <ul className="mt-7 flex-1 space-y-3">
@@ -265,9 +265,9 @@ function Pricing({onUpgrade}:{onUpgrade:()=>void}){
       <div className="mt-8 border-t border-slate-100 pt-6 text-center">
         <p className="pricing-price-original">{complete?'R$ 67,00':'R$ 37,00'}</p>
         <p className={'pricing-price-current ' + (complete?'pricing-price-premium':'pricing-price-essential')}>{complete?'R$ 27,00':'R$ 14,90'}</p>
-        {complete&&<div className="premium-value-note-wrap"><p className="premium-value-note">Com apenas <span>R$ 12,10 a mais</span>, destrave o acervo completo de mapas + 3 materiais práticos para desenvolver sua clareza mental e autoavaliação.</p></div>}
+        
         <p className="mt-1 text-xs font-semibold text-slate-500 sm:text-sm">Pagamento único. Sem mensalidade.</p>
-        <div className="mt-6">{complete?<Button href={checkoutHref(CHECKOUTS.COMPLETO)}>QUERO COMPRAR</Button>:<><Button muted onClick={onUpgrade}>QUERO O PLANO ESSENCIAL</Button><div className="pricing-promo-nudge mt-3 flex items-center justify-center gap-1.5 text-xs font-black sm:text-sm">CONFIRA ABAIXO👇</div></>}</div>
+        <div className="mt-6">{complete?<Button href={checkoutHref(CHECKOUTS.COMPLETO)}>QUERO COMPRAR</Button>:<><Button muted onClick={onUpgrade}>QUERO O PLANO BÁSICO</Button></>}</div>
         {complete&&<p className="mt-3 text-center text-xs font-semibold text-slate-500">Compra única • Acesso imediato • Garantia de 30 dias</p>}
       </div>
     </article>;
@@ -275,7 +275,7 @@ function Pricing({onUpgrade}:{onUpgrade:()=>void}){
   return <section id="ofertas" className="perf-section bg-[#F0F4FA] px-4 py-14 sm:py-20">
     <div className="mx-auto max-w-6xl">
       <h2 className="text-center text-2xl font-black text-slate-900 sm:text-4xl">ESCOLHA A MELHOR <span className="text-blue-600">OPÇÃO PARA VOCÊ</span></h2>
-      <div className="mt-8 grid items-stretch gap-8 lg:grid-cols-2"><Card complete={false}/><Card complete/></div>
+      <div className="mt-8 grid items-stretch gap-8 lg:grid-cols-2"><Card complete/><Card complete={false}/></div>
     </div>
   </section>;
 }
@@ -285,7 +285,7 @@ function FAQ(){
   const items=[
     {question:'O material é físico ou digital?',answer:'O material é 100% digital. Você recebe o acesso aos arquivos para consultar pelo celular, tablet ou computador, sem esperar por entrega física.'},
     {question:'O que vem no Plano Completo?',answer:'O Plano Completo inclui os +150 Mapas Mentais de Metacognição e três materiais práticos: 30 Mapas para Destravar Decisões, Kit de Clareza Mental e Organização de Ideias e Manual para Questionar as Próprias Conclusões.'},
-    {question:'Qual é a diferença entre o Plano Essencial e o Plano Completo?',answer:'O Plano Essencial reúne os +150 Mapas Mentais de Metacognição organizados por tema. O Plano Completo inclui todo esse acervo mais quatro materiais práticos para aprofundar a autoavaliação cognitiva, a clareza mental e a tomada de decisões.'},
+    {question:'Qual é a diferença entre o Plano básico e o Plano Completo?',answer:'O Plano básico reúne os +150 Mapas Mentais de Metacognição organizados por tema. O Plano Completo inclui todo esse acervo mais quatro materiais práticos para aprofundar a autoavaliação cognitiva, a clareza mental e a tomada de decisões.'},
     {question:'Quais temas os mapas de metacognição abordam?',answer:'O conteúdo ajuda a refletir sobre padrões de pensamento, autoavaliação cognitiva, clareza mental, tomada de decisões, organização de ideias e os próprios processos de aprendizagem.'},
     {question:'Posso estudar pelo celular?',answer:'Sim. O material é digital e pode ser consultado pelo celular, tablet ou computador.'},
     {question:'Como recebo o acesso ao material?',answer:'Após a confirmação do pagamento, você recebe pelo WhatsApp as instruções para acessar o material digital.'},
@@ -321,7 +321,7 @@ function UpgradeModal({open,onClose}:{open:boolean;onClose:()=>void}){
       <h2 className="upgrade-modal-title">Leve o Plano Completo por <span>R$ 19,90</span></h2>
       <p className="upgrade-modal-description">Tenha os +150 mapas mentais e mais 3 materiais práticos por apenas <strong>R$ 7,10 a menos</strong> que o preço normal de R$ 27,00.</p>
       <a id="upgrade-modal-primary" href={completeUrl} className="upgrade-modal-primary go-to-checkout"><span className="go-to-checkout" style={{pointerEvents:'none'}}>Quero o Plano Completo</span></a>
-      <a id="upgrade-modal-secondary" href={essentialUrl} className="upgrade-modal-secondary go-to-checkout"><span className="go-to-checkout" style={{pointerEvents:'none'}}>Não, prefiro o Essencial por R$ 14,90</span></a>
+      <a id="upgrade-modal-secondary" href={essentialUrl} className="upgrade-modal-secondary go-to-checkout"><span className="go-to-checkout" style={{pointerEvents:'none'}}>Não, prefiro o Plano básico por R$ 14,90</span></a>
     </div>
   </div>;
   return typeof document!=='undefined'?createPortal(modal,document.body):null
