@@ -778,28 +778,28 @@ body,
 }
 
 /* Card Premium mais escuro, mantendo contraste e tipografia Sans Serif. */
-#root #ofertas .grid > .pricing-card:nth-child(2) {
+#root #ofertas .grid > .pricing-card:first-child {
   background: linear-gradient(145deg, #061225 0%, #091A30 54%, #0B213A 100%) !important;
   border: 1px solid #1B3552 !important;
   box-shadow: 0 16px 38px rgba(3, 12, 25, 0.2) !important;
   color: #EAF2FB !important;
 }
 
-#root #ofertas .grid > .pricing-card:nth-child(2) h3 {
+#root #ofertas .grid > .pricing-card:first-child h3 {
   color: #F8FAFC !important;
   font-family: "Inter", Arial, Helvetica, sans-serif !important;
 }
 
-#root #ofertas .grid > .pricing-card:nth-child(2) li {
+#root #ofertas .grid > .pricing-card:first-child li {
   color: #E2EAF4 !important;
   font-family: "Inter", Arial, Helvetica, sans-serif !important;
 }
 
-#root #ofertas .grid > .pricing-card:nth-child(2) .border-t {
+#root #ofertas .grid > .pricing-card:first-child .border-t {
   border-color: rgba(196, 215, 237, 0.18) !important;
 }
 
-#root #ofertas .grid > .pricing-card:nth-child(2) .text-xs.font-semibold {
+#root #ofertas .grid > .pricing-card:first-child .text-xs.font-semibold {
   color: #B7C5D6 !important;
   font-family: "Inter", Arial, Helvetica, sans-serif !important;
 }
@@ -810,7 +810,7 @@ body,
 }
 
 /* Card Premium: azul-marinho extremamente escuro com contraste preservado. */
-#root #ofertas .grid > .pricing-card:nth-child(2) {
+#root #ofertas .grid > .pricing-card:first-child {
   background: linear-gradient(145deg, #020817 0%, #041126 55%, #061A31 100%) !important;
   border-color: #142B46 !important;
 }
@@ -1207,8 +1207,8 @@ html body section#bonus-section.perf-section {
   }
 }
 
-/* Card do Plano Essencial: ligeiramente mais comprido que a altura base. */
-#root #ofertas .grid > .pricing-card:first-child {
+/* Card do Plano básico: ligeiramente mais comprido que a altura base. */
+#root #ofertas .grid > .pricing-card:nth-child(2) {
   height: calc(100% + 34px) !important;
   min-height: 640px !important;
   padding-bottom: 38px !important;
@@ -1216,7 +1216,7 @@ html body section#bonus-section.perf-section {
   z-index: 1 !important;
 }
 @media (max-width: 700px) {
-  #root #ofertas .grid > .pricing-card:first-child {
+  #root #ofertas .grid > .pricing-card:nth-child(2) {
     height: auto !important;
     min-height: 630px !important;
     padding-bottom: 34px !important;
