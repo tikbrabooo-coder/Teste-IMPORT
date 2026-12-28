@@ -2609,18 +2609,18 @@ html body section#bonus-section.perf-section {
 }
 
 
-/* Ajuste de leitura e espaçamento da subheadline da Hero: parágrafo mais compacto e equilibrado acima do CTA. */
+/* Ajuste de leitura da subheadline: tamanho menor e alinhamento central sem esticar os espaços. */
 #root #hero-section .hero-mockup-link + p {
   width: 100% !important;
   max-width: 650px !important;
   margin: 15px auto 0 !important;
   padding: 0 4px !important;
   color: #F1F5FB !important;
-  font-size: clamp(14px, 1.35vw, 16px) !important;
+  font-size: clamp(10.5px, 1.02vw, 12px) !important;
   font-weight: 400 !important;
   line-height: 1.62 !important;
-  letter-spacing: 0 !important;
-  text-align: justify !important;
+  letter-spacing: -0.01em !important;
+  text-align: center !important;
   text-align-last: center !important;
   text-indent: 0 !important;
   hyphens: none !important;
@@ -2638,9 +2638,10 @@ html body section#bonus-section.perf-section {
     max-width: 430px !important;
     margin-top: 12px !important;
     padding: 0 7px !important;
-    font-size: 14px !important;
+    font-size: 10.5px !important;
     line-height: 1.58 !important;
-    text-align: justify !important;
+    letter-spacing: -0.01em !important;
+    text-align: center !important;
     text-align-last: center !important;
   }
 
