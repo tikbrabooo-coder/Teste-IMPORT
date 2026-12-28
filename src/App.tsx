@@ -143,8 +143,8 @@ function ModulesSection(){
   return <section id="modulos" className="modules-section px-4">
     <div className="modules-section-inner mx-auto">
       <h2 className="modules-section-title">
-        <span>organizados</span>
-        <span>em <span className="modules-section-highlight">10 módulos</span></span>
+        <span>Organizados por um especialista</span>
+        <span>em <span className="modules-section-highlight">10 módulos</span> pra você não ficar perdido</span>
       </h2>
       <div className="modules-grid">
         {modules.map(module => <article className="module-card" key={module.number}>
