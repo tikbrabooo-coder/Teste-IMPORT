@@ -245,6 +245,9 @@ function Pricing({onUpgrade}:{onUpgrade:()=>void}){
   ];
   const featuresComplete = [
     '+150 Mapas Mentais de Metacognição',
+    'Mapas organizados por tema',
+    'Conteúdo visual para consulta e revisão',
+    'Acesso digital imediato',
     '30 Mapas para Destravar Decisões',
     'Kit de Clareza Mental e Organização de Ideias',
     'Manual para Questionar as Próprias Conclusões',
