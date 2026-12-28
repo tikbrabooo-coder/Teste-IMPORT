@@ -268,7 +268,7 @@ function Pricing({onUpgrade}:{onUpgrade:()=>void}){
         
         <p className="mt-1 text-xs font-semibold text-slate-500 sm:text-sm">Pagamento único. Sem mensalidade.</p>
         <div className="mt-6">{complete?<Button href={checkoutHref(CHECKOUTS.COMPLETO)}>QUERO COMPRAR</Button>:<><Button muted onClick={onUpgrade}>QUERO O PLANO BÁSICO</Button></>}</div>
-        {complete&&<p className="mt-3 text-center text-xs font-semibold text-slate-500">Compra única • Acesso imediato • Garantia de 30 dias</p>}
+        {complete&&<p className="mt-3 text-center text-xs font-semibold text-slate-500">Compra única • Acesso imediato</p>}
       </div>
     </article>;
   };
@@ -309,7 +309,7 @@ function FAQ(){
     </div>
   </section>;
 }
-function Footer(){return <footer className="site-footer"><div className="site-footer-inner"><h2 className="site-footer-headline">MAPAS MENTAIS <span className="site-footer-metacognition">METACOGNIÇÃO</span></h2><p className="site-footer-description">Material visual e prático para dominar a Metacognição e acelerar a sua aprendizagem.</p><a href={checkoutHref(CHECKOUTS.COMPLETO)} className="site-footer-cta go-to-checkout"><span className="go-to-checkout" style={{pointerEvents:"none"}}>QUERO VER AS OFERTAS</span><ArrowRight className="h-5 w-5 go-to-checkout" style={{pointerEvents:"none"}} aria-hidden="true"/></a><nav className="site-footer-nav" aria-label="Links do rodapé"><a href="#ofertas">Planos e Valores</a><a href="#faq">Perguntas Frequentes</a></nav><p className="site-footer-copyright">© 2026 Mapas Mentais de Metacognição • Todos os direitos reservados.</p><p className="site-footer-disclaimer">Material digital para estudantes e profissionais.</p></div></footer>}
+function Footer(){return <footer className="site-footer"><div className="site-footer-inner"><h2 className="site-footer-headline">MAPAS MENTAIS <span className="site-footer-metacognition">METACOGNIÇÃO</span></h2><p className="site-footer-description">Material visual e prático para dominar a Metacognição e acelerar a sua aprendizagem.</p><a href={checkoutHref(CHECKOUTS.COMPLETO)} className="site-footer-cta go-to-checkout"><span className="go-to-checkout" style={{pointerEvents:"none"}}>QUERO VER AS OFERTAS</span><ArrowRight className="h-5 w-5 go-to-checkout" style={{pointerEvents:"none"}} aria-hidden="true"/></a><nav className="site-footer-nav" aria-label="Links do rodapé"><a href="#ofertas">Planos e Valores</a><a href="#garantia">Garantia de 30 Dias</a><a href="#faq">Perguntas Frequentes</a></nav><p className="site-footer-copyright">© 2026 Mapas Mentais de Metacognição • Todos os direitos reservados.</p><p className="site-footer-disclaimer">Material digital para estudantes e profissionais.</p></div></footer>}
 function UpgradeModal({open,onClose}:{open:boolean;onClose:()=>void}){
   if(!open)return null;
   const completeUrl = checkoutHref(CHECKOUTS.UPSELL);
