@@ -205,7 +205,7 @@ function Bonuses(){
   return <section id="bonus-section" className="perf-section px-4 py-12 sm:py-16">
     <div className="mx-auto max-w-6xl">
       <div className="bonus-heading mb-7 text-center">
-        <h2 className="bonus-title"><span className="bonus-title-line">E você ainda recebe</span><span className="bonus-title-line">um pacote com <span className="bonus-title-highlight">3 BÔNUS</span></span></h2>
+        <h2 className="bonus-title"><span className="bonus-title-line">E não acabou, você ainda recebe</span><span className="bonus-title-line"><span className="bonus-title-highlight">3 materiais exclusivos</span></span><span className="bonus-title-line">pensados para o seu melhor direcionamento</span></h2>
         <p className="bonus-swipe-hint"><span aria-hidden="true">←</span> DESLIZE PARA O LADO PARA VER MAIS <span aria-hidden="true">→</span></p>
       </div>
       <div className="bonus-carousel-viewport" aria-label="Carrossel de sete bônus" onScroll={handleBonusScroll}>
