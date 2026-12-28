@@ -40,7 +40,6 @@ const checkoutHref = (checkoutUrl: string) => {
   return destination.toString();
 };
 const bonuses = [
-  {title:'Checklist de Autoavaliação Cognitiva',description:'Observe seus hábitos mentais e identifique padrões que merecem atenção.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Checklist%20de%20Autoavalia%C3%A7%C3%A3o%20Cognitiva.png'},
   {title:'30 Mapas para Destravar Decisões',description:'Organize possibilidades, compare caminhos e escolha com mais clareza.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/30%20Mapas%20para%20Destravar%20Decis%C3%B5es.png'},
   {title:'Kit de Clareza Mental e Organização de Ideias',description:'Estruture ideias e transforme pensamentos dispersos em um plano visual.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Kit%20de%20Clareza%20Mental%203D.png'},
   {title:'Manual para Questionar as Próprias Conclusões',description:'Use perguntas guiadas para examinar interpretações e conclusões com mais cuidado.',image:'https://raw.githubusercontent.com/tikbrabooo-coder/Teste-IMPORT/main/Manual%20Para%20Questionar%20Conclus%C3%B5es%20%281%29.png'},
@@ -206,7 +205,7 @@ function Bonuses(){
   return <section id="bonus-section" className="perf-section px-4 py-12 sm:py-16">
     <div className="mx-auto max-w-6xl">
       <div className="bonus-heading mb-7 text-center">
-        <h2 className="bonus-title"><span className="bonus-title-line">E você ainda recebe</span><span className="bonus-title-line">um pacote com <span className="bonus-title-highlight">4 BÔNUS</span></span></h2>
+        <h2 className="bonus-title"><span className="bonus-title-line">E você ainda recebe</span><span className="bonus-title-line">um pacote com <span className="bonus-title-highlight">3 BÔNUS</span></span></h2>
         <p className="bonus-swipe-hint"><span aria-hidden="true">←</span> DESLIZE PARA O LADO PARA VER MAIS <span aria-hidden="true">→</span></p>
       </div>
       <div className="bonus-carousel-viewport" aria-label="Carrossel de sete bônus" onScroll={handleBonusScroll}>
@@ -246,7 +245,6 @@ function Pricing({onUpgrade}:{onUpgrade:()=>void}){
   ];
   const featuresComplete = [
     '+150 Mapas Mentais de Metacognição',
-    'Checklist de Autoavaliação Cognitiva',
     '30 Mapas para Destravar Decisões',
     'Kit de Clareza Mental e Organização de Ideias',
     'Manual para Questionar as Próprias Conclusões',
@@ -264,7 +262,7 @@ function Pricing({onUpgrade}:{onUpgrade:()=>void}){
       <div className="mt-8 border-t border-slate-100 pt-6 text-center">
         <p className="pricing-price-original">{complete?'R$ 67,00':'R$ 37,00'}</p>
         <p className={'pricing-price-current ' + (complete?'pricing-price-premium':'pricing-price-essential')}>{complete?'R$ 27,00':'R$ 14,90'}</p>
-        {complete&&<div className="premium-value-note-wrap"><p className="premium-value-note">Com apenas <span>R$ 12,10 a mais</span>, destrave o acervo completo de mapas + 4 materiais práticos para desenvolver sua clareza mental e autoavaliação.</p></div>}
+        {complete&&<div className="premium-value-note-wrap"><p className="premium-value-note">Com apenas <span>R$ 12,10 a mais</span>, destrave o acervo completo de mapas + 3 materiais práticos para desenvolver sua clareza mental e autoavaliação.</p></div>}
         <p className="mt-1 text-xs font-semibold text-slate-500 sm:text-sm">Pagamento único. Sem mensalidade.</p>
         <div className="mt-6">{complete?<Button href={checkoutHref(CHECKOUTS.COMPLETO)}>QUERO COMPRAR</Button>:<><Button muted onClick={onUpgrade}>QUERO O PLANO ESSENCIAL</Button><div className="pricing-promo-nudge mt-3 flex items-center justify-center gap-1.5 text-xs font-black sm:text-sm">CONFIRA ABAIXO👇</div></>}</div>
         {complete&&<p className="mt-3 text-center text-xs font-semibold text-slate-500">Compra única • Acesso imediato • Garantia de 30 dias</p>}
@@ -283,7 +281,7 @@ function FAQ(){
   const[open,setOpen]=useState<number|null>(0);
   const items=[
     {question:'O material é físico ou digital?',answer:'O material é 100% digital. Você recebe o acesso aos arquivos para consultar pelo celular, tablet ou computador, sem esperar por entrega física.'},
-    {question:'O que vem no Plano Completo?',answer:'O Plano Completo inclui os +150 Mapas Mentais de Metacognição e quatro materiais práticos: Checklist de Autoavaliação Cognitiva, 30 Mapas para Destravar Decisões, Kit de Clareza Mental e Organização de Ideias e Manual para Questionar as Próprias Conclusões.'},
+    {question:'O que vem no Plano Completo?',answer:'O Plano Completo inclui os +150 Mapas Mentais de Metacognição e três materiais práticos: 30 Mapas para Destravar Decisões, Kit de Clareza Mental e Organização de Ideias e Manual para Questionar as Próprias Conclusões.'},
     {question:'Qual é a diferença entre o Plano Essencial e o Plano Completo?',answer:'O Plano Essencial reúne os +150 Mapas Mentais de Metacognição organizados por tema. O Plano Completo inclui todo esse acervo mais quatro materiais práticos para aprofundar a autoavaliação cognitiva, a clareza mental e a tomada de decisões.'},
     {question:'Quais temas os mapas de metacognição abordam?',answer:'O conteúdo ajuda a refletir sobre padrões de pensamento, autoavaliação cognitiva, clareza mental, tomada de decisões, organização de ideias e os próprios processos de aprendizagem.'},
     {question:'Posso estudar pelo celular?',answer:'Sim. O material é digital e pode ser consultado pelo celular, tablet ou computador.'},
@@ -318,7 +316,7 @@ function UpgradeModal({open,onClose}:{open:boolean;onClose:()=>void}){
       <button id="upgrade-modal-close" type="button" onClick={onClose} aria-label="Fechar oferta" className="absolute right-2 top-2 flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200"><X className="h-4 w-4"/></button>
       <p className="upgrade-modal-label">Oferta especial</p>
       <h2 className="upgrade-modal-title">Leve o Plano Completo por <span>R$ 19,90</span></h2>
-      <p className="upgrade-modal-description">Tenha os +150 mapas mentais e mais 4 materiais práticos por apenas <strong>R$ 7,10 a menos</strong> que o preço normal de R$ 27,00.</p>
+      <p className="upgrade-modal-description">Tenha os +150 mapas mentais e mais 3 materiais práticos por apenas <strong>R$ 7,10 a menos</strong> que o preço normal de R$ 27,00.</p>
       <a id="upgrade-modal-primary" href={completeUrl} className="upgrade-modal-primary go-to-checkout"><span className="go-to-checkout" style={{pointerEvents:'none'}}>Quero o Plano Completo</span></a>
       <a id="upgrade-modal-secondary" href={essentialUrl} className="upgrade-modal-secondary go-to-checkout"><span className="go-to-checkout" style={{pointerEvents:'none'}}>Não, prefiro o Essencial por R$ 14,90</span></a>
     </div>
