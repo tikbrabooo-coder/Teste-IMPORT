@@ -2616,7 +2616,7 @@ html body section#bonus-section.perf-section {
   margin: 15px auto 0 !important;
   padding: 0 4px !important;
   color: #F1F5FB !important;
-  font-size: clamp(10.5px, 1.02vw, 12px) !important;
+  font-size: clamp(12.075px, 1.173vw, 13.8px) !important;
   font-weight: 400 !important;
   line-height: 1.62 !important;
   letter-spacing: -0.01em !important;
@@ -2638,7 +2638,7 @@ html body section#bonus-section.perf-section {
     max-width: 430px !important;
     margin-top: 12px !important;
     padding: 0 7px !important;
-    font-size: 10.5px !important;
+    font-size: 12.075px !important;
     line-height: 1.58 !important;
     letter-spacing: -0.01em !important;
     text-align: center !important;
