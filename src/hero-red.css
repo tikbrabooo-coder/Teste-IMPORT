@@ -2651,23 +2651,7 @@ html body section#bonus-section.perf-section {
   }
 }
 
-/* Centraliza os textos dos benefícios nos dois cards de oferta. */
-#root #ofertas .pricing-card ul > li {
-  position: relative !important;
-  display: block !important;
-  padding: 0 28px !important;
-  text-align: center !important;
-}
-
-#root #ofertas .pricing-card ul > li > svg {
-  position: absolute !important;
-  left: 2px !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-}
-
-#root #ofertas .pricing-card ul > li > span {
-  display: block !important;
-  width: 100% !important;
+/* Centraliza somente os títulos dos planos, preservando o alinhamento original dos benefícios. */
+#root #ofertas .pricing-card h3 {
   text-align: center !important;
 }
