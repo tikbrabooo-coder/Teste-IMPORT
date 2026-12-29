@@ -2216,6 +2216,13 @@ html body section#bonus-section.perf-section {
   white-space: normal !important;
 }
 
+#root #garantia .guarantee-main-title .guarantee-title-risk {
+  color: #FF4545 !important;
+  -webkit-text-fill-color: #FF4545 !important;
+  background: none !important;
+  text-shadow: none !important;
+}
+
 #root #garantia .guarantee-main-title .guarantee-title-cyan {
   color: #72BFFF !important;
   background: linear-gradient(105deg, #B5E2FF 0%, #78C0FF 48%, #438CEB 100%) !important;
