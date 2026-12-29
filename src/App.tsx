@@ -257,7 +257,6 @@ function Pricing({onUpgrade}:{onUpgrade:()=>void}){
     return <article className="pricing-card font-sans relative flex h-full flex-col rounded-3xl bg-white p-6 sm:p-8">
       {complete&&<span className="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-blue-600 px-4 py-1.5 text-xs font-black uppercase text-white shadow-md"><Star className="mr-1 inline h-3.5 w-3.5 fill-current"/>MAIS ESCOLHIDO</span>}
       <h3 className="text-2xl font-black sm:text-3xl">{complete?'Plano Completo':'Plano básico'}</h3>
-      {!complete&&}
       {complete&&<img src={HERO_MOCKUP} srcSet={HERO_MOCKUP_SRCSET} sizes="(max-width: 360px) 90vw, 330px" alt="Plano Completo com +150 Mapas Mentais de Metacognição" width={1024} height={1024} className="mx-auto mt-5 w-full max-w-[330px] object-contain" loading="lazy" decoding="async" fetchPriority="low" onError={(event)=>{const element=event.currentTarget;if(element.dataset.originalFallback==="true")return;element.dataset.originalFallback="true";element.removeAttribute("srcset");element.src=HERO_SOURCE;}}/>}
       <ul className="mt-7 flex-1 space-y-3">
         {features.map((feature,i)=><li key={feature} className="flex items-center gap-3 text-sm font-bold sm:text-base"><Check className="h-5 w-5 shrink-0 text-blue-600"/><span>{feature}</span></li>)}
