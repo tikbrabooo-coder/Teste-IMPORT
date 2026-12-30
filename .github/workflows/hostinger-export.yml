@@ -8,7 +8,7 @@ permissions:
   contents: read
 jobs:
   build-hostinger:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     steps:
       - name: Checkout latest page source
         uses: actions/checkout@v4
