@@ -1,0 +1,83 @@
+name: Hostinger export
+on:
+  push:
+    paths:
+      - ".github/workflows/hostinger-export.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest original project
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install exact build toolchain
+        run: |
+          mv package.json /tmp/package.original.json
+          npm init -y
+          npm install --no-save --no-audit --no-fund vite@8.3.0 @vitejs/plugin-react@6.1.1 @tailwindcss/vite@4.3.3 tailwindcss@4.3.3 react@19.0.1 react-dom@19.0.1 lucide-react@0.546.0 lightningcss
+      - name: Build the original Vite page
+        run: |
+          npx vite build --base=./
+          test -s dist/index.html
+          test -d dist/assets
+          grep -R -q "pay.kiwify.com.br/jqy3hqS" dist/assets
+          grep -R -q "pay.kiwify.com.br/cDANcof" dist/assets
+          grep -R -q "pay.kiwify.com.br/uxch5YO" dist/assets
+      - name: Add Hostinger root files
+        run: |
+          cat > dist/.htaccess <<'HTACCESS'
+          Options -Indexes
+          DirectoryIndex index.html
+          <IfModule mod_deflate.c>
+            AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json image/svg+xml
+          </IfModule>
+          <IfModule mod_expires.c>
+            ExpiresActive On
+            ExpiresByType text/html "access plus 0 seconds"
+            ExpiresByType text/css "access plus 1 month"
+            ExpiresByType application/javascript "access plus 1 month"
+            ExpiresByType image/png "access plus 1 year"
+            ExpiresByType image/jpeg "access plus 1 year"
+            ExpiresByType image/webp "access plus 1 year"
+            ExpiresByType image/svg+xml "access plus 1 year"
+          </IfModule>
+          <IfModule mod_headers.c>
+            <FilesMatch "^index\\.html$">
+              Header set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+            </FilesMatch>
+            <FilesMatch "\\.(js|css|png|jpe?g|webp|svg|woff2?)$">
+              Header set Cache-Control "public, max-age=31536000, immutable"
+            </FilesMatch>
+          </IfModule>
+          HTACCESS
+          cat > dist/robots.txt <<'ROBOTS'
+          User-agent: *
+          Allow: /
+          ROBOTS
+          cat > dist/LEIA-ME.txt <<'README'
+          INSTALAÇÃO NA HOSTINGER
+          1. Abra hPanel > Gerenciador de Arquivos.
+          2. Entre na pasta public_html do domínio.
+          3. Envie este ZIP e extraia o conteúdo diretamente em public_html.
+          4. Confirme que index.html e a pasta assets ficaram diretamente em public_html.
+          
+          Este pacote é o build de produção da página original React/Vite. O servidor da Hostinger não precisa de Node.js ou npm.
+          README
+          cd dist
+          zip -qr ../metacognicao-hostinger-build.zip .
+          unzip -t ../metacognicao-hostinger-build.zip
+          cd ..
+          test -s metacognicao-hostinger-build.zip
+      - name: Upload production ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: metacognicao-hostinger-build
+          path: metacognicao-hostinger-build.zip
+          if-no-files-found: error
+          retention-days: 7
